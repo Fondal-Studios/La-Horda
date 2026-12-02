@@ -8,27 +8,34 @@
   "reference": "assets/ui/codex/champions/oriel.png",
   "newCells": 18,
   "preservedCellsExact": 108,
-  "runtimeCandidateFiles": 4,
+  "runtimeCandidateFiles": 5,
   "testsNew": [
     "build PASS",
     "pixel confinement PASS",
     "binary alpha PASS",
     "transparent edges PASS",
-    "node syntax PASS",
+    "node syntax PASS (2 consumers)",
+    "competitive roster PASS (38 champions)",
+    "Aelith recovery guard PASS (4 tests)",
     "ATLAS_ARTE --check PASS"
   ],
   "testsHistoricalClaimed": [],
   "blockers": [
     "real gameplay captures blocked: no valid Chromium executable in environment",
     "desktop/mobile/arenas matrix missing",
-    "Art Gate and exact-head CI missing"
+    "Art Gate and exact-head CI pending after corrective commit"
   ],
-  "next": "Run real renderer before/after and retain draft unless every visual and CI gate passes.",
+  "next": "Run real renderer before/after and retain draft unless every visual and exact-head CI gate passes.",
   "runtimeAssetsInstalledInMain": 0,
   "candidateRuntimeAssetsOnBranch": 3,
-  "candidateRuntimeConsumerFilesOnBranch": 1,
+  "candidateRuntimeConsumerFilesOnBranch": 2,
   "failedAttempts": [
     "Playwright default browser executable absent",
     "/usr/bin/chromium wrapper target absent"
+  ],
+  "ciCorrections": [
+    "Crystal Wars metadata expanded to 448x1232 with frames 36-41",
+    "Aelith guard narrowed from shared-file hash to exact Aelith registration literal",
+    "canonical art inventory and Oriel known gap synchronized"
   ]
 }

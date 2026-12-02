@@ -1,8 +1,9 @@
 {
-  "schema": 1,
+  "schema": 2,
   "base": "3d46c39c20af62a2071e59f3eb265a1bd288718a",
   "component": "A-SPR-oriel-idle/base+alt1+alt2",
   "state": "EN_CORRECCION",
+  "approval": "FIX_NOT_APPROVED",
   "files": [
     {
       "path": "art-source/entregas/oriel-codex-20261202/produccion-idle-01/BROWSER_CAPTURE.json",
@@ -16,18 +17,18 @@
     },
     {
       "path": "art-source/entregas/oriel-codex-20261202/produccion-idle-01/CHECKPOINT.md",
-      "bytes": 1039,
-      "sha256": "77ed5d7c59eca12ffd76c51c540f6a8c66ec25dccae6535b4990488be1dfd91e"
+      "bytes": 1449,
+      "sha256": "4cefe29ad994616a322bc2db75f2518bc57f0006c97354b46876a8bae8f0e34a"
     },
     {
       "path": "art-source/entregas/oriel-codex-20261202/produccion-idle-01/REMOTE_CLOSURE.json",
-      "bytes": 1095,
-      "sha256": "6db4dc7023aebcb8e7c8b74ffe3d8927138e137509e6957636d9dc1145165da6"
+      "bytes": 1479,
+      "sha256": "54b67cc078b5344cc0bfee0cbae8965c8ec1be6c41d05e35258cea2ce5fc26b7"
     },
     {
       "path": "art-source/entregas/oriel-codex-20261202/produccion-idle-01/REVIEW.md",
-      "bytes": 970,
-      "sha256": "ced70acaceed5263de59005139dbd1d8f096ab1c6e7f777c8f954f65383aa162"
+      "bytes": 1186,
+      "sha256": "e581b4a9a152163aca46db4e2426f2a6fd167f904773e30a89de185eb97a3d2d"
     },
     {
       "path": "art-source/entregas/oriel-codex-20261202/produccion-idle-01/SOURCE_REFERENCES.md",
@@ -36,8 +37,8 @@
     },
     {
       "path": "art-source/entregas/oriel-codex-20261202/produccion-idle-01/TEST_ATTEMPTS.md",
-      "bytes": 1015,
-      "sha256": "3e5eb8473ee9962d3e1b4a8dd8c608291a33ed9a1df8362a7ae4a045a16c9acd"
+      "bytes": 1859,
+      "sha256": "c74f17930766e955d59edf7b3f3c77991fa6c59c4e9a003084a63ae8a78f70c9"
     },
     {
       "path": "art-source/entregas/oriel-codex-20261202/produccion-idle-01/VERIFY_RESULT.json",
@@ -95,6 +96,11 @@
       "sha256": "723d5f1c59c8488523f72a582e00f1d1b3e998ecbf06887fac07f504ef94d23a"
     },
     {
+      "path": "art-source/entregas/oriel-codex-20261202/produccion-idle-01/sync_inventory.js",
+      "bytes": 2411,
+      "sha256": "36243964d07ad89ebfc5667c5857a9167a3c482cac97ec334a969c49b1f01b91"
+    },
+    {
       "path": "art-source/entregas/oriel-codex-20261202/produccion-idle-01/verify_idle.py",
       "bytes": 2051,
       "sha256": "9fa987a6aa4cffa44fbe2d0c542ab40f2996e07982666fc2fb20fbee9904f7b2"
@@ -115,6 +121,21 @@
       "sha256": "0146e95e2a11a6da28c6b7f834598bb8cb2f8c37db22527bdc2a54b4aa263c4d"
     },
     {
+      "path": "docs/art/ATLAS_ARTE.json",
+      "bytes": 465068,
+      "sha256": "a2c70e535fd2dc3bb15c9985a890629558453a219b72d4894894cbdae2014aab"
+    },
+    {
+      "path": "docs/art/ATLAS_ARTE.md",
+      "bytes": 43664,
+      "sha256": "e276a1e28a1bc72195f37c797778d52ca3054624f66d15f9b2332b4e54b029b2"
+    },
+    {
+      "path": "docs/art/ATLAS_VIGENTE.json",
+      "bytes": 8444,
+      "sha256": "fa815cbc4fa0249a7c7307846d4e16c6e4ccbc1d9f15e7c089dd56739f4dead5"
+    },
+    {
       "path": "docs/production/CORRECTION_BATCH.json",
       "bytes": 148145,
       "sha256": "f2586939cfbae283633f28fcc331d9b94161e73ddf21a944937cbce4996a6a6b"
@@ -123,6 +144,21 @@
       "path": "js/champions/ascension/art.js",
       "bytes": 28146,
       "sha256": "fde358a657db1535db1370e60e1a150d0107785e6490458622dc1f5318b76441"
+    },
+    {
+      "path": "js/modes/crystal-wars/atlas.js",
+      "bytes": 177704,
+      "sha256": "c17c9273e49a1329f27935eca9025c3858937c54d2e3cfa860db0e517745a77c"
+    },
+    {
+      "path": "tools/art/aelith-recovery/reconstruct.py",
+      "bytes": 5196,
+      "sha256": "15daf9ffdb9021813582d85a6359c37bdeb3902a4961d151a761c29076ec0935"
+    },
+    {
+      "path": "tools/art/aelith-recovery/test_reconstruct.py",
+      "bytes": 2928,
+      "sha256": "7af1e2f1f69d6953dc08ad524904159662db58bc764aeee3eb79554c58b18d15"
     }
   ]
 }
