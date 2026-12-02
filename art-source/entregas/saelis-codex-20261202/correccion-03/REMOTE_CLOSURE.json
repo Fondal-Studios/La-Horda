@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "component": "saelis.cuerpo.death.codex",
+  "status": "EN_CORRECCION",
+  "integration": "NO_INTEGRAR",
+  "publication": "NOT_APPLICABLE",
+  "pr": 312,
+  "branch": "art/saelis-codex-death-20261202",
+  "parentHead": "714f7bf0fbfd50294006416564c7b9c57f6f980e",
+  "sourceSha256": "b925108b07ef648ed6de4aa1d6763007142afff149587da3f50e091ce3361693",
+  "sourceGate": "FAIL",
+  "installedFrames": 0,
+  "runtimeChanges": 0,
+  "newTests": ["visual source review", "unaltered RGBA metrics"],
+  "historicalTestsNotRepeated": ["gameplay", "skins", "desktop/mobile", "relay", "full Art Gate", "CI"],
+  "blocker": "Attempt04 improves the four-pose Codex silhouette but retains 256 alpha levels and 692244 partial-alpha pixels.",
+  "next": "Perform authored per-cell cleanup for binary alpha and normalized 112x112 cells; only then consider atlas installation and gameplay gates."
+}
