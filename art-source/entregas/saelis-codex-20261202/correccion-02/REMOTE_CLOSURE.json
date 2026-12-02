@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "component": "saelis.cuerpo.death.codex",
+  "status": "EN_CORRECCION",
+  "integration": "NO_INTEGRAR",
+  "publication": "NOT_APPLICABLE",
+  "pr": 312,
+  "branch": "art/saelis-codex-death-20261202",
+  "parentHead": "eaf91797bf4fe7b47818f4afa7a82511d1c9dc62",
+  "sourceSha256": "437af62d6fce5f772c11a9a5da99d4128175be5591bf62e99e75612215decaa9",
+  "sourceGate": "FAIL",
+  "installedFrames": 0,
+  "runtimeChanges": 0,
+  "ciObservedBeforeCommit": {
+    "success": [
+      "Emoji lint (arte pixel)",
+      "Art production evidence"
+    ],
+    "inProgress": [
+      "QA regresion central",
+      "Champion entry balance"
+    ],
+    "approvalClaim": false
+  },
+  "blocker": "Attempt03 preserves Codex identity and chronology but is not atlas-ready: alpha remains non-binary with partial fringe and red/disconnected contamination.",
+  "next": "Edit a clean authored source for binary alpha and four normalized 112x112 cells; only then run composition/gameplay/skin/relay/CI gates."
+}

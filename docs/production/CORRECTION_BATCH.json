@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-02",
+  "updated": "2026-12-02T06:20:00Z",
   "policy": "Alternate production batches and complete closures; current-main integration is not visual approval.",
   "scope": "Active deliveries reviewed in this session; not a claim to have enumerated every historical failure",
   "pendingVerificationNotFailures": [
@@ -2880,10 +2880,11 @@
       "diagnosis": {
         "attempt01": "Identity and pose order readable; rejected for multicolor contamination and 255 alpha levels.",
         "attempt02": "Cleaner four-pose fall with halo, wings and staff; rejected for 256 alpha levels, only 66 opaque pixels and no validated 112x112 extraction.",
-        "runtime": "No atlas, WebP, renderer, skin, mechanics or balance changed."
+        "runtime": "No atlas, WebP, renderer, skin, mechanics or balance changed.",
+        "attempt03": "Grouped source edit preserved Codex identity and four-pose chronology but failed: 256 alpha levels, 374768 partial-alpha pixels, 154 opaque pixels, red/disconnected contamination."
       },
-      "action": "Edit source for true binary alpha and normalized 112x112 cells; then gameplay composition and Art Gate before installation.",
-      "checkpoint": "art-source/entregas/saelis-codex-20261202/produccion-01/CHECKPOINT.md",
+      "action": "Keep PR312 FIX/NO_INTEGRAR. Produce an authored clean binary-alpha source and normalized 112x112 cells before any runtime installation or gameplay gates.",
+      "checkpoint": "art-source/entregas/saelis-codex-20261202/correccion-02/CHECKPOINT.md",
       "sources": [
         {
           "path": "art-source/entregas/saelis-codex-20261202/produccion-01/sources/death-strip-attempt01.png",
@@ -2892,6 +2893,10 @@
         {
           "path": "art-source/entregas/saelis-codex-20261202/produccion-01/sources/death-strip-attempt02.png",
           "sha256": "1c42d775392e8bfd13ca66e27e366075abc28048d7a3e76071feb96b2942b26f"
+        },
+        {
+          "path": "art-source/entregas/saelis-codex-20261202/correccion-02/sources/death-strip-attempt03.png",
+          "sha256": "437af62d6fce5f772c11a9a5da99d4128175be5591bf62e99e75612215decaa9"
         }
       ]
     }

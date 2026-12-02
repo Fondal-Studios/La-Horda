@@ -1,0 +1,24 @@
+{
+  "status": "FAIL",
+  "reference": "assets/ui/codex/champions/saelis.png",
+  "metrics": {
+    "file": "sources/death-strip-attempt03.png",
+    "sha256": "437af62d6fce5f772c11a9a5da99d4128175be5591bf62e99e75612215decaa9",
+    "width": 2172,
+    "height": 724,
+    "alphaLevels": 256,
+    "transparentPixels": 1197606,
+    "opaquePixels": 154,
+    "partialAlphaPixels": 374768,
+    "nonTransparentBounds": [
+      62,
+      17,
+      2172,
+      724
+    ],
+    "redDominantNonTransparentPixels": 1938,
+    "installedFrames": 0,
+    "runtimeChanges": 0
+  },
+  "decision": "FIX_NOT_APPROVED: identity and four-pose chronology remain readable, but source has 256 alpha levels, only 154 fully opaque pixels, 374768 partial-alpha pixels, red contamination and disconnected fringe pixels. No threshold/filter was applied."
+}
