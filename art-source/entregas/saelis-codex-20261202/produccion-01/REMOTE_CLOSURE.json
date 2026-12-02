@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "state": "EN_CORRECCION",
+  "integration": "NO_INTEGRAR",
+  "component": "A-SPR-saelis/death",
+  "pr": 312,
+  "url": "https://github.com/Fondal-Studios/La-Horda/pull/312",
+  "branch": "art/saelis-codex-death-20261202",
+  "production_head": "5e4a3d9d8cd3d3ea5cc6a8d712afb1fb911491e3",
+  "production_tree": "fb192fe9393e804e9babb02ea61eed5779795aea",
+  "base_main": "3d46c39c20af62a2071e59f3eb265a1bd288718a",
+  "codex_reference": "assets/ui/codex/champions/saelis.png",
+  "sources": {
+    "attempt01": {
+      "sha256": "8bcbc30a75eb2262c54298c5fdb02a13dd66d766a7f0250ecfe4423509f25956",
+      "storage": "4 lossless base64 parts"
+    },
+    "attempt02": {
+      "sha256": "1c42d775392e8bfd13ca66e27e366075abc28048d7a3e76071feb96b2942b26f"
+    }
+  },
+  "installed_frames": 0,
+  "runtime_changed": false,
+  "publication": "NOT_APPLICABLE",
+  "new_checks": [
+    "source alpha/dimension/hash audit",
+    "visual comparison current death vs two source attempts"
+  ],
+  "historical_checks_reused": [],
+  "blockers": [
+    "attempt02 has 256 alpha levels, only 66 opaque pixels and no validated 112x112 extraction",
+    "Kora has no mandatory Codex template in main",
+    "historical Ismara local path and remote branch are absent"
+  ],
+  "next": "Correct source alpha and cell normalization; then gameplay composition, skins, desktop/mobile, multiplayer as applicable, Art Gate and exact-head CI before installation."
+}

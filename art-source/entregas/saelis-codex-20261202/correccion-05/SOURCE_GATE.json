@@ -1,0 +1,60 @@
+{
+  "status": "FAIL",
+  "reference": "assets/ui/codex/champions/saelis.png",
+  "runtimeReference": "assets/sprites/champions/saelis/atlas.png",
+  "sources": [
+    {
+      "sha256": "f69f65f137de8b40b0796b086c96bfddb9a7f255c212ade5d4ee23463e19599e",
+      "bytes": 1145414,
+      "width": 2172,
+      "height": 724,
+      "alphaLevels": 256,
+      "transparentPixels": 1029437,
+      "opaquePixels": 585,
+      "partialAlphaPixels": 542506,
+      "nonTransparentBounds": [
+        0,
+        4,
+        2159,
+        724
+      ],
+      "encoding": "base64-split",
+      "parts": [
+        "sources/death-strip-attempt06.png.b64.part00",
+        "sources/death-strip-attempt06.png.b64.part01",
+        "sources/death-strip-attempt06.png.b64.part02",
+        "sources/death-strip-attempt06.png.b64.part03",
+        "sources/death-strip-attempt06.png.b64.part04",
+        "sources/death-strip-attempt06.png.b64.part05"
+      ],
+      "originalPath": "sources/death-strip-attempt06.png"
+    },
+    {
+      "sha256": "2d181ee51207b246096eb3d716ba94909e21fbf07a74cea722598c34224e9b69",
+      "bytes": 1119193,
+      "width": 2172,
+      "height": 724,
+      "alphaLevels": 256,
+      "transparentPixels": 1031671,
+      "opaquePixels": 399,
+      "partialAlphaPixels": 540458,
+      "nonTransparentBounds": [
+        19,
+        37,
+        2172,
+        692
+      ],
+      "encoding": "base64-split",
+      "parts": [
+        "sources/death-strip-attempt07-alpha-edit.png.b64.part00",
+        "sources/death-strip-attempt07-alpha-edit.png.b64.part01",
+        "sources/death-strip-attempt07-alpha-edit.png.b64.part02",
+        "sources/death-strip-attempt07-alpha-edit.png.b64.part03",
+        "sources/death-strip-attempt07-alpha-edit.png.b64.part04"
+      ],
+      "originalPath": "sources/death-strip-attempt07-alpha-edit.png"
+    }
+  ],
+  "visualReview": "PASS_SOURCE_ONLY: exact Codex identity, four separated chronological poses, wings/halo/staff retained. Attempt07 preserves layout and removes the previous left-edge artifact.",
+  "decision": "FIX_NOT_APPROVED: both sources retain 256 alpha levels and are not four native 112x112 cells. No threshold, filter, reduction or runtime installation applied."
+}

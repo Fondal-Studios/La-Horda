@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "component": "A-SPR-saelis/death",
+  "state": "EN_CORRECCION",
+  "base": "3d46c39c20af62a2071e59f3eb265a1bd288718a",
+  "codex_reference": "assets/ui/codex/champions/saelis.png",
+  "runtime_atlas": "assets/sprites/champions/saelis/atlas.png",
+  "runtime_changed": false,
+  "installed_frames": 0,
+  "sources": [
+    {
+      "path": "sources/death-strip-attempt01.png (reconstruct from sources/death-strip-attempt01.png.b64.part*)",
+      "sha256": "8bcbc30a75eb2262c54298c5fdb02a13dd66d766a7f0250ecfe4423509f25956",
+      "width": 2172,
+      "height": 724,
+      "alpha_unique": 255,
+      "transparent": 183428,
+      "opaque": 5,
+      "partial": 1389095,
+      "bbox": [
+        0,
+        0,
+        2172,
+        724
+      ],
+      "storage_parts": [
+        "sources/death-strip-attempt01.png.b64.part00",
+        "sources/death-strip-attempt01.png.b64.part01",
+        "sources/death-strip-attempt01.png.b64.part02",
+        "sources/death-strip-attempt01.png.b64.part03"
+      ]
+    },
+    {
+      "path": "sources/death-strip-attempt02.png",
+      "sha256": "1c42d775392e8bfd13ca66e27e366075abc28048d7a3e76071feb96b2942b26f",
+      "width": 2172,
+      "height": 724,
+      "alpha_unique": 256,
+      "transparent": 1179914,
+      "opaque": 66,
+      "partial": 392548,
+      "bbox": [
+        0,
+        21,
+        2156,
+        724
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "review/comparison.png",
+      "sha256": "6ad364023d1fe32b7e5b09e18202164d541e620f8b69d48e525beb3f6a0fd69f"
+    },
+    {
+      "path": "SOURCE_GATE.json",
+      "sha256": "1159e6c72dd8b6f1a90af3f4b9820c30f724b26707fb40396b2cace2cdcd47ac"
+    },
+    {
+      "path": "REVIEW.md",
+      "sha256": "b56ac2ec3d7bc2dabf0e7061f64ab54c36991f6aeb664af39bdd664495f9b87d"
+    },
+    {
+      "path": "recipe.md",
+      "sha256": "2d7abf5e4fe0e10ac72f7139e5782e49e886c7e03d4902865500fbb6a89e93f4"
+    },
+    {
+      "path": "TEST_ATTEMPTS.md",
+      "sha256": "92d5f4ef7502d2a836a16a942cd7d49c9522da4f7a23d1ca305e7a5155ceb218"
+    },
+    {
+      "path": "CHECKPOINT.md",
+      "sha256": "c0d7615a9181fda30ec540d4da7d5801f808fe13003bf1db9c2df47467b78550"
+    }
+  ]
+}

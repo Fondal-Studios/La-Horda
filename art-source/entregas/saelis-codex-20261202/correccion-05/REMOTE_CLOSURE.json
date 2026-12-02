@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "component": "saelis.cuerpo.death.codex",
+  "status": "EN_CORRECCION",
+  "integration": "NO_INTEGRAR",
+  "publication": "NOT_APPLICABLE",
+  "pr": 312,
+  "branch": "art/saelis-codex-death-20261202",
+  "parentHead": "38e9d38511f344a1602cac73e9e139df6aecc5fd",
+  "mainAudited": "3d46c39c20af62a2071e59f3eb265a1bd288718a",
+  "reference": "assets/ui/codex/champions/saelis.png",
+  "runtimeAtlasBlob": "d024050cbf1b5633ba3a580a47d65cab15e4bad5",
+  "sourceGate": "FAIL",
+  "sources": [
+    {
+      "sha256": "f69f65f137de8b40b0796b086c96bfddb9a7f255c212ade5d4ee23463e19599e",
+      "bytes": 1145414,
+      "width": 2172,
+      "height": 724,
+      "alphaLevels": 256,
+      "transparentPixels": 1029437,
+      "opaquePixels": 585,
+      "partialAlphaPixels": 542506,
+      "nonTransparentBounds": [
+        0,
+        4,
+        2159,
+        724
+      ],
+      "encoding": "base64-split",
+      "parts": [
+        "sources/death-strip-attempt06.png.b64.part00",
+        "sources/death-strip-attempt06.png.b64.part01",
+        "sources/death-strip-attempt06.png.b64.part02",
+        "sources/death-strip-attempt06.png.b64.part03",
+        "sources/death-strip-attempt06.png.b64.part04",
+        "sources/death-strip-attempt06.png.b64.part05"
+      ],
+      "originalPath": "sources/death-strip-attempt06.png"
+    },
+    {
+      "sha256": "2d181ee51207b246096eb3d716ba94909e21fbf07a74cea722598c34224e9b69",
+      "bytes": 1119193,
+      "width": 2172,
+      "height": 724,
+      "alphaLevels": 256,
+      "transparentPixels": 1031671,
+      "opaquePixels": 399,
+      "partialAlphaPixels": 540458,
+      "nonTransparentBounds": [
+        19,
+        37,
+        2172,
+        692
+      ],
+      "encoding": "base64-split",
+      "parts": [
+        "sources/death-strip-attempt07-alpha-edit.png.b64.part00",
+        "sources/death-strip-attempt07-alpha-edit.png.b64.part01",
+        "sources/death-strip-attempt07-alpha-edit.png.b64.part02",
+        "sources/death-strip-attempt07-alpha-edit.png.b64.part03",
+        "sources/death-strip-attempt07-alpha-edit.png.b64.part04"
+      ],
+      "originalPath": "sources/death-strip-attempt07-alpha-edit.png"
+    }
+  ],
+  "installedFrames": 0,
+  "runtimeChanges": 0,
+  "newTests": [
+    "fresh main/PR/atlas concurrency audit",
+    "visual source review",
+    "unaltered RGBA metrics",
+    "attempt06/attempt07 comparison"
+  ],
+  "historicalTestsNotRepeated": [
+    "gameplay",
+    "skins",
+    "desktop/mobile",
+    "relay",
+    "full Art Gate"
+  ],
+  "ciAtCheckpoint": "Fast regression retry for parent head still in progress; not an art approval.",
+  "blocker": "Both visually improved sources retain 256 alpha levels and more than 540k partial-alpha pixels; neither is a four-cell 112x112 native strip.",
+  "next": "Authored binary-alpha per-cell cleanup or genuinely native replacement; normalize four 112x112 cells before installation and gameplay gates."
+}

@@ -1,0 +1,33 @@
+{
+  "status": "FAIL",
+  "reference": "assets/ui/codex/champions/saelis.png",
+  "metrics": {
+    "file": "sources/death-strip-attempt05.png.b64.part00…part04",
+    "encoding": "base64-split",
+    "encodedParts": [
+      "sources/death-strip-attempt05.png.b64.part00",
+      "sources/death-strip-attempt05.png.b64.part01",
+      "sources/death-strip-attempt05.png.b64.part02",
+      "sources/death-strip-attempt05.png.b64.part03",
+      "sources/death-strip-attempt05.png.b64.part04"
+    ],
+    "sha256": "d51163f2ca089f079c53675a265ba5ac40a81ba76cb47f20adb898cfcecf1b81",
+    "originalBytes": 1077706,
+    "width": 2172,
+    "height": 724,
+    "alphaLevels": 256,
+    "transparentPixels": 1081335,
+    "opaquePixels": 93,
+    "partialAlphaPixels": 491100,
+    "nonTransparentBounds": [
+      23,
+      9,
+      2162,
+      724
+    ],
+    "installedFrames": 0,
+    "runtimeChanges": 0
+  },
+  "visualReview": "PASS_SOURCE_ONLY: four separated chronological poses preserve Codex identity, halo, wings and staff.",
+  "decision": "FIX_NOT_APPROVED: non-binary alpha and no normalized 112x112 cells. No threshold/filter applied."
+}
