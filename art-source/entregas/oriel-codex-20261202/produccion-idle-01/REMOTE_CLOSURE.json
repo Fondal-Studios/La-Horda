@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "component": "A-SPR-oriel-idle/base+alt1+alt2",
+  "state": "EN_CORRECCION",
+  "approval": "FIX_NOT_APPROVED",
+  "integration": "NO_INTEGRAR",
+  "base": "3d46c39c20af62a2071e59f3eb265a1bd288718a",
+  "reference": "assets/ui/codex/champions/oriel.png",
+  "newCells": 18,
+  "preservedCellsExact": 108,
+  "runtimeAssetsInstalled": 0,
+  "runtimeCandidateFiles": 4,
+  "testsNew": ["build PASS", "pixel confinement PASS", "binary alpha PASS", "transparent edges PASS", "node syntax PASS"],
+  "testsHistoricalClaimed": [],
+  "blockers": ["real gameplay captures missing", "desktop/mobile/arenas matrix missing", "Art Gate and exact-head CI missing"],
+  "next": "Run real renderer before/after and retain draft unless every visual and CI gate passes."
+}
