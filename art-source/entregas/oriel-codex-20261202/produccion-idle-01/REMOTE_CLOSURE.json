@@ -8,10 +8,22 @@
   "reference": "assets/ui/codex/champions/oriel.png",
   "newCells": 18,
   "preservedCellsExact": 108,
-  "runtimeAssetsInstalled": 0,
   "runtimeCandidateFiles": 4,
-  "testsNew": ["build PASS", "pixel confinement PASS", "binary alpha PASS", "transparent edges PASS", "node syntax PASS"],
+  "testsNew": [
+    "build PASS",
+    "pixel confinement PASS",
+    "binary alpha PASS",
+    "transparent edges PASS",
+    "node syntax PASS"
+  ],
   "testsHistoricalClaimed": [],
-  "blockers": ["real gameplay captures missing", "desktop/mobile/arenas matrix missing", "Art Gate and exact-head CI missing"],
-  "next": "Run real renderer before/after and retain draft unless every visual and CI gate passes."
+  "blockers": [
+    "real gameplay captures missing",
+    "desktop/mobile/arenas matrix missing",
+    "Art Gate and exact-head CI missing"
+  ],
+  "next": "Run real renderer before/after and retain draft unless every visual and CI gate passes.",
+  "runtimeAssetsInstalledInMain": 0,
+  "candidateRuntimeAssetsOnBranch": 3,
+  "candidateRuntimeConsumerFilesOnBranch": 1
 }

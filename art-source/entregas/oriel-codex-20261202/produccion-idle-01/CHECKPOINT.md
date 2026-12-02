@@ -5,7 +5,7 @@
 - Referencia exacta: `assets/ui/codex/champions/oriel.png`.
 - Producido: 18 celdas nuevas en total, seis por apariencia (base y dos skins), para completar tres poses idle por dirección.
 - Preservado: 108 celdas anteriores en total, 36 por atlas, RGBA idénticas.
-- Consumidor candidato: `js/champions/ascension/art.js`; todavía no integrado.
+- Consumidor candidato montado sólo en la rama: `js/champions/ascension/art.js`; todavía no integrado en main.
 - Pruebas nuevas: build, confinamiento de píxeles, alfa, bordes y sintaxis PASS.
 - Pendiente: capturas de gameplay, matriz de apariencias/viewports/arenas, Art Gate y CI exacto.
 - Próximo paso: montar la rama en el juego, capturar antes/después y sólo entonces decidir si las poses son suficientemente legibles a escala real.
