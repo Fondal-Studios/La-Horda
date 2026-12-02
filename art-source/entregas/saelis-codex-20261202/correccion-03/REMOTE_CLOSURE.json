@@ -11,8 +11,25 @@
   "sourceGate": "FAIL",
   "installedFrames": 0,
   "runtimeChanges": 0,
-  "newTests": ["visual source review", "unaltered RGBA metrics"],
-  "historicalTestsNotRepeated": ["gameplay", "skins", "desktop/mobile", "relay", "full Art Gate", "CI"],
+  "newTests": [
+    "visual source review",
+    "unaltered RGBA metrics"
+  ],
+  "historicalTestsNotRepeated": [
+    "gameplay",
+    "skins",
+    "desktop/mobile",
+    "relay",
+    "full Art Gate",
+    "CI"
+  ],
   "blocker": "Attempt04 improves the four-pose Codex silhouette but retains 256 alpha levels and 692244 partial-alpha pixels.",
-  "next": "Perform authored per-cell cleanup for binary alpha and normalized 112x112 cells; only then consider atlas installation and gameplay gates."
+  "next": "Attempt04 remote payload was invalid and removed. Continue only from a newly generated source stored in verified split form.",
+  "sourceTransfer": {
+    "status": "FAILED_TRUNCATED_BLOB_REMOVED",
+    "observedRemoteBytes": 786445,
+    "expectedLocalBytes": 1250280,
+    "expectedSha256": "b925108b07ef648ed6de4aa1d6763007142afff149587da3f50e091ce3361693",
+    "claim": "No valid attempt04 source is retained or integrated."
+  }
 }

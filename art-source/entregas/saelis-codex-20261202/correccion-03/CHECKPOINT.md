@@ -11,3 +11,8 @@
 - Pruebas nuevas: inspección visual y métricas RGBA de fuente únicamente
 - Pruebas históricas no repetidas: gameplay, skins, móvil/escritorio, relay, Art Gate integral
 - Siguiente acción: limpieza autoral por celda para alfa binario y normalización 112×112; no aplicar umbral/filtro automático ni instalar esta fuente.
+
+
+## Cierre remoto posterior
+
+El blob PNG publicado quedó truncado (786445 bytes frente a 1250280 esperados) y fue retirado. Attempt04 queda sólo como intento histórico; no hay fuente válida ni cuadro instalado procedente de esa pasada.

@@ -4,16 +4,27 @@
   "state": "EN_CORRECCION",
   "integration": "NO_INTEGRAR",
   "reference": "assets/ui/codex/champions/saelis.png",
+  "attempt04Source": "FAILED_TRUNCATED_BLOB_REMOVED",
   "files": [
     {
+      "path": "CHECKPOINT.md",
+      "sha256": "1d63dc39e58eb97a2404347d695085611fbbf9bffeff1e8069720c1899ac71c3",
+      "bytes": 1128
+    },
+    {
+      "path": "REMOTE_CLOSURE.json",
+      "sha256": "989ff3f0b30110f235b3827cae7a47e5478908c57ddc8c9d0634f74ebe2a9776",
+      "bytes": 1214
+    },
+    {
       "path": "REVIEW.md",
-      "sha256": "107214be43b7cd81a46e3ec681116889b969bf61533b6b889188cdd4ef429581",
-      "bytes": 1108
+      "sha256": "775a27f9f987ff0e652ef7bf48bbd297213c2451048890477110f2fc5b0505ee",
+      "bytes": 1349
     },
     {
       "path": "SOURCE_GATE.json",
-      "sha256": "a6c8e89a29c702db67b4f2239c0b08e1288ca21faa2850b1d8e81f557fb3ed4a",
-      "bytes": 768
+      "sha256": "a15f1bc67d272805ae9a02e53fc9c7c8513e43b4dc6872d0eef382db1e45074a",
+      "bytes": 891
     },
     {
       "path": "TEST_ATTEMPTS.md",
@@ -24,16 +35,6 @@
       "path": "recipe.md",
       "sha256": "2e9631dd87c172097023b0898167a25b48599a335d5c49bff7f86bb0fda07fda",
       "bytes": 952
-    },
-    {
-      "path": "REMOTE_CLOSURE.json",
-      "sha256": "db895b46b48eca0565c551f09571b0a0493520c35f338745ad9241b4b787b84a",
-      "bytes": 886
-    },
-    {
-      "path": "sources/death-strip-attempt04.png",
-      "sha256": "b925108b07ef648ed6de4aa1d6763007142afff149587da3f50e091ce3361693",
-      "bytes": 1250280
     }
   ]
 }

@@ -10,10 +10,16 @@
     "transparentPixels": 880042,
     "opaquePixels": 242,
     "partialAlphaPixels": 692244,
-    "nonTransparentBounds": [0, 13, 2172, 724],
+    "nonTransparentBounds": [
+      0,
+      13,
+      2172,
+      724
+    ],
     "installedFrames": 0,
     "runtimeChanges": 0
   },
   "visualReview": "PASS_SOURCE_ONLY: four separated chronological poses preserve Codex identity, halo, wings and staff.",
-  "decision": "FIX_NOT_APPROVED: source remains surrounded by partial-alpha fringe and is not normalized into four 112x112 cells. No threshold/filter was applied."
+  "decision": "FIX_NOT_APPROVED: visual review and metrics are historical; remote payload was truncated and removed. No source, frame or runtime asset from attempt04 is claimed retained or integrated.",
+  "sourceRetention": "FAILED_REMOTE_TRANSFER_REMOVED"
 }

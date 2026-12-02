@@ -20,3 +20,8 @@ No se aplicó umbral, filtro, reducción ni limpieza automática para fabricar u
 - 0 PNG/WebP runtime modificados;
 - 0 cambios en renderer, skins, mecánicas o balance;
 - PR312 continúa como borrador FIX/NO_INTEGRAR.
+
+
+## Cierre remoto posterior
+
+El blob PNG publicado quedó truncado (786445 bytes frente a 1250280 esperados) y fue retirado. Attempt04 queda sólo como intento histórico; no hay fuente válida ni cuadro instalado procedente de esa pasada.
