@@ -144,13 +144,6 @@
    "neckBand": 9,
    "minDx": 12,
    "frames": {
-    "32": {
-     "transplant": 0,
-     "remap": true
-    },
-    "33": "full",
-    "34": "full",
-    "35": "full",
     "12": [
      [
       38,
@@ -188,7 +181,14 @@
       39,
       52
      ]
-    ]
+    ],
+    "32": {
+     "transplant": 0,
+     "remap": true
+    },
+    "33": "full",
+    "34": "full",
+    "35": "full"
    },
    "detached": false,
    "radius": 60,
@@ -262,5 +262,12 @@
    ],
    "bleed": true
   }
- ]
+ ],
+ "installedExtension": {
+  "baseRows": 9,
+  "rows": 11,
+  "kind": "oriel_idle_codex",
+  "sha256": "0146e95e2a11a6da28c6b7f834598bb8cb2f8c37db22527bdc2a54b4aa263c4d",
+  "evidence": "art-source/entregas/oriel-codex-20261202/produccion-idle-01/VERIFY_RESULT.json"
+ }
 }

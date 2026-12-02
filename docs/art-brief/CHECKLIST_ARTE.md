@@ -32,7 +32,7 @@
 |---|---|
 | Interfaz / HUD / íconos: qué está realmente integrado | No hay un auditor del motor para UI como el de ATLAS_ARTE (campeones/enemigos). `asset-blocks.json` mide la cola, no lo integrado; `estado-runway.json` solo registra 2 retratos/HUD. Hay que auditarlo antes de afirmar cobertura. |
 | Efectos (FX) y íconos de habilidades por campeón | `manifiestos/campeones_faltantes.json` los marca `BLOQUEADO_SIN_HOOK` (la auditoría del 18-oct no encontró dónde engancharlos); sin auditoría posterior del motor. |
-| Idle de 1 cuadro (28 campeones) | ATLAS_ARTE lo mide como brecha, pero no se verificó si el motor ya anima el reposo por código (balanceo): no pedir hojas de idle sin esa comprobación. |
+| Idle de 1 cuadro (27 campeones) | ATLAS_ARTE lo mide como brecha, pero no se verificó si el motor ya anima el reposo por código (balanceo): no pedir hojas de idle sin esa comprobación. |
 | Aprobación de arte humana de lo instalado | Ningún archivo registra una aprobación humana; STATUS.md la declara «pendiente» (Ynara lanzar/definitiva, Cazadora y Musashi definitiva). |
 | Saldo de créditos de Runway actual | Solo hay la cifra escrita en STATUS.md (no se llamó a Runway); la cuenta es compartida y baja por consumo ajeno. Correr `node tools/art-world/runway-world.js status` (no gasta) antes de planificar. |
 
@@ -42,7 +42,7 @@
 
 Detalle por campeón (láminas, atlas actual, auditoría vieja, skins y lo probado con Runway): **[`runway-pack/CHECKLIST_CAMPEONES.md`](runway-pack/CHECKLIST_CAMPEONES.md)**; medición del motor: [`docs/art/ATLAS_ARTE.md`](../art/ATLAS_ARTE.md). Antes de generar algo de un campeón se lee su fila y sus «intentos descartados».
 
-- Con todos los estados propios (medidos y en registro): **11**. Completos salvo idle de 1 cuadro: **24**. Huecos de registro a verificar: **0**. Cuerpo pre-Códice: **8**. Dependen de código (en curso): **3**.
+- Con todos los estados propios (medidos y en registro): **12**. Completos salvo idle de 1 cuadro: **23**. Huecos de registro a verificar: **0**. Cuerpo pre-Códice: **8**. Dependen de código (en curso): **3**.
 - Láminas del Códice que faltan: ilsa, kora, vorn (`estado-runway.json`: pendientes; sin lámina no hay referencia para el cuerpo).
 - **Dependen de código, no de arte (`codigo_en_curso`):** otro agente implementa cambios de despacho retrocompatibles en `js/champions/{ilkan,libertador,nigromante}.js` y `js/rendering`. Hasta que aterricen, no se genera arte para ellos.
 
@@ -94,7 +94,7 @@ Costo de las hojas = 20 c por hoja de 4 poses (`gpt_image_2`). Fuente: `ART_CRED
 | velmira | parcial | completo salvo idle de 1 cuadro | idle 1 · walk 4 · atk 4 · cast 4 · ult 4 · hit 1 · death 4 | completo |
 | vhal | parcial | completo salvo idle de 1 cuadro | idle 1 · walk 4 · atk 4 · cast 4 · ult 4 · hit 1 · death 4 | completo |
 | bront | parcial | completo salvo idle de 1 cuadro | idle 1 · walk 4 · atk 3 · cast 4 · ult 4 · hit 1 · death 4 | completo |
-| oriel | parcial | completo salvo idle de 1 cuadro | idle 1 · walk 4 · atk 4 · cast 4 · ult 4 · hit 1 · death 4 | completo |
+| oriel | hecho | estados propios completos | idle 3 · walk 4 · atk 4 · cast 4 · ult 4 · hit 1 · death 4 | completo |
 | saelis | arte_viejo | cuerpo pre-Códice | idle 1 · walk 4 · atk 4 · cast 4 · ult 4 · hit 1 · death 4 | completo |
 | ilsa | arte_viejo | cuerpo pre-Códice | idle 3 · walk 4 · atk 4 · cast 4 · ult 4 · hit 1 · death 4 | completo |
 | vorn | arte_viejo | cuerpo pre-Códice | idle 3 · walk 4 · atk 4 · cast 4 · ult 4 · hit 1 · death 4 | completo |
@@ -443,7 +443,7 @@ Para saber qué UI está pintada de verdad hace falta una auditoría del motor (
 | — | Skins de Ynara (2 apariencias) con lanzar y definitiva = ataque (STATUS.md): 1 hoja por estado y apariencia (2 estados). | arte (Runway) | 80 | 2 a | 0.2 | est.: 2 × 2 × 20 c; los cromas son recolor (0 c) si se recolorea el cuerpo base ya hecho |
 | — | Enemigos sin arte propio de ataque o muerte (lista en la sección E): una hoja por criatura (29 con algún hueco). | arte (Runway) | 145 | 3 a | 0.2 | est. 5 c por hoja; medir con enemy_coverage.js antes y después |
 | — | Cuerpo Códice completo para campeones con arte viejo, sin Libertador (8: aurelia, facu_gm, ilsa, kora, myla, saelis, vorn, ynara). | arte (Runway) | 1600 | 4 a | 0.0 | est.: ~10 estados × 20 c por campeón; necesita su lámina del Códice |
-| — | Idle de 1 cuadro en 28 campeones (brecha medida). Verificar primero si el motor ya anima el reposo por código. | arte (Runway) | 560 | 1 a | 0.0 | est.; `sin_verificar` si hace falta |
+| — | Idle de 1 cuadro en 27 campeones (brecha medida). Verificar primero si el motor ya anima el reposo por código. | arte (Runway) | 540 | 1 a | 0.0 | est.; `sin_verificar` si hace falta |
 
 **Costo de los 15 primeros por clase:** arte (Runway) 185 c · arte sin créditos 0 c · requiere cambio de código (en curso) 60 c · requiere decisión/aprobación humana 0 c. Los pasos 16 en adelante van marcados con «—». El saldo disponible no se verificó (ver A).
 
