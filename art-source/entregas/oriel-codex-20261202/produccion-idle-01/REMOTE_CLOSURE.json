@@ -14,16 +14,21 @@
     "pixel confinement PASS",
     "binary alpha PASS",
     "transparent edges PASS",
-    "node syntax PASS"
+    "node syntax PASS",
+    "ATLAS_ARTE --check PASS"
   ],
   "testsHistoricalClaimed": [],
   "blockers": [
-    "real gameplay captures missing",
+    "real gameplay captures blocked: no valid Chromium executable in environment",
     "desktop/mobile/arenas matrix missing",
     "Art Gate and exact-head CI missing"
   ],
   "next": "Run real renderer before/after and retain draft unless every visual and CI gate passes.",
   "runtimeAssetsInstalledInMain": 0,
   "candidateRuntimeAssetsOnBranch": 3,
-  "candidateRuntimeConsumerFilesOnBranch": 1
+  "candidateRuntimeConsumerFilesOnBranch": 1,
+  "failedAttempts": [
+    "Playwright default browser executable absent",
+    "/usr/bin/chromium wrapper target absent"
+  ]
 }

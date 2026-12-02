@@ -10,3 +10,12 @@
 ## No ejecutado
 
 Gameplay, relay, rendimiento, matriz integral y Art Gate. No se heredan como aprobados desde pruebas históricas.
+
+## Captura de renderer real
+
+- Attempt01, Playwright por omisión: FAIL antes de cargar página; falta `chromium_headless_shell-1234`.
+- Attempt02, `CHROMIUM_PATH=/usr/bin/chromium`: FAIL antes de cargar página; el wrapper apunta a `/usr/lib/chromium/chromium`, que no existe.
+- Se produjeron 0 capturas; no hubo página ni errores de juego observables.
+- `node tools/art/build-art-atlas.js --check`: PASS (`ATLAS_ARTE --check OK`).
+
+El bloqueo de navegador no se convierte en aprobación visual.

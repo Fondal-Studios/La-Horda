@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "status": "BLOCKED",
+  "attempts": [
+    {
+      "command": "node tools/art/capture-guardian-frames.js oriel <out> [skin]",
+      "result": "FAIL_BEFORE_PAGE_LOAD",
+      "reason": "Playwright expected /home/agent/.cache/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-linux64/chrome-headless-shell; executable absent"
+    },
+    {
+      "command": "CHROMIUM_PATH=/usr/bin/chromium node tools/art/capture-guardian-frames.js oriel <out> [skin]",
+      "result": "FAIL_BEFORE_PAGE_LOAD",
+      "reason": "/usr/bin/chromium wrapper tried /usr/lib/chromium/chromium; target binary absent (exit 127)"
+    }
+  ],
+  "capturedImages": 0,
+  "pageErrorsObserved": 0,
+  "scope": "base, oriel_alt1, oriel_alt2 baseline attempt",
+  "action": "Repeat on an environment with a valid Chromium executable; do not infer gameplay approval from static sheets."
+}
