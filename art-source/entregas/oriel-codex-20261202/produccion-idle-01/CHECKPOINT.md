@@ -1,6 +1,7 @@
 # CHECKPOINT — Oriel idle Códice
 
 - Estado: `EN_CORRECCION / FIX_NOT_APPROVED / NO_INTEGRAR`.
+- PR remoto: `#313`, rama `art/oriel-codex-idle-20261202`, head de producción correctiva `a65aaac8859d6e8ea2456f6776cbb5ceda4b71b6`.
 - Base auditada: main `3d46c39c20af62a2071e59f3eb265a1bd288718a`.
 - Referencia exacta: `assets/ui/codex/champions/oriel.png`.
 - Producido: 18 celdas nuevas, seis por apariencia (base y dos skins), para completar tres poses idle por dirección.
