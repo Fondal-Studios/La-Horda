@@ -1,0 +1,39 @@
+{
+  "state": "INTEGRADO_MAIN",
+  "component": "A-SPR-guerrero/death-directional",
+  "pr": 311,
+  "approved_head": "ef12e3605a859aa764abc801972d09922172f979",
+  "validated_base": "f3482342d5d2f792556cdda62a3e564146a3d9fd",
+  "merge_main": "3d46c39c20af62a2071e59f3eb265a1bd288718a",
+  "integration_tree": "190b927409b30af8026529556b25d693ded08136",
+  "merged_at": "2026-12-02T02:14:27-03:00",
+  "workflows": {
+    "applicable": 12,
+    "success": 12,
+    "retry": {
+      "job": "safari-engine",
+      "job_id": 143235143646,
+      "workflow_run_id": 45871663683,
+      "result": "success"
+    }
+  },
+  "local_checks": [
+    {
+      "command": "node tools/art/build-art-atlas.js --check",
+      "result": "PASS"
+    },
+    {
+      "command": "python3 tools/art/test-runway-pack.py",
+      "result": "9946 checks OK"
+    }
+  ],
+  "publication": {
+    "canonical": "NOT_CONFIRMED",
+    "reason": "repository merge does not prove Fondal hosting deployment"
+  },
+  "scope": {
+    "integrated": "Guerrero/Kael lateral and back death; current/historical atlas classification",
+    "full_kit_closed": false
+  },
+  "next": "Fresh audit arenas Ruinas/Bosque and Gelida/Hielo; reconcile existing main before Axiom; do not treat PR239/PR194 FIX candidates as approved."
+}
