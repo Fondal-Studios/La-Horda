@@ -1,0 +1,6641 @@
+{
+  "scope": "Actual drawHeroBody/drawFallenHero, synthetic body-only states. Existing normalization unchanged. No global parity or gameplay approval.",
+  "results": [
+    {
+      "mobile": false,
+      "errors": [],
+      "reference": {
+        "body": 59,
+        "foot": -2,
+        "calls": [
+          {
+            "index": 0,
+            "url": "http://127.0.0.1:8911/assets/sprites/champions/tanque/codex-v1/atlas.png?v=979c6ea2",
+            "scale": 0.8990993852346716,
+            "flip": false
+          }
+        ],
+        "sha256": "21a1d09d6aba24c37a5f1837de924487a01180e37a3251dcef7ddc702182caab"
+      },
+      "initial": [
+        {
+          "view": "front",
+          "body": 60,
+          "foot": -2,
+          "calls": [
+            {
+              "index": 0,
+              "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+              "scale": 0.7802845512117659,
+              "flip": false
+            }
+          ],
+          "sha256": "ecd1f7e6009178b194d0db5d2a77450fc5e82ffcd2dce53ca459d072ea5f310f"
+        },
+        {
+          "view": "side",
+          "body": 60,
+          "foot": -2,
+          "calls": [
+            {
+              "index": 8,
+              "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+              "scale": 0.7802845512117659,
+              "flip": false
+            }
+          ],
+          "sha256": "99dadc1d9d9b15db2430dfe9e7ab49a893a54cb505c9e2a9d119745bc3e9874b"
+        },
+        {
+          "view": "up",
+          "body": 60,
+          "foot": -2,
+          "calls": [
+            {
+              "index": 15,
+              "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+              "scale": 0.7802845512117659,
+              "flip": false
+            }
+          ],
+          "sha256": "60e703b52fde3da457349ac0799229e999445143b36d9ff30655df102fc1a4f7"
+        },
+        {
+          "view": "left",
+          "body": 61,
+          "foot": -2,
+          "calls": [
+            {
+              "index": 23,
+              "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+              "scale": 0.7802845512117659,
+              "flip": false
+            }
+          ],
+          "sha256": "9ef7be37a1257d19acc9fa1e2515a5c571cba821816dd3703e341431b97f1449"
+        }
+      ],
+      "idle": [
+        {
+          "view": "front",
+          "body": 60,
+          "foot": -2,
+          "calls": [
+            {
+              "index": 0,
+              "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+              "scale": 0.7802845512117659,
+              "flip": false
+            }
+          ],
+          "pass": true,
+          "sha256": "ecd1f7e6009178b194d0db5d2a77450fc5e82ffcd2dce53ca459d072ea5f310f"
+        },
+        {
+          "view": "side",
+          "body": 60,
+          "foot": -2,
+          "calls": [
+            {
+              "index": 8,
+              "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+              "scale": 0.7802845512117659,
+              "flip": false
+            }
+          ],
+          "pass": true,
+          "sha256": "99dadc1d9d9b15db2430dfe9e7ab49a893a54cb505c9e2a9d119745bc3e9874b"
+        },
+        {
+          "view": "up",
+          "body": 60,
+          "foot": -2,
+          "calls": [
+            {
+              "index": 15,
+              "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+              "scale": 0.7802845512117659,
+              "flip": false
+            }
+          ],
+          "pass": true,
+          "sha256": "60e703b52fde3da457349ac0799229e999445143b36d9ff30655df102fc1a4f7"
+        },
+        {
+          "view": "left",
+          "body": 61,
+          "foot": -2,
+          "calls": [
+            {
+              "index": 23,
+              "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+              "scale": 0.7802845512117659,
+              "flip": false
+            }
+          ],
+          "pass": true,
+          "sha256": "9ef7be37a1257d19acc9fa1e2515a5c571cba821816dd3703e341431b97f1449"
+        }
+      ],
+      "calibration": [],
+      "normalization": {
+        "front": [
+          0.8429,
+          -2.84
+        ],
+        "side": [
+          0.8429,
+          -2.84
+        ],
+        "up": [
+          0.8429,
+          -2.84
+        ]
+      },
+      "rows": [
+        {
+          "view": "front",
+          "state": "idle",
+          "old": {
+            "body": 59,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 31,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "e2660545db4254932925f8a98f2d02682dbf8a4972f74236a101c4a424c5cd66"
+          },
+          "new": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 0,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "ecd1f7e6009178b194d0db5d2a77450fc5e82ffcd2dce53ca459d072ea5f310f"
+          },
+          "aba": true
+        },
+        {
+          "view": "front",
+          "state": "walk",
+          "old": {
+            "body": 59,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 43,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "52fb77e33eb15732f66f258c19a60f729c9fd489aa1e6729032f95b2d0109394"
+          },
+          "new": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 5,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "c19e787939e55c90ea22d335d6f34e7dccf2806108ee5889185cadc35ff9e3d7"
+          },
+          "aba": true
+        },
+        {
+          "view": "front",
+          "state": "attack",
+          "old": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 6,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "e42f7ff443bda5958cb593916b1f4f0b736f4669083583a7cb923a0c4d653568"
+          },
+          "new": {
+            "body": 55,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 31,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "f7ed52fbefcd15d8c0bfed9df14cf2bc17425cbc1c346e589432493e52ef3ec5"
+          },
+          "aba": true
+        },
+        {
+          "view": "front",
+          "state": "hookPrep",
+          "old": {
+            "body": 54,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 27,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "464b5fc288e3fda606fda59a6367d8a049710045fe4860984d09f934f35de4ef"
+          },
+          "new": {
+            "body": 59,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 43,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "f18ff64e9123eaea6b7f8422f0499d8dd467150ab9a3e3d289fe6bbdb21e57a7"
+          },
+          "aba": true
+        },
+        {
+          "view": "front",
+          "state": "launch",
+          "old": {
+            "body": 55,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 26,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "c56316e76682edb374b7e4470bcf6fed50636a93b154c3e217f426dc40f4935b"
+          },
+          "new": {
+            "body": 47,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 46,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "ee2318801f2ce62ab140cdb9132b26814bd27f0fc1c5b22a8c3b555d1401fb30"
+          },
+          "aba": true
+        },
+        {
+          "view": "front",
+          "state": "fly",
+          "old": {
+            "body": 41,
+            "foot": -9,
+            "calls": [
+              {
+                "index": 23,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "16de2249a491e72ed1aeb7af340110931f7803471e4c14b18f5a85f9d08e6ca6"
+          },
+          "new": {
+            "body": 40,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 48,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "e680bd46ed646730e5c7d934b8d76c56152ff7dc58e666f3eabd98d417817753"
+          },
+          "aba": true
+        },
+        {
+          "view": "front",
+          "state": "slash",
+          "old": {
+            "body": 52,
+            "foot": -3,
+            "calls": [
+              {
+                "index": 30,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "397e1a538fdf54181de9662d015f8983df62246f1d4600c313cd9b4280ef7cbc"
+          },
+          "new": {
+            "body": 57,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 33,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "6324c61d96d19fed7a87d218fcede8ea1c392dbe339df4f4c6452f2b51c48759"
+          },
+          "aba": true
+        },
+        {
+          "view": "front",
+          "state": "land",
+          "old": {
+            "body": 49,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 25,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "52ba33af3e494b05014c0c800d7059736f7ebe36e755590112d58f5d9cfb84ce"
+          },
+          "new": {
+            "body": 48,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 49,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "390e39169f4286a04d778d585a38041c8d40ff1ae482bf9581e96addb928aa12"
+          },
+          "aba": true
+        },
+        {
+          "view": "front",
+          "state": "instinct",
+          "old": {
+            "body": 55,
+            "foot": -1,
+            "calls": [
+              {
+                "index": 36,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "a739cec517360e30833776d473d03f63c216d9103bc6382afe4bfadc43978004"
+          },
+          "new": {
+            "body": 51,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 52,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "c837065c2da1371506514a5e8e8cc327175de33a91af131d6330c334f09daf53"
+          },
+          "aba": true
+        },
+        {
+          "view": "front",
+          "state": "advance",
+          "old": {
+            "body": 62,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 1,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "61bc3fb2b8f3a6830d3bac2d3e688ff16b98bc2d4a3b73fd40a54b254883d04a"
+          },
+          "new": {
+            "body": 59,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 56,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "38c0077bd0ce9929b55c9881ef2681f3c774a89752d72b2f0805f7118b72eca9"
+          },
+          "aba": true
+        },
+        {
+          "view": "front",
+          "state": "invoke",
+          "old": {
+            "body": 60,
+            "foot": 6,
+            "calls": [
+              {
+                "index": 12,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "6910215c0a95271fa93934294f0adf05aa1660a3aaf4fc7d6916a7e2b7021c7c"
+          },
+          "new": {
+            "body": 66,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 60,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "51020a89122714e545ef5ad4f671d8c3e50cbe3c7e7f5e137a28b46dfe47cf0b"
+          },
+          "aba": true
+        },
+        {
+          "view": "front",
+          "state": "exhausted",
+          "old": {
+            "body": 53,
+            "foot": -1,
+            "calls": [
+              {
+                "index": 18,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "914b4087265de2dd5c909531e8e14b2a2d5ea7ba73a1015a81552d1582a15c72"
+          },
+          "new": {
+            "body": 45,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 41,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "addeaabb24169911dc9104afb2bfd826d73a9e63ac0cc4b47b1a7d2a712edfb1"
+          },
+          "aba": true
+        },
+        {
+          "view": "front",
+          "state": "hit",
+          "old": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 20,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "b2452928b3177f80cdffa4675b4961c88984bb8efadd64a7320198ca0f86f26b"
+          },
+          "new": {
+            "body": 56,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 35,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "1b6ca2772998fb45b21a291376ed18da38cdd6bf1b05c3f13c616b96668be99a"
+          },
+          "aba": true
+        },
+        {
+          "view": "front",
+          "state": "death",
+          "old": {
+            "body": 61,
+            "foot": 5,
+            "calls": [
+              {
+                "index": 14,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.9257142857142858,
+                "flip": false
+              }
+            ],
+            "sha256": "86159c0de75a8d95c91ec6419d462cce2a8b4014769df611cb66985cb88bffaf"
+          },
+          "new": {
+            "body": 47,
+            "foot": 1,
+            "calls": [
+              {
+                "index": 37,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.9257142857142858,
+                "flip": false
+              }
+            ],
+            "sha256": "0f575e6cf5aa2c6ebf2f59a46128698d154cba798a25a75aea386ede44172ff0"
+          },
+          "aba": true
+        },
+        {
+          "view": "side",
+          "state": "idle",
+          "old": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 52,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "9ae74891276b4b973a4fa57bbbfd18b59f36b7536e3a920d976ec69ddea9dcac"
+          },
+          "new": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 8,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "99dadc1d9d9b15db2430dfe9e7ab49a893a54cb505c9e2a9d119745bc3e9874b"
+          },
+          "aba": true
+        },
+        {
+          "view": "side",
+          "state": "walk",
+          "old": {
+            "body": 61,
+            "foot": -3,
+            "calls": [
+              {
+                "index": 53,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "644fbcf1c1627144b67ae7dde616798dd6fe5cb2bd9fa790db6eaad7f8bf8a73"
+          },
+          "new": {
+            "body": 59,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 13,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "de4c38c5b5f27a16916d09df4345917c7d3ef29ca39dcf119aea74c4b785bd38"
+          },
+          "aba": true
+        },
+        {
+          "view": "side",
+          "state": "attack",
+          "old": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 6,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "e42f7ff443bda5958cb593916b1f4f0b736f4669083583a7cb923a0c4d653568"
+          },
+          "new": {
+            "body": 55,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 31,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "f7ed52fbefcd15d8c0bfed9df14cf2bc17425cbc1c346e589432493e52ef3ec5"
+          },
+          "aba": true
+        },
+        {
+          "view": "side",
+          "state": "hookPrep",
+          "old": {
+            "body": 54,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 27,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "464b5fc288e3fda606fda59a6367d8a049710045fe4860984d09f934f35de4ef"
+          },
+          "new": {
+            "body": 59,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 43,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "f18ff64e9123eaea6b7f8422f0499d8dd467150ab9a3e3d289fe6bbdb21e57a7"
+          },
+          "aba": true
+        },
+        {
+          "view": "side",
+          "state": "launch",
+          "old": {
+            "body": 55,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 26,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "c56316e76682edb374b7e4470bcf6fed50636a93b154c3e217f426dc40f4935b"
+          },
+          "new": {
+            "body": 47,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 46,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "ee2318801f2ce62ab140cdb9132b26814bd27f0fc1c5b22a8c3b555d1401fb30"
+          },
+          "aba": true
+        },
+        {
+          "view": "side",
+          "state": "fly",
+          "old": {
+            "body": 41,
+            "foot": -9,
+            "calls": [
+              {
+                "index": 23,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "16de2249a491e72ed1aeb7af340110931f7803471e4c14b18f5a85f9d08e6ca6"
+          },
+          "new": {
+            "body": 40,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 48,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "e680bd46ed646730e5c7d934b8d76c56152ff7dc58e666f3eabd98d417817753"
+          },
+          "aba": true
+        },
+        {
+          "view": "side",
+          "state": "slash",
+          "old": {
+            "body": 52,
+            "foot": -3,
+            "calls": [
+              {
+                "index": 30,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "397e1a538fdf54181de9662d015f8983df62246f1d4600c313cd9b4280ef7cbc"
+          },
+          "new": {
+            "body": 57,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 33,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "6324c61d96d19fed7a87d218fcede8ea1c392dbe339df4f4c6452f2b51c48759"
+          },
+          "aba": true
+        },
+        {
+          "view": "side",
+          "state": "land",
+          "old": {
+            "body": 49,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 25,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "52ba33af3e494b05014c0c800d7059736f7ebe36e755590112d58f5d9cfb84ce"
+          },
+          "new": {
+            "body": 48,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 49,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "390e39169f4286a04d778d585a38041c8d40ff1ae482bf9581e96addb928aa12"
+          },
+          "aba": true
+        },
+        {
+          "view": "side",
+          "state": "instinct",
+          "old": {
+            "body": 55,
+            "foot": -1,
+            "calls": [
+              {
+                "index": 36,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "a739cec517360e30833776d473d03f63c216d9103bc6382afe4bfadc43978004"
+          },
+          "new": {
+            "body": 51,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 52,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "c837065c2da1371506514a5e8e8cc327175de33a91af131d6330c334f09daf53"
+          },
+          "aba": true
+        },
+        {
+          "view": "side",
+          "state": "advance",
+          "old": {
+            "body": 62,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 1,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "61bc3fb2b8f3a6830d3bac2d3e688ff16b98bc2d4a3b73fd40a54b254883d04a"
+          },
+          "new": {
+            "body": 59,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 56,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "38c0077bd0ce9929b55c9881ef2681f3c774a89752d72b2f0805f7118b72eca9"
+          },
+          "aba": true
+        },
+        {
+          "view": "side",
+          "state": "invoke",
+          "old": {
+            "body": 60,
+            "foot": 6,
+            "calls": [
+              {
+                "index": 12,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "6910215c0a95271fa93934294f0adf05aa1660a3aaf4fc7d6916a7e2b7021c7c"
+          },
+          "new": {
+            "body": 66,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 60,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "51020a89122714e545ef5ad4f671d8c3e50cbe3c7e7f5e137a28b46dfe47cf0b"
+          },
+          "aba": true
+        },
+        {
+          "view": "side",
+          "state": "exhausted",
+          "old": {
+            "body": 53,
+            "foot": -1,
+            "calls": [
+              {
+                "index": 18,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "914b4087265de2dd5c909531e8e14b2a2d5ea7ba73a1015a81552d1582a15c72"
+          },
+          "new": {
+            "body": 45,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 41,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "addeaabb24169911dc9104afb2bfd826d73a9e63ac0cc4b47b1a7d2a712edfb1"
+          },
+          "aba": true
+        },
+        {
+          "view": "side",
+          "state": "hit",
+          "old": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 20,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "b2452928b3177f80cdffa4675b4961c88984bb8efadd64a7320198ca0f86f26b"
+          },
+          "new": {
+            "body": 56,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 35,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "1b6ca2772998fb45b21a291376ed18da38cdd6bf1b05c3f13c616b96668be99a"
+          },
+          "aba": true
+        },
+        {
+          "view": "side",
+          "state": "death",
+          "old": {
+            "body": 61,
+            "foot": 5,
+            "calls": [
+              {
+                "index": 14,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.9257142857142858,
+                "flip": false
+              }
+            ],
+            "sha256": "86159c0de75a8d95c91ec6419d462cce2a8b4014769df611cb66985cb88bffaf"
+          },
+          "new": {
+            "body": 47,
+            "foot": 1,
+            "calls": [
+              {
+                "index": 37,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.9257142857142858,
+                "flip": false
+              }
+            ],
+            "sha256": "0f575e6cf5aa2c6ebf2f59a46128698d154cba798a25a75aea386ede44172ff0"
+          },
+          "aba": true
+        },
+        {
+          "view": "up",
+          "state": "idle",
+          "old": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 57,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "a7e4157441b9d5aadf62787bb52a1084db10e55f5c2984d3447ee30c72355b9b"
+          },
+          "new": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 15,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "60e703b52fde3da457349ac0799229e999445143b36d9ff30655df102fc1a4f7"
+          },
+          "aba": true
+        },
+        {
+          "view": "up",
+          "state": "walk",
+          "old": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 58,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "5ef5c87c4c8614b08d6fad9720f5cd6e68d98d05944637a1dffc504b41145a15"
+          },
+          "new": {
+            "body": 59,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 20,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "242e91776c513c47fc33bb8a95cb3ea4e44b3ae93cad06f7252b78b8f3430460"
+          },
+          "aba": true
+        },
+        {
+          "view": "up",
+          "state": "attack",
+          "old": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 6,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "e42f7ff443bda5958cb593916b1f4f0b736f4669083583a7cb923a0c4d653568"
+          },
+          "new": {
+            "body": 55,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 31,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "f7ed52fbefcd15d8c0bfed9df14cf2bc17425cbc1c346e589432493e52ef3ec5"
+          },
+          "aba": true
+        },
+        {
+          "view": "up",
+          "state": "hookPrep",
+          "old": {
+            "body": 54,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 27,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "464b5fc288e3fda606fda59a6367d8a049710045fe4860984d09f934f35de4ef"
+          },
+          "new": {
+            "body": 59,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 43,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "f18ff64e9123eaea6b7f8422f0499d8dd467150ab9a3e3d289fe6bbdb21e57a7"
+          },
+          "aba": true
+        },
+        {
+          "view": "up",
+          "state": "launch",
+          "old": {
+            "body": 55,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 26,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "c56316e76682edb374b7e4470bcf6fed50636a93b154c3e217f426dc40f4935b"
+          },
+          "new": {
+            "body": 47,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 46,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "ee2318801f2ce62ab140cdb9132b26814bd27f0fc1c5b22a8c3b555d1401fb30"
+          },
+          "aba": true
+        },
+        {
+          "view": "up",
+          "state": "fly",
+          "old": {
+            "body": 41,
+            "foot": -9,
+            "calls": [
+              {
+                "index": 23,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "16de2249a491e72ed1aeb7af340110931f7803471e4c14b18f5a85f9d08e6ca6"
+          },
+          "new": {
+            "body": 40,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 48,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "e680bd46ed646730e5c7d934b8d76c56152ff7dc58e666f3eabd98d417817753"
+          },
+          "aba": true
+        },
+        {
+          "view": "up",
+          "state": "slash",
+          "old": {
+            "body": 52,
+            "foot": -3,
+            "calls": [
+              {
+                "index": 30,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "397e1a538fdf54181de9662d015f8983df62246f1d4600c313cd9b4280ef7cbc"
+          },
+          "new": {
+            "body": 57,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 33,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "6324c61d96d19fed7a87d218fcede8ea1c392dbe339df4f4c6452f2b51c48759"
+          },
+          "aba": true
+        },
+        {
+          "view": "up",
+          "state": "land",
+          "old": {
+            "body": 49,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 25,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "52ba33af3e494b05014c0c800d7059736f7ebe36e755590112d58f5d9cfb84ce"
+          },
+          "new": {
+            "body": 48,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 49,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "390e39169f4286a04d778d585a38041c8d40ff1ae482bf9581e96addb928aa12"
+          },
+          "aba": true
+        },
+        {
+          "view": "up",
+          "state": "instinct",
+          "old": {
+            "body": 55,
+            "foot": -1,
+            "calls": [
+              {
+                "index": 36,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "a739cec517360e30833776d473d03f63c216d9103bc6382afe4bfadc43978004"
+          },
+          "new": {
+            "body": 51,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 52,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "c837065c2da1371506514a5e8e8cc327175de33a91af131d6330c334f09daf53"
+          },
+          "aba": true
+        },
+        {
+          "view": "up",
+          "state": "advance",
+          "old": {
+            "body": 62,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 1,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "61bc3fb2b8f3a6830d3bac2d3e688ff16b98bc2d4a3b73fd40a54b254883d04a"
+          },
+          "new": {
+            "body": 59,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 56,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "38c0077bd0ce9929b55c9881ef2681f3c774a89752d72b2f0805f7118b72eca9"
+          },
+          "aba": true
+        },
+        {
+          "view": "up",
+          "state": "invoke",
+          "old": {
+            "body": 60,
+            "foot": 6,
+            "calls": [
+              {
+                "index": 12,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "6910215c0a95271fa93934294f0adf05aa1660a3aaf4fc7d6916a7e2b7021c7c"
+          },
+          "new": {
+            "body": 66,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 60,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "51020a89122714e545ef5ad4f671d8c3e50cbe3c7e7f5e137a28b46dfe47cf0b"
+          },
+          "aba": true
+        },
+        {
+          "view": "up",
+          "state": "exhausted",
+          "old": {
+            "body": 53,
+            "foot": -1,
+            "calls": [
+              {
+                "index": 18,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "914b4087265de2dd5c909531e8e14b2a2d5ea7ba73a1015a81552d1582a15c72"
+          },
+          "new": {
+            "body": 45,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 41,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "addeaabb24169911dc9104afb2bfd826d73a9e63ac0cc4b47b1a7d2a712edfb1"
+          },
+          "aba": true
+        },
+        {
+          "view": "up",
+          "state": "hit",
+          "old": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 20,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "b2452928b3177f80cdffa4675b4961c88984bb8efadd64a7320198ca0f86f26b"
+          },
+          "new": {
+            "body": 56,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 35,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "1b6ca2772998fb45b21a291376ed18da38cdd6bf1b05c3f13c616b96668be99a"
+          },
+          "aba": true
+        },
+        {
+          "view": "up",
+          "state": "death",
+          "old": {
+            "body": 61,
+            "foot": 5,
+            "calls": [
+              {
+                "index": 14,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.9257142857142858,
+                "flip": false
+              }
+            ],
+            "sha256": "86159c0de75a8d95c91ec6419d462cce2a8b4014769df611cb66985cb88bffaf"
+          },
+          "new": {
+            "body": 47,
+            "foot": 1,
+            "calls": [
+              {
+                "index": 37,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.9257142857142858,
+                "flip": false
+              }
+            ],
+            "sha256": "0f575e6cf5aa2c6ebf2f59a46128698d154cba798a25a75aea386ede44172ff0"
+          },
+          "aba": true
+        },
+        {
+          "view": "left",
+          "state": "idle",
+          "old": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 47,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "2cb6c9493112b12c390c03f295b64f8dbf9c8f1ab367d798b120e65ae1c5be01"
+          },
+          "new": {
+            "body": 61,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 23,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "9ef7be37a1257d19acc9fa1e2515a5c571cba821816dd3703e341431b97f1449"
+          },
+          "aba": true
+        },
+        {
+          "view": "left",
+          "state": "walk",
+          "old": {
+            "body": 61,
+            "foot": -3,
+            "calls": [
+              {
+                "index": 48,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "0e678dc7501a171cf4151f9833745ec91d945ca8a78a673f77fe75dc7b928995"
+          },
+          "new": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 28,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "58e2016ed90443632a1458b3950d48c1f9f961ac67bd0bb6896d577b84c98aa3"
+          },
+          "aba": true
+        },
+        {
+          "view": "left",
+          "state": "attack",
+          "old": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 6,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": true
+              }
+            ],
+            "sha256": "3a8eabaab7051247a218877f4ca9c4b7583413c5241754b4f0c96569b5f33068"
+          },
+          "new": {
+            "body": 55,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 31,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": true
+              }
+            ],
+            "sha256": "2ecddb24ce89d3241b72305b8e9dbb3232ee2057ac48805535acbe80da0b7992"
+          },
+          "aba": true
+        },
+        {
+          "view": "left",
+          "state": "hookPrep",
+          "old": {
+            "body": 54,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 27,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "464b5fc288e3fda606fda59a6367d8a049710045fe4860984d09f934f35de4ef"
+          },
+          "new": {
+            "body": 59,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 43,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "f18ff64e9123eaea6b7f8422f0499d8dd467150ab9a3e3d289fe6bbdb21e57a7"
+          },
+          "aba": true
+        },
+        {
+          "view": "left",
+          "state": "launch",
+          "old": {
+            "body": 55,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 26,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "c56316e76682edb374b7e4470bcf6fed50636a93b154c3e217f426dc40f4935b"
+          },
+          "new": {
+            "body": 47,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 46,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "ee2318801f2ce62ab140cdb9132b26814bd27f0fc1c5b22a8c3b555d1401fb30"
+          },
+          "aba": true
+        },
+        {
+          "view": "left",
+          "state": "fly",
+          "old": {
+            "body": 41,
+            "foot": -9,
+            "calls": [
+              {
+                "index": 23,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "16de2249a491e72ed1aeb7af340110931f7803471e4c14b18f5a85f9d08e6ca6"
+          },
+          "new": {
+            "body": 40,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 48,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "e680bd46ed646730e5c7d934b8d76c56152ff7dc58e666f3eabd98d417817753"
+          },
+          "aba": true
+        },
+        {
+          "view": "left",
+          "state": "slash",
+          "old": {
+            "body": 52,
+            "foot": -3,
+            "calls": [
+              {
+                "index": 30,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "397e1a538fdf54181de9662d015f8983df62246f1d4600c313cd9b4280ef7cbc"
+          },
+          "new": {
+            "body": 57,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 33,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "6324c61d96d19fed7a87d218fcede8ea1c392dbe339df4f4c6452f2b51c48759"
+          },
+          "aba": true
+        },
+        {
+          "view": "left",
+          "state": "land",
+          "old": {
+            "body": 49,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 25,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": true
+              }
+            ],
+            "sha256": "3bee8a464a8b89c981145d6cf70d9f4a5cc7cdf43df7cf4d59ea0d9cab92b79c"
+          },
+          "new": {
+            "body": 48,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 49,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": true
+              }
+            ],
+            "sha256": "f04c0ada886aa5e6b3514284acb27c71cf30b12c4932a5ba51ca855d06a56e23"
+          },
+          "aba": true
+        },
+        {
+          "view": "left",
+          "state": "instinct",
+          "old": {
+            "body": 55,
+            "foot": -1,
+            "calls": [
+              {
+                "index": 36,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": true
+              }
+            ],
+            "sha256": "a627f650351029364719157d8dcbc427fabbc7d7f1e80c6819c2ae0b04448381"
+          },
+          "new": {
+            "body": 51,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 52,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": true
+              }
+            ],
+            "sha256": "37e2fc25beea63c2f4f0c6a1cc3d79e83e1935f1d8963808478de51f20133bb4"
+          },
+          "aba": true
+        },
+        {
+          "view": "left",
+          "state": "advance",
+          "old": {
+            "body": 62,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 1,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": true
+              }
+            ],
+            "sha256": "90e45f378663b9cfea0aab8e67bc607b54106e1565fac2156caab320cfb63ae0"
+          },
+          "new": {
+            "body": 59,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 56,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": true
+              }
+            ],
+            "sha256": "edb0b3dca2dd568f66c47b8b0c690831a4d4b9d9bd264ec6517c8b0f14a31f84"
+          },
+          "aba": true
+        },
+        {
+          "view": "left",
+          "state": "invoke",
+          "old": {
+            "body": 60,
+            "foot": 6,
+            "calls": [
+              {
+                "index": 12,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": true
+              }
+            ],
+            "sha256": "e21aaee991b7c2dd8b20e96109642c6eaf548b13408310bb6d908f38aebb6c96"
+          },
+          "new": {
+            "body": 66,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 60,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": true
+              }
+            ],
+            "sha256": "114974c33fac7b5d9ffb8ed7ab41db1aff4704e6b3e71cd016afa75a49985af2"
+          },
+          "aba": true
+        },
+        {
+          "view": "left",
+          "state": "exhausted",
+          "old": {
+            "body": 53,
+            "foot": -1,
+            "calls": [
+              {
+                "index": 18,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": true
+              }
+            ],
+            "sha256": "43c55b8fc8ffa60680662947778d45e0584313687e7b905d4925d7d20ab8b0ba"
+          },
+          "new": {
+            "body": 45,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 41,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": true
+              }
+            ],
+            "sha256": "d5c8133141dd00773bb39549ce9fe8fa02338c5ea77f4a1cfcacec3ad2e9cf00"
+          },
+          "aba": true
+        },
+        {
+          "view": "left",
+          "state": "hit",
+          "old": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 20,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "b2452928b3177f80cdffa4675b4961c88984bb8efadd64a7320198ca0f86f26b"
+          },
+          "new": {
+            "body": 56,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 35,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "1b6ca2772998fb45b21a291376ed18da38cdd6bf1b05c3f13c616b96668be99a"
+          },
+          "aba": true
+        },
+        {
+          "view": "left",
+          "state": "death",
+          "old": {
+            "body": 61,
+            "foot": 5,
+            "calls": [
+              {
+                "index": 14,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.9257142857142858,
+                "flip": false
+              }
+            ],
+            "sha256": "86159c0de75a8d95c91ec6419d462cce2a8b4014769df611cb66985cb88bffaf"
+          },
+          "new": {
+            "body": 47,
+            "foot": 1,
+            "calls": [
+              {
+                "index": 37,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.9257142857142858,
+                "flip": false
+              }
+            ],
+            "sha256": "0f575e6cf5aa2c6ebf2f59a46128698d154cba798a25a75aea386ede44172ff0"
+          },
+          "aba": true
+        }
+      ],
+      "native": [
+        {
+          "index": 0,
+          "w": 192,
+          "h": 128,
+          "opaque": 2730,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.02,
+            "3": 1,
+            "4": 1.01,
+            "5": 1.04,
+            "6": 1.02,
+            "7": 1.02,
+            "8": 1.04
+          },
+          "tonos": 319,
+          "suave": 0.21,
+          "aa": 0,
+          "ruido": 123.1,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 1,
+          "w": 192,
+          "h": 128,
+          "opaque": 2677,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.03,
+            "3": 1.01,
+            "4": 1,
+            "5": 1.01,
+            "6": 1.01,
+            "7": 1.02,
+            "8": 1.01
+          },
+          "tonos": 312,
+          "suave": 0.208,
+          "aa": 0,
+          "ruido": 124,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 2,
+          "w": 192,
+          "h": 128,
+          "opaque": 2621,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1,
+            "4": 1.03,
+            "5": 1.02,
+            "6": 1.03,
+            "7": 1.01,
+            "8": 1.02
+          },
+          "tonos": 318,
+          "suave": 0.197,
+          "aa": 0,
+          "ruido": 111.8,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 3,
+          "w": 192,
+          "h": 128,
+          "opaque": 2715,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1,
+            "3": 1.03,
+            "4": 1.02,
+            "5": 1.02,
+            "6": 1.03,
+            "7": 1,
+            "8": 1.01
+          },
+          "tonos": 321,
+          "suave": 0.211,
+          "aa": 0,
+          "ruido": 123,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 4,
+          "w": 192,
+          "h": 128,
+          "opaque": 2740,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.04,
+            "3": 1.01,
+            "4": 1.02,
+            "5": 1.04,
+            "6": 1.01,
+            "7": 1,
+            "8": 1.02
+          },
+          "tonos": 321,
+          "suave": 0.213,
+          "aa": 0,
+          "ruido": 112.8,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 5,
+          "w": 192,
+          "h": 128,
+          "opaque": 2711,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.02,
+            "3": 1.01,
+            "4": 1,
+            "5": 1.01,
+            "6": 1.01,
+            "7": 1.01,
+            "8": 1
+          },
+          "tonos": 331,
+          "suave": 0.217,
+          "aa": 0,
+          "ruido": 111,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 6,
+          "w": 192,
+          "h": 128,
+          "opaque": 2734,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1.04,
+            "4": 1.02,
+            "5": 1.01,
+            "6": 1.01,
+            "7": 1.03,
+            "8": 1.01
+          },
+          "tonos": 321,
+          "suave": 0.217,
+          "aa": 0,
+          "ruido": 124,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 7,
+          "w": 192,
+          "h": 128,
+          "opaque": 2725,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.02,
+            "3": 1.02,
+            "4": 1.04,
+            "5": 1.03,
+            "6": 1.01,
+            "7": 1.04,
+            "8": 1.02
+          },
+          "tonos": 327,
+          "suave": 0.209,
+          "aa": 0,
+          "ruido": 101.7,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 8,
+          "w": 192,
+          "h": 128,
+          "opaque": 2358,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1,
+            "3": 1.03,
+            "4": 1,
+            "5": 1.02,
+            "6": 1.01,
+            "7": 1.01,
+            "8": 1.04
+          },
+          "tonos": 259,
+          "suave": 0.3,
+          "aa": 0,
+          "ruido": 104.3,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 9,
+          "w": 192,
+          "h": 128,
+          "opaque": 2407,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.06,
+            "3": 1.03,
+            "4": 1.01,
+            "5": 1,
+            "6": 1.08,
+            "7": 1.03,
+            "8": 1.01
+          },
+          "tonos": 283,
+          "suave": 0.28,
+          "aa": 0,
+          "ruido": 101,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 10,
+          "w": 192,
+          "h": 128,
+          "opaque": 2331,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.05,
+            "3": 1.07,
+            "4": 1.01,
+            "5": 1.01,
+            "6": 1.06,
+            "7": 1.01,
+            "8": 1.04
+          },
+          "tonos": 267,
+          "suave": 0.3,
+          "aa": 0,
+          "ruido": 109.4,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 11,
+          "w": 192,
+          "h": 128,
+          "opaque": 2370,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.05,
+            "3": 1.01,
+            "4": 1.05,
+            "5": 1.06,
+            "6": 1.06,
+            "7": 1.01,
+            "8": 1.04
+          },
+          "tonos": 262,
+          "suave": 0.309,
+          "aa": 0,
+          "ruido": 90.7,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 12,
+          "w": 192,
+          "h": 128,
+          "opaque": 2387,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1.01,
+            "4": 1.04,
+            "5": 1.03,
+            "6": 1.04,
+            "7": 1.06,
+            "8": 1.04
+          },
+          "tonos": 260,
+          "suave": 0.303,
+          "aa": 0,
+          "ruido": 109.8,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 13,
+          "w": 192,
+          "h": 128,
+          "opaque": 2573,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.04,
+            "3": 1.01,
+            "4": 1.01,
+            "5": 1.01,
+            "6": 1.06,
+            "7": 1.03,
+            "8": 1.03
+          },
+          "tonos": 253,
+          "suave": 0.316,
+          "aa": 0,
+          "ruido": 101,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 14,
+          "w": 192,
+          "h": 128,
+          "opaque": 2562,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.08,
+            "3": 1.05,
+            "4": 1.05,
+            "5": 1,
+            "6": 1.04,
+            "7": 1.04,
+            "8": 1
+          },
+          "tonos": 267,
+          "suave": 0.31,
+          "aa": 0,
+          "ruido": 107.3,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 15,
+          "w": 192,
+          "h": 128,
+          "opaque": 3109,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.03,
+            "3": 1.01,
+            "4": 1.02,
+            "5": 1.01,
+            "6": 1.04,
+            "7": 1,
+            "8": 1.01
+          },
+          "tonos": 251,
+          "suave": 0.358,
+          "aa": 0,
+          "ruido": 90.4,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 16,
+          "w": 192,
+          "h": 128,
+          "opaque": 2924,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.05,
+            "3": 1.01,
+            "4": 1.04,
+            "5": 1.01,
+            "6": 1.05,
+            "7": 1.01,
+            "8": 1.07
+          },
+          "tonos": 229,
+          "suave": 0.361,
+          "aa": 0,
+          "ruido": 102.3,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 17,
+          "w": 192,
+          "h": 128,
+          "opaque": 3073,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1.01,
+            "4": 1.03,
+            "5": 1.02,
+            "6": 1.01,
+            "7": 1.01,
+            "8": 1
+          },
+          "tonos": 235,
+          "suave": 0.365,
+          "aa": 0,
+          "ruido": 92.1,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 18,
+          "w": 192,
+          "h": 128,
+          "opaque": 3001,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1.01,
+            "4": 1.01,
+            "5": 1,
+            "6": 1.04,
+            "7": 1.01,
+            "8": 1
+          },
+          "tonos": 245,
+          "suave": 0.357,
+          "aa": 0,
+          "ruido": 95,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 19,
+          "w": 192,
+          "h": 128,
+          "opaque": 2975,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.06,
+            "3": 1.02,
+            "4": 1.07,
+            "5": 1.03,
+            "6": 1.03,
+            "7": 1.05,
+            "8": 1.03
+          },
+          "tonos": 250,
+          "suave": 0.366,
+          "aa": 0,
+          "ruido": 95.5,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 20,
+          "w": 192,
+          "h": 128,
+          "opaque": 2780,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1.02,
+            "4": 1.04,
+            "5": 1.01,
+            "6": 1.02,
+            "7": 1.06,
+            "8": 1
+          },
+          "tonos": 239,
+          "suave": 0.337,
+          "aa": 0,
+          "ruido": 95.7,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 21,
+          "w": 192,
+          "h": 128,
+          "opaque": 2890,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1,
+            "3": 1.01,
+            "4": 1.05,
+            "5": 1.01,
+            "6": 1.04,
+            "7": 1.09,
+            "8": 1.01
+          },
+          "tonos": 256,
+          "suave": 0.359,
+          "aa": 0,
+          "ruido": 97.6,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 22,
+          "w": 192,
+          "h": 128,
+          "opaque": 2940,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.12,
+            "3": 1.03,
+            "4": 1.01,
+            "5": 1.02,
+            "6": 1.06,
+            "7": 1.03,
+            "8": 1.01
+          },
+          "tonos": 242,
+          "suave": 0.353,
+          "aa": 0,
+          "ruido": 91.2,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 23,
+          "w": 192,
+          "h": 128,
+          "opaque": 2509,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.03,
+            "3": 1.04,
+            "4": 1,
+            "5": 1.07,
+            "6": 1.02,
+            "7": 1.03,
+            "8": 1.2
+          },
+          "tonos": 274,
+          "suave": 0.295,
+          "aa": 0,
+          "ruido": 99.2,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 24,
+          "w": 192,
+          "h": 128,
+          "opaque": 2541,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.03,
+            "3": 1.03,
+            "4": 1.03,
+            "5": 1.01,
+            "6": 1.01,
+            "7": 1.09,
+            "8": 1.04
+          },
+          "tonos": 276,
+          "suave": 0.276,
+          "aa": 0,
+          "ruido": 92.9,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 25,
+          "w": 192,
+          "h": 128,
+          "opaque": 2498,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1.03,
+            "4": 1,
+            "5": 1,
+            "6": 1.07,
+            "7": 1.03,
+            "8": 1.02
+          },
+          "tonos": 265,
+          "suave": 0.303,
+          "aa": 0,
+          "ruido": 106.9,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 26,
+          "w": 192,
+          "h": 128,
+          "opaque": 2463,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1.02,
+            "4": 1.01,
+            "5": 1.09,
+            "6": 1.13,
+            "7": 1.03,
+            "8": 1.04
+          },
+          "tonos": 271,
+          "suave": 0.285,
+          "aa": 0,
+          "ruido": 90.9,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 27,
+          "w": 192,
+          "h": 128,
+          "opaque": 2549,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.03,
+            "3": 1.01,
+            "4": 1.01,
+            "5": 1.01,
+            "6": 1.01,
+            "7": 1.03,
+            "8": 1.06
+          },
+          "tonos": 266,
+          "suave": 0.305,
+          "aa": 0,
+          "ruido": 105.1,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 28,
+          "w": 192,
+          "h": 128,
+          "opaque": 2592,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.04,
+            "3": 1.05,
+            "4": 1,
+            "5": 1.01,
+            "6": 1,
+            "7": 1.04,
+            "8": 1.02
+          },
+          "tonos": 261,
+          "suave": 0.311,
+          "aa": 0,
+          "ruido": 110.3,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 29,
+          "w": 192,
+          "h": 128,
+          "opaque": 2559,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1.05,
+            "4": 1.01,
+            "5": 1,
+            "6": 1.04,
+            "7": 1.12,
+            "8": 1.02
+          },
+          "tonos": 276,
+          "suave": 0.302,
+          "aa": 0,
+          "ruido": 90.7,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 30,
+          "w": 192,
+          "h": 128,
+          "opaque": 2605,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.03,
+            "3": 1.06,
+            "4": 1.01,
+            "5": 1.01,
+            "6": 1.03,
+            "7": 1.08,
+            "8": 1.04
+          },
+          "tonos": 271,
+          "suave": 0.31,
+          "aa": 0,
+          "ruido": 97.1,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 31,
+          "w": 192,
+          "h": 128,
+          "opaque": 2951,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1,
+            "3": 1.04,
+            "4": 1.01,
+            "5": 1.01,
+            "6": 1.06,
+            "7": 1,
+            "8": 1.02
+          },
+          "tonos": 333,
+          "suave": 0.223,
+          "aa": 0,
+          "ruido": 129.8,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 32,
+          "w": 192,
+          "h": 128,
+          "opaque": 2916,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1.01,
+            "4": 1.04,
+            "5": 1.05,
+            "6": 1,
+            "7": 1.01,
+            "8": 1.01
+          },
+          "tonos": 290,
+          "suave": 0.225,
+          "aa": 0,
+          "ruido": 113.9,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 33,
+          "w": 192,
+          "h": 128,
+          "opaque": 3017,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1,
+            "3": 1.01,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1.02,
+            "8": 1
+          },
+          "tonos": 308,
+          "suave": 0.223,
+          "aa": 0,
+          "ruido": 125.3,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 34,
+          "w": 192,
+          "h": 128,
+          "opaque": 2767,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1,
+            "3": 1.05,
+            "4": 1,
+            "5": 1.03,
+            "6": 1,
+            "7": 1.06,
+            "8": 1
+          },
+          "tonos": 327,
+          "suave": 0.213,
+          "aa": 0,
+          "ruido": 125,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 35,
+          "w": 192,
+          "h": 128,
+          "opaque": 3132,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1,
+            "3": 1,
+            "4": 1.03,
+            "5": 1.11,
+            "6": 1.01,
+            "7": 1.06,
+            "8": 1.01
+          },
+          "tonos": 302,
+          "suave": 0.209,
+          "aa": 0,
+          "ruido": 120.1,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 36,
+          "w": 192,
+          "h": 128,
+          "opaque": 3017,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1,
+            "3": 1.03,
+            "4": 1.02,
+            "5": 1.01,
+            "6": 1,
+            "7": 1.01,
+            "8": 1
+          },
+          "tonos": 322,
+          "suave": 0.182,
+          "aa": 0,
+          "ruido": 124,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 37,
+          "w": 192,
+          "h": 128,
+          "opaque": 2490,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.03,
+            "3": 1.05,
+            "4": 1.07,
+            "5": 1.01,
+            "6": 1.14,
+            "7": 1,
+            "8": 1.01
+          },
+          "tonos": 288,
+          "suave": 0.219,
+          "aa": 0,
+          "ruido": 115.7,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 38,
+          "w": 192,
+          "h": 128,
+          "opaque": 1995,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.02,
+            "3": 1.02,
+            "4": 1.02,
+            "5": 1.04,
+            "6": 1.03,
+            "7": 1.06,
+            "8": 1.02
+          },
+          "tonos": 295,
+          "suave": 0.177,
+          "aa": 0,
+          "ruido": 103.3,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 39,
+          "w": 192,
+          "h": 128,
+          "opaque": 3278,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.02,
+            "3": 1.01,
+            "4": 1.01,
+            "5": 1.07,
+            "6": 1,
+            "7": 1.02,
+            "8": 1.05
+          },
+          "tonos": 365,
+          "suave": 0.207,
+          "aa": 0,
+          "ruido": 105.9,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 40,
+          "w": 192,
+          "h": 128,
+          "opaque": 2819,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.04,
+            "3": 1,
+            "4": 1.01,
+            "5": 1.01,
+            "6": 1.08,
+            "7": 1.13,
+            "8": 1.01
+          },
+          "tonos": 315,
+          "suave": 0.235,
+          "aa": 0,
+          "ruido": 97.2,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 41,
+          "w": 192,
+          "h": 128,
+          "opaque": 2510,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.04,
+            "3": 1.1,
+            "4": 1.02,
+            "5": 1,
+            "6": 1.18,
+            "7": 1.04,
+            "8": 1.02
+          },
+          "tonos": 308,
+          "suave": 0.242,
+          "aa": 0,
+          "ruido": 106,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 42,
+          "w": 192,
+          "h": 128,
+          "opaque": 3135,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1.06,
+            "4": 1.04,
+            "5": 1.07,
+            "6": 1.02,
+            "7": 1.02,
+            "8": 1.03
+          },
+          "tonos": 370,
+          "suave": 0.201,
+          "aa": 0,
+          "ruido": 104.3,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 43,
+          "w": 192,
+          "h": 128,
+          "opaque": 3474,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1.01,
+            "4": 1.01,
+            "5": 1.06,
+            "6": 1.02,
+            "7": 1.19,
+            "8": 1.03
+          },
+          "tonos": 314,
+          "suave": 0.25,
+          "aa": 0,
+          "ruido": 107.1,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 44,
+          "w": 192,
+          "h": 128,
+          "opaque": 3634,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.04,
+            "3": 1.01,
+            "4": 1.02,
+            "5": 1,
+            "6": 1,
+            "7": 1.04,
+            "8": 1.07
+          },
+          "tonos": 325,
+          "suave": 0.252,
+          "aa": 0,
+          "ruido": 109.2,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 45,
+          "w": 192,
+          "h": 128,
+          "opaque": 3153,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.05,
+            "3": 1.01,
+            "4": 1.08,
+            "5": 1.05,
+            "6": 1,
+            "7": 1.06,
+            "8": 1.01
+          },
+          "tonos": 304,
+          "suave": 0.261,
+          "aa": 0,
+          "ruido": 97.7,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 46,
+          "w": 192,
+          "h": 128,
+          "opaque": 2701,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.02,
+            "3": 1.02,
+            "4": 1,
+            "5": 1.01,
+            "6": 1.01,
+            "7": 1.03,
+            "8": 1.02
+          },
+          "tonos": 264,
+          "suave": 0.268,
+          "aa": 0,
+          "ruido": 90.3,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 47,
+          "w": 192,
+          "h": 128,
+          "opaque": 2935,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.02,
+            "3": 1.03,
+            "4": 1.01,
+            "5": 1.01,
+            "6": 1,
+            "7": 1.01,
+            "8": 1.06
+          },
+          "tonos": 274,
+          "suave": 0.286,
+          "aa": 0,
+          "ruido": 97.1,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 48,
+          "w": 192,
+          "h": 128,
+          "opaque": 2866,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1.05,
+            "4": 1.01,
+            "5": 1.02,
+            "6": 1.01,
+            "7": 1.01,
+            "8": 1.04
+          },
+          "tonos": 250,
+          "suave": 0.289,
+          "aa": 0,
+          "ruido": 90,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 49,
+          "w": 192,
+          "h": 128,
+          "opaque": 2703,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1,
+            "4": 1.01,
+            "5": 1,
+            "6": 1.06,
+            "7": 1.03,
+            "8": 1.02
+          },
+          "tonos": 278,
+          "suave": 0.249,
+          "aa": 0,
+          "ruido": 105.4,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 50,
+          "w": 192,
+          "h": 128,
+          "opaque": 3164,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.02,
+            "3": 1,
+            "4": 1.02,
+            "5": 1.06,
+            "6": 1.02,
+            "7": 1.1,
+            "8": 1.01
+          },
+          "tonos": 309,
+          "suave": 0.248,
+          "aa": 0,
+          "ruido": 111.3,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 51,
+          "w": 192,
+          "h": 128,
+          "opaque": 3010,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1,
+            "4": 1,
+            "5": 1.04,
+            "6": 1.01,
+            "7": 1.07,
+            "8": 1.01
+          },
+          "tonos": 297,
+          "suave": 0.22,
+          "aa": 0,
+          "ruido": 113,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 52,
+          "w": 192,
+          "h": 128,
+          "opaque": 2825,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.02,
+            "3": 1.02,
+            "4": 1.01,
+            "5": 1.02,
+            "6": 1.05,
+            "7": 1.07,
+            "8": 1.08
+          },
+          "tonos": 290,
+          "suave": 0.25,
+          "aa": 0,
+          "ruido": 110.1,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 53,
+          "w": 192,
+          "h": 128,
+          "opaque": 3055,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.02,
+            "3": 1.07,
+            "4": 1.03,
+            "5": 1,
+            "6": 1.03,
+            "7": 1.03,
+            "8": 1.03
+          },
+          "tonos": 322,
+          "suave": 0.251,
+          "aa": 0,
+          "ruido": 99.8,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 54,
+          "w": 192,
+          "h": 128,
+          "opaque": 3043,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.02,
+            "3": 1.03,
+            "4": 1.01,
+            "5": 1.07,
+            "6": 1.07,
+            "7": 1,
+            "8": 1
+          },
+          "tonos": 311,
+          "suave": 0.25,
+          "aa": 0,
+          "ruido": 104.2,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 55,
+          "w": 192,
+          "h": 128,
+          "opaque": 3304,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1.01,
+            "4": 1.02,
+            "5": 1,
+            "6": 1.06,
+            "7": 1.01,
+            "8": 1.16
+          },
+          "tonos": 322,
+          "suave": 0.193,
+          "aa": 0,
+          "ruido": 120.8,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 56,
+          "w": 192,
+          "h": 128,
+          "opaque": 3500,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.02,
+            "3": 1.01,
+            "4": 1,
+            "5": 1.02,
+            "6": 1.02,
+            "7": 1.06,
+            "8": 1.06
+          },
+          "tonos": 328,
+          "suave": 0.223,
+          "aa": 0,
+          "ruido": 104.9,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 57,
+          "w": 192,
+          "h": 128,
+          "opaque": 3012,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.05,
+            "3": 1.05,
+            "4": 1.02,
+            "5": 1.05,
+            "6": 1.05,
+            "7": 1.04,
+            "8": 1.02
+          },
+          "tonos": 317,
+          "suave": 0.233,
+          "aa": 0,
+          "ruido": 112.5,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 58,
+          "w": 192,
+          "h": 128,
+          "opaque": 2895,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.05,
+            "3": 1.02,
+            "4": 1.04,
+            "5": 1.02,
+            "6": 1.08,
+            "7": 1.18,
+            "8": 1.03
+          },
+          "tonos": 287,
+          "suave": 0.256,
+          "aa": 0,
+          "ruido": 113.6,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 59,
+          "w": 192,
+          "h": 128,
+          "opaque": 3346,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.02,
+            "3": 1.04,
+            "4": 1.06,
+            "5": 1.02,
+            "6": 1.01,
+            "7": 1.02,
+            "8": 1.02
+          },
+          "tonos": 339,
+          "suave": 0.229,
+          "aa": 0,
+          "ruido": 106.1,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 60,
+          "w": 192,
+          "h": 128,
+          "opaque": 3244,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1,
+            "3": 1.03,
+            "4": 1.01,
+            "5": 1.02,
+            "6": 1.03,
+            "7": 1.01,
+            "8": 1.01
+          },
+          "tonos": 356,
+          "suave": 0.186,
+          "aa": 0,
+          "ruido": 114.7,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 61,
+          "w": 192,
+          "h": 128,
+          "opaque": 3186,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1.01,
+            "4": 1,
+            "5": 1.01,
+            "6": 1.01,
+            "7": 1.04,
+            "8": 1
+          },
+          "tonos": 319,
+          "suave": 0.216,
+          "aa": 0,
+          "ruido": 115.8,
+          "eff": 0.78,
+          "issues": []
+        }
+      ]
+    },
+    {
+      "mobile": true,
+      "errors": [],
+      "reference": {
+        "body": 59,
+        "foot": -2,
+        "calls": [
+          {
+            "index": 0,
+            "url": "http://127.0.0.1:8911/assets/sprites/champions/tanque/codex-v1/atlas.png?v=979c6ea2",
+            "scale": 0.8990993852346716,
+            "flip": false
+          }
+        ],
+        "sha256": "21a1d09d6aba24c37a5f1837de924487a01180e37a3251dcef7ddc702182caab"
+      },
+      "initial": [
+        {
+          "view": "front",
+          "body": 60,
+          "foot": -2,
+          "calls": [
+            {
+              "index": 0,
+              "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+              "scale": 0.7802845512117659,
+              "flip": false
+            }
+          ],
+          "sha256": "ecd1f7e6009178b194d0db5d2a77450fc5e82ffcd2dce53ca459d072ea5f310f"
+        },
+        {
+          "view": "side",
+          "body": 60,
+          "foot": -2,
+          "calls": [
+            {
+              "index": 8,
+              "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+              "scale": 0.7802845512117659,
+              "flip": false
+            }
+          ],
+          "sha256": "99dadc1d9d9b15db2430dfe9e7ab49a893a54cb505c9e2a9d119745bc3e9874b"
+        },
+        {
+          "view": "up",
+          "body": 60,
+          "foot": -2,
+          "calls": [
+            {
+              "index": 15,
+              "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+              "scale": 0.7802845512117659,
+              "flip": false
+            }
+          ],
+          "sha256": "60e703b52fde3da457349ac0799229e999445143b36d9ff30655df102fc1a4f7"
+        },
+        {
+          "view": "left",
+          "body": 61,
+          "foot": -2,
+          "calls": [
+            {
+              "index": 23,
+              "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+              "scale": 0.7802845512117659,
+              "flip": false
+            }
+          ],
+          "sha256": "9ef7be37a1257d19acc9fa1e2515a5c571cba821816dd3703e341431b97f1449"
+        }
+      ],
+      "idle": [
+        {
+          "view": "front",
+          "body": 60,
+          "foot": -2,
+          "calls": [
+            {
+              "index": 0,
+              "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+              "scale": 0.7802845512117659,
+              "flip": false
+            }
+          ],
+          "pass": true,
+          "sha256": "ecd1f7e6009178b194d0db5d2a77450fc5e82ffcd2dce53ca459d072ea5f310f"
+        },
+        {
+          "view": "side",
+          "body": 60,
+          "foot": -2,
+          "calls": [
+            {
+              "index": 8,
+              "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+              "scale": 0.7802845512117659,
+              "flip": false
+            }
+          ],
+          "pass": true,
+          "sha256": "99dadc1d9d9b15db2430dfe9e7ab49a893a54cb505c9e2a9d119745bc3e9874b"
+        },
+        {
+          "view": "up",
+          "body": 60,
+          "foot": -2,
+          "calls": [
+            {
+              "index": 15,
+              "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+              "scale": 0.7802845512117659,
+              "flip": false
+            }
+          ],
+          "pass": true,
+          "sha256": "60e703b52fde3da457349ac0799229e999445143b36d9ff30655df102fc1a4f7"
+        },
+        {
+          "view": "left",
+          "body": 61,
+          "foot": -2,
+          "calls": [
+            {
+              "index": 23,
+              "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+              "scale": 0.7802845512117659,
+              "flip": false
+            }
+          ],
+          "pass": true,
+          "sha256": "9ef7be37a1257d19acc9fa1e2515a5c571cba821816dd3703e341431b97f1449"
+        }
+      ],
+      "calibration": [],
+      "normalization": {
+        "front": [
+          0.8429,
+          -2.84
+        ],
+        "side": [
+          0.8429,
+          -2.84
+        ],
+        "up": [
+          0.8429,
+          -2.84
+        ]
+      },
+      "rows": [
+        {
+          "view": "front",
+          "state": "idle",
+          "old": {
+            "body": 59,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 31,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "e2660545db4254932925f8a98f2d02682dbf8a4972f74236a101c4a424c5cd66"
+          },
+          "new": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 0,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "ecd1f7e6009178b194d0db5d2a77450fc5e82ffcd2dce53ca459d072ea5f310f"
+          },
+          "aba": true
+        },
+        {
+          "view": "front",
+          "state": "walk",
+          "old": {
+            "body": 59,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 43,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "52fb77e33eb15732f66f258c19a60f729c9fd489aa1e6729032f95b2d0109394"
+          },
+          "new": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 5,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "c19e787939e55c90ea22d335d6f34e7dccf2806108ee5889185cadc35ff9e3d7"
+          },
+          "aba": true
+        },
+        {
+          "view": "front",
+          "state": "attack",
+          "old": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 6,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "e42f7ff443bda5958cb593916b1f4f0b736f4669083583a7cb923a0c4d653568"
+          },
+          "new": {
+            "body": 55,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 31,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "f7ed52fbefcd15d8c0bfed9df14cf2bc17425cbc1c346e589432493e52ef3ec5"
+          },
+          "aba": true
+        },
+        {
+          "view": "front",
+          "state": "hookPrep",
+          "old": {
+            "body": 54,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 27,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "464b5fc288e3fda606fda59a6367d8a049710045fe4860984d09f934f35de4ef"
+          },
+          "new": {
+            "body": 59,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 43,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "f18ff64e9123eaea6b7f8422f0499d8dd467150ab9a3e3d289fe6bbdb21e57a7"
+          },
+          "aba": true
+        },
+        {
+          "view": "front",
+          "state": "launch",
+          "old": {
+            "body": 55,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 26,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "c56316e76682edb374b7e4470bcf6fed50636a93b154c3e217f426dc40f4935b"
+          },
+          "new": {
+            "body": 47,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 46,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "ee2318801f2ce62ab140cdb9132b26814bd27f0fc1c5b22a8c3b555d1401fb30"
+          },
+          "aba": true
+        },
+        {
+          "view": "front",
+          "state": "fly",
+          "old": {
+            "body": 41,
+            "foot": -9,
+            "calls": [
+              {
+                "index": 23,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "16de2249a491e72ed1aeb7af340110931f7803471e4c14b18f5a85f9d08e6ca6"
+          },
+          "new": {
+            "body": 40,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 48,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "e680bd46ed646730e5c7d934b8d76c56152ff7dc58e666f3eabd98d417817753"
+          },
+          "aba": true
+        },
+        {
+          "view": "front",
+          "state": "slash",
+          "old": {
+            "body": 52,
+            "foot": -3,
+            "calls": [
+              {
+                "index": 30,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "397e1a538fdf54181de9662d015f8983df62246f1d4600c313cd9b4280ef7cbc"
+          },
+          "new": {
+            "body": 57,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 33,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "6324c61d96d19fed7a87d218fcede8ea1c392dbe339df4f4c6452f2b51c48759"
+          },
+          "aba": true
+        },
+        {
+          "view": "front",
+          "state": "land",
+          "old": {
+            "body": 49,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 25,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "52ba33af3e494b05014c0c800d7059736f7ebe36e755590112d58f5d9cfb84ce"
+          },
+          "new": {
+            "body": 48,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 49,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "390e39169f4286a04d778d585a38041c8d40ff1ae482bf9581e96addb928aa12"
+          },
+          "aba": true
+        },
+        {
+          "view": "front",
+          "state": "instinct",
+          "old": {
+            "body": 55,
+            "foot": -1,
+            "calls": [
+              {
+                "index": 36,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "a739cec517360e30833776d473d03f63c216d9103bc6382afe4bfadc43978004"
+          },
+          "new": {
+            "body": 51,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 52,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "c837065c2da1371506514a5e8e8cc327175de33a91af131d6330c334f09daf53"
+          },
+          "aba": true
+        },
+        {
+          "view": "front",
+          "state": "advance",
+          "old": {
+            "body": 62,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 1,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "61bc3fb2b8f3a6830d3bac2d3e688ff16b98bc2d4a3b73fd40a54b254883d04a"
+          },
+          "new": {
+            "body": 59,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 56,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "38c0077bd0ce9929b55c9881ef2681f3c774a89752d72b2f0805f7118b72eca9"
+          },
+          "aba": true
+        },
+        {
+          "view": "front",
+          "state": "invoke",
+          "old": {
+            "body": 60,
+            "foot": 6,
+            "calls": [
+              {
+                "index": 12,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "6910215c0a95271fa93934294f0adf05aa1660a3aaf4fc7d6916a7e2b7021c7c"
+          },
+          "new": {
+            "body": 66,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 60,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "51020a89122714e545ef5ad4f671d8c3e50cbe3c7e7f5e137a28b46dfe47cf0b"
+          },
+          "aba": true
+        },
+        {
+          "view": "front",
+          "state": "exhausted",
+          "old": {
+            "body": 53,
+            "foot": -1,
+            "calls": [
+              {
+                "index": 18,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "914b4087265de2dd5c909531e8e14b2a2d5ea7ba73a1015a81552d1582a15c72"
+          },
+          "new": {
+            "body": 45,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 41,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "addeaabb24169911dc9104afb2bfd826d73a9e63ac0cc4b47b1a7d2a712edfb1"
+          },
+          "aba": true
+        },
+        {
+          "view": "front",
+          "state": "hit",
+          "old": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 20,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "b2452928b3177f80cdffa4675b4961c88984bb8efadd64a7320198ca0f86f26b"
+          },
+          "new": {
+            "body": 56,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 35,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "1b6ca2772998fb45b21a291376ed18da38cdd6bf1b05c3f13c616b96668be99a"
+          },
+          "aba": true
+        },
+        {
+          "view": "front",
+          "state": "death",
+          "old": {
+            "body": 61,
+            "foot": 5,
+            "calls": [
+              {
+                "index": 14,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.9257142857142858,
+                "flip": false
+              }
+            ],
+            "sha256": "86159c0de75a8d95c91ec6419d462cce2a8b4014769df611cb66985cb88bffaf"
+          },
+          "new": {
+            "body": 47,
+            "foot": 1,
+            "calls": [
+              {
+                "index": 37,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.9257142857142858,
+                "flip": false
+              }
+            ],
+            "sha256": "0f575e6cf5aa2c6ebf2f59a46128698d154cba798a25a75aea386ede44172ff0"
+          },
+          "aba": true
+        },
+        {
+          "view": "side",
+          "state": "idle",
+          "old": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 52,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "9ae74891276b4b973a4fa57bbbfd18b59f36b7536e3a920d976ec69ddea9dcac"
+          },
+          "new": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 8,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "99dadc1d9d9b15db2430dfe9e7ab49a893a54cb505c9e2a9d119745bc3e9874b"
+          },
+          "aba": true
+        },
+        {
+          "view": "side",
+          "state": "walk",
+          "old": {
+            "body": 61,
+            "foot": -3,
+            "calls": [
+              {
+                "index": 53,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "644fbcf1c1627144b67ae7dde616798dd6fe5cb2bd9fa790db6eaad7f8bf8a73"
+          },
+          "new": {
+            "body": 59,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 13,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "de4c38c5b5f27a16916d09df4345917c7d3ef29ca39dcf119aea74c4b785bd38"
+          },
+          "aba": true
+        },
+        {
+          "view": "side",
+          "state": "attack",
+          "old": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 6,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "e42f7ff443bda5958cb593916b1f4f0b736f4669083583a7cb923a0c4d653568"
+          },
+          "new": {
+            "body": 55,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 31,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "f7ed52fbefcd15d8c0bfed9df14cf2bc17425cbc1c346e589432493e52ef3ec5"
+          },
+          "aba": true
+        },
+        {
+          "view": "side",
+          "state": "hookPrep",
+          "old": {
+            "body": 54,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 27,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "464b5fc288e3fda606fda59a6367d8a049710045fe4860984d09f934f35de4ef"
+          },
+          "new": {
+            "body": 59,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 43,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "f18ff64e9123eaea6b7f8422f0499d8dd467150ab9a3e3d289fe6bbdb21e57a7"
+          },
+          "aba": true
+        },
+        {
+          "view": "side",
+          "state": "launch",
+          "old": {
+            "body": 55,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 26,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "c56316e76682edb374b7e4470bcf6fed50636a93b154c3e217f426dc40f4935b"
+          },
+          "new": {
+            "body": 47,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 46,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "ee2318801f2ce62ab140cdb9132b26814bd27f0fc1c5b22a8c3b555d1401fb30"
+          },
+          "aba": true
+        },
+        {
+          "view": "side",
+          "state": "fly",
+          "old": {
+            "body": 41,
+            "foot": -9,
+            "calls": [
+              {
+                "index": 23,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "16de2249a491e72ed1aeb7af340110931f7803471e4c14b18f5a85f9d08e6ca6"
+          },
+          "new": {
+            "body": 40,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 48,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "e680bd46ed646730e5c7d934b8d76c56152ff7dc58e666f3eabd98d417817753"
+          },
+          "aba": true
+        },
+        {
+          "view": "side",
+          "state": "slash",
+          "old": {
+            "body": 52,
+            "foot": -3,
+            "calls": [
+              {
+                "index": 30,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "397e1a538fdf54181de9662d015f8983df62246f1d4600c313cd9b4280ef7cbc"
+          },
+          "new": {
+            "body": 57,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 33,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "6324c61d96d19fed7a87d218fcede8ea1c392dbe339df4f4c6452f2b51c48759"
+          },
+          "aba": true
+        },
+        {
+          "view": "side",
+          "state": "land",
+          "old": {
+            "body": 49,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 25,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "52ba33af3e494b05014c0c800d7059736f7ebe36e755590112d58f5d9cfb84ce"
+          },
+          "new": {
+            "body": 48,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 49,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "390e39169f4286a04d778d585a38041c8d40ff1ae482bf9581e96addb928aa12"
+          },
+          "aba": true
+        },
+        {
+          "view": "side",
+          "state": "instinct",
+          "old": {
+            "body": 55,
+            "foot": -1,
+            "calls": [
+              {
+                "index": 36,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "a739cec517360e30833776d473d03f63c216d9103bc6382afe4bfadc43978004"
+          },
+          "new": {
+            "body": 51,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 52,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "c837065c2da1371506514a5e8e8cc327175de33a91af131d6330c334f09daf53"
+          },
+          "aba": true
+        },
+        {
+          "view": "side",
+          "state": "advance",
+          "old": {
+            "body": 62,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 1,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "61bc3fb2b8f3a6830d3bac2d3e688ff16b98bc2d4a3b73fd40a54b254883d04a"
+          },
+          "new": {
+            "body": 59,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 56,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "38c0077bd0ce9929b55c9881ef2681f3c774a89752d72b2f0805f7118b72eca9"
+          },
+          "aba": true
+        },
+        {
+          "view": "side",
+          "state": "invoke",
+          "old": {
+            "body": 60,
+            "foot": 6,
+            "calls": [
+              {
+                "index": 12,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "6910215c0a95271fa93934294f0adf05aa1660a3aaf4fc7d6916a7e2b7021c7c"
+          },
+          "new": {
+            "body": 66,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 60,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "51020a89122714e545ef5ad4f671d8c3e50cbe3c7e7f5e137a28b46dfe47cf0b"
+          },
+          "aba": true
+        },
+        {
+          "view": "side",
+          "state": "exhausted",
+          "old": {
+            "body": 53,
+            "foot": -1,
+            "calls": [
+              {
+                "index": 18,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "914b4087265de2dd5c909531e8e14b2a2d5ea7ba73a1015a81552d1582a15c72"
+          },
+          "new": {
+            "body": 45,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 41,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "addeaabb24169911dc9104afb2bfd826d73a9e63ac0cc4b47b1a7d2a712edfb1"
+          },
+          "aba": true
+        },
+        {
+          "view": "side",
+          "state": "hit",
+          "old": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 20,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "b2452928b3177f80cdffa4675b4961c88984bb8efadd64a7320198ca0f86f26b"
+          },
+          "new": {
+            "body": 56,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 35,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "1b6ca2772998fb45b21a291376ed18da38cdd6bf1b05c3f13c616b96668be99a"
+          },
+          "aba": true
+        },
+        {
+          "view": "side",
+          "state": "death",
+          "old": {
+            "body": 61,
+            "foot": 5,
+            "calls": [
+              {
+                "index": 14,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.9257142857142858,
+                "flip": false
+              }
+            ],
+            "sha256": "86159c0de75a8d95c91ec6419d462cce2a8b4014769df611cb66985cb88bffaf"
+          },
+          "new": {
+            "body": 47,
+            "foot": 1,
+            "calls": [
+              {
+                "index": 37,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.9257142857142858,
+                "flip": false
+              }
+            ],
+            "sha256": "0f575e6cf5aa2c6ebf2f59a46128698d154cba798a25a75aea386ede44172ff0"
+          },
+          "aba": true
+        },
+        {
+          "view": "up",
+          "state": "idle",
+          "old": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 57,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "a7e4157441b9d5aadf62787bb52a1084db10e55f5c2984d3447ee30c72355b9b"
+          },
+          "new": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 15,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "60e703b52fde3da457349ac0799229e999445143b36d9ff30655df102fc1a4f7"
+          },
+          "aba": true
+        },
+        {
+          "view": "up",
+          "state": "walk",
+          "old": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 58,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "5ef5c87c4c8614b08d6fad9720f5cd6e68d98d05944637a1dffc504b41145a15"
+          },
+          "new": {
+            "body": 59,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 20,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "242e91776c513c47fc33bb8a95cb3ea4e44b3ae93cad06f7252b78b8f3430460"
+          },
+          "aba": true
+        },
+        {
+          "view": "up",
+          "state": "attack",
+          "old": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 6,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "e42f7ff443bda5958cb593916b1f4f0b736f4669083583a7cb923a0c4d653568"
+          },
+          "new": {
+            "body": 55,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 31,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "f7ed52fbefcd15d8c0bfed9df14cf2bc17425cbc1c346e589432493e52ef3ec5"
+          },
+          "aba": true
+        },
+        {
+          "view": "up",
+          "state": "hookPrep",
+          "old": {
+            "body": 54,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 27,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "464b5fc288e3fda606fda59a6367d8a049710045fe4860984d09f934f35de4ef"
+          },
+          "new": {
+            "body": 59,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 43,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "f18ff64e9123eaea6b7f8422f0499d8dd467150ab9a3e3d289fe6bbdb21e57a7"
+          },
+          "aba": true
+        },
+        {
+          "view": "up",
+          "state": "launch",
+          "old": {
+            "body": 55,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 26,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "c56316e76682edb374b7e4470bcf6fed50636a93b154c3e217f426dc40f4935b"
+          },
+          "new": {
+            "body": 47,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 46,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "ee2318801f2ce62ab140cdb9132b26814bd27f0fc1c5b22a8c3b555d1401fb30"
+          },
+          "aba": true
+        },
+        {
+          "view": "up",
+          "state": "fly",
+          "old": {
+            "body": 41,
+            "foot": -9,
+            "calls": [
+              {
+                "index": 23,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "16de2249a491e72ed1aeb7af340110931f7803471e4c14b18f5a85f9d08e6ca6"
+          },
+          "new": {
+            "body": 40,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 48,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "e680bd46ed646730e5c7d934b8d76c56152ff7dc58e666f3eabd98d417817753"
+          },
+          "aba": true
+        },
+        {
+          "view": "up",
+          "state": "slash",
+          "old": {
+            "body": 52,
+            "foot": -3,
+            "calls": [
+              {
+                "index": 30,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "397e1a538fdf54181de9662d015f8983df62246f1d4600c313cd9b4280ef7cbc"
+          },
+          "new": {
+            "body": 57,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 33,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "6324c61d96d19fed7a87d218fcede8ea1c392dbe339df4f4c6452f2b51c48759"
+          },
+          "aba": true
+        },
+        {
+          "view": "up",
+          "state": "land",
+          "old": {
+            "body": 49,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 25,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "52ba33af3e494b05014c0c800d7059736f7ebe36e755590112d58f5d9cfb84ce"
+          },
+          "new": {
+            "body": 48,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 49,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "390e39169f4286a04d778d585a38041c8d40ff1ae482bf9581e96addb928aa12"
+          },
+          "aba": true
+        },
+        {
+          "view": "up",
+          "state": "instinct",
+          "old": {
+            "body": 55,
+            "foot": -1,
+            "calls": [
+              {
+                "index": 36,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "a739cec517360e30833776d473d03f63c216d9103bc6382afe4bfadc43978004"
+          },
+          "new": {
+            "body": 51,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 52,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "c837065c2da1371506514a5e8e8cc327175de33a91af131d6330c334f09daf53"
+          },
+          "aba": true
+        },
+        {
+          "view": "up",
+          "state": "advance",
+          "old": {
+            "body": 62,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 1,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "61bc3fb2b8f3a6830d3bac2d3e688ff16b98bc2d4a3b73fd40a54b254883d04a"
+          },
+          "new": {
+            "body": 59,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 56,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "38c0077bd0ce9929b55c9881ef2681f3c774a89752d72b2f0805f7118b72eca9"
+          },
+          "aba": true
+        },
+        {
+          "view": "up",
+          "state": "invoke",
+          "old": {
+            "body": 60,
+            "foot": 6,
+            "calls": [
+              {
+                "index": 12,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "6910215c0a95271fa93934294f0adf05aa1660a3aaf4fc7d6916a7e2b7021c7c"
+          },
+          "new": {
+            "body": 66,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 60,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "51020a89122714e545ef5ad4f671d8c3e50cbe3c7e7f5e137a28b46dfe47cf0b"
+          },
+          "aba": true
+        },
+        {
+          "view": "up",
+          "state": "exhausted",
+          "old": {
+            "body": 53,
+            "foot": -1,
+            "calls": [
+              {
+                "index": 18,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "914b4087265de2dd5c909531e8e14b2a2d5ea7ba73a1015a81552d1582a15c72"
+          },
+          "new": {
+            "body": 45,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 41,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "addeaabb24169911dc9104afb2bfd826d73a9e63ac0cc4b47b1a7d2a712edfb1"
+          },
+          "aba": true
+        },
+        {
+          "view": "up",
+          "state": "hit",
+          "old": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 20,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "b2452928b3177f80cdffa4675b4961c88984bb8efadd64a7320198ca0f86f26b"
+          },
+          "new": {
+            "body": 56,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 35,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "1b6ca2772998fb45b21a291376ed18da38cdd6bf1b05c3f13c616b96668be99a"
+          },
+          "aba": true
+        },
+        {
+          "view": "up",
+          "state": "death",
+          "old": {
+            "body": 61,
+            "foot": 5,
+            "calls": [
+              {
+                "index": 14,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.9257142857142858,
+                "flip": false
+              }
+            ],
+            "sha256": "86159c0de75a8d95c91ec6419d462cce2a8b4014769df611cb66985cb88bffaf"
+          },
+          "new": {
+            "body": 47,
+            "foot": 1,
+            "calls": [
+              {
+                "index": 37,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.9257142857142858,
+                "flip": false
+              }
+            ],
+            "sha256": "0f575e6cf5aa2c6ebf2f59a46128698d154cba798a25a75aea386ede44172ff0"
+          },
+          "aba": true
+        },
+        {
+          "view": "left",
+          "state": "idle",
+          "old": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 47,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "2cb6c9493112b12c390c03f295b64f8dbf9c8f1ab367d798b120e65ae1c5be01"
+          },
+          "new": {
+            "body": 61,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 23,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "9ef7be37a1257d19acc9fa1e2515a5c571cba821816dd3703e341431b97f1449"
+          },
+          "aba": true
+        },
+        {
+          "view": "left",
+          "state": "walk",
+          "old": {
+            "body": 61,
+            "foot": -3,
+            "calls": [
+              {
+                "index": 48,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "0e678dc7501a171cf4151f9833745ec91d945ca8a78a673f77fe75dc7b928995"
+          },
+          "new": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 28,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "58e2016ed90443632a1458b3950d48c1f9f961ac67bd0bb6896d577b84c98aa3"
+          },
+          "aba": true
+        },
+        {
+          "view": "left",
+          "state": "attack",
+          "old": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 6,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": true
+              }
+            ],
+            "sha256": "3a8eabaab7051247a218877f4ca9c4b7583413c5241754b4f0c96569b5f33068"
+          },
+          "new": {
+            "body": 55,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 31,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": true
+              }
+            ],
+            "sha256": "2ecddb24ce89d3241b72305b8e9dbb3232ee2057ac48805535acbe80da0b7992"
+          },
+          "aba": true
+        },
+        {
+          "view": "left",
+          "state": "hookPrep",
+          "old": {
+            "body": 54,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 27,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "464b5fc288e3fda606fda59a6367d8a049710045fe4860984d09f934f35de4ef"
+          },
+          "new": {
+            "body": 59,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 43,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "f18ff64e9123eaea6b7f8422f0499d8dd467150ab9a3e3d289fe6bbdb21e57a7"
+          },
+          "aba": true
+        },
+        {
+          "view": "left",
+          "state": "launch",
+          "old": {
+            "body": 55,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 26,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "c56316e76682edb374b7e4470bcf6fed50636a93b154c3e217f426dc40f4935b"
+          },
+          "new": {
+            "body": 47,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 46,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "ee2318801f2ce62ab140cdb9132b26814bd27f0fc1c5b22a8c3b555d1401fb30"
+          },
+          "aba": true
+        },
+        {
+          "view": "left",
+          "state": "fly",
+          "old": {
+            "body": 41,
+            "foot": -9,
+            "calls": [
+              {
+                "index": 23,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "16de2249a491e72ed1aeb7af340110931f7803471e4c14b18f5a85f9d08e6ca6"
+          },
+          "new": {
+            "body": 40,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 48,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "e680bd46ed646730e5c7d934b8d76c56152ff7dc58e666f3eabd98d417817753"
+          },
+          "aba": true
+        },
+        {
+          "view": "left",
+          "state": "slash",
+          "old": {
+            "body": 52,
+            "foot": -3,
+            "calls": [
+              {
+                "index": 30,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "397e1a538fdf54181de9662d015f8983df62246f1d4600c313cd9b4280ef7cbc"
+          },
+          "new": {
+            "body": 57,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 33,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "6324c61d96d19fed7a87d218fcede8ea1c392dbe339df4f4c6452f2b51c48759"
+          },
+          "aba": true
+        },
+        {
+          "view": "left",
+          "state": "land",
+          "old": {
+            "body": 49,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 25,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": true
+              }
+            ],
+            "sha256": "3bee8a464a8b89c981145d6cf70d9f4a5cc7cdf43df7cf4d59ea0d9cab92b79c"
+          },
+          "new": {
+            "body": 48,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 49,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": true
+              }
+            ],
+            "sha256": "f04c0ada886aa5e6b3514284acb27c71cf30b12c4932a5ba51ca855d06a56e23"
+          },
+          "aba": true
+        },
+        {
+          "view": "left",
+          "state": "instinct",
+          "old": {
+            "body": 55,
+            "foot": -1,
+            "calls": [
+              {
+                "index": 36,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": true
+              }
+            ],
+            "sha256": "a627f650351029364719157d8dcbc427fabbc7d7f1e80c6819c2ae0b04448381"
+          },
+          "new": {
+            "body": 51,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 52,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": true
+              }
+            ],
+            "sha256": "37e2fc25beea63c2f4f0c6a1cc3d79e83e1935f1d8963808478de51f20133bb4"
+          },
+          "aba": true
+        },
+        {
+          "view": "left",
+          "state": "advance",
+          "old": {
+            "body": 62,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 1,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": true
+              }
+            ],
+            "sha256": "90e45f378663b9cfea0aab8e67bc607b54106e1565fac2156caab320cfb63ae0"
+          },
+          "new": {
+            "body": 59,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 56,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": true
+              }
+            ],
+            "sha256": "edb0b3dca2dd568f66c47b8b0c690831a4d4b9d9bd264ec6517c8b0f14a31f84"
+          },
+          "aba": true
+        },
+        {
+          "view": "left",
+          "state": "invoke",
+          "old": {
+            "body": 60,
+            "foot": 6,
+            "calls": [
+              {
+                "index": 12,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": true
+              }
+            ],
+            "sha256": "e21aaee991b7c2dd8b20e96109642c6eaf548b13408310bb6d908f38aebb6c96"
+          },
+          "new": {
+            "body": 66,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 60,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": true
+              }
+            ],
+            "sha256": "114974c33fac7b5d9ffb8ed7ab41db1aff4704e6b3e71cd016afa75a49985af2"
+          },
+          "aba": true
+        },
+        {
+          "view": "left",
+          "state": "exhausted",
+          "old": {
+            "body": 53,
+            "foot": -1,
+            "calls": [
+              {
+                "index": 18,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": true
+              }
+            ],
+            "sha256": "43c55b8fc8ffa60680662947778d45e0584313687e7b905d4925d7d20ab8b0ba"
+          },
+          "new": {
+            "body": 45,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 41,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": true
+              }
+            ],
+            "sha256": "d5c8133141dd00773bb39549ce9fe8fa02338c5ea77f4a1cfcacec3ad2e9cf00"
+          },
+          "aba": true
+        },
+        {
+          "view": "left",
+          "state": "hit",
+          "old": {
+            "body": 60,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 20,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "b2452928b3177f80cdffa4675b4961c88984bb8efadd64a7320198ca0f86f26b"
+          },
+          "new": {
+            "body": 56,
+            "foot": -2,
+            "calls": [
+              {
+                "index": 35,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.7802845512117659,
+                "flip": false
+              }
+            ],
+            "sha256": "1b6ca2772998fb45b21a291376ed18da38cdd6bf1b05c3f13c616b96668be99a"
+          },
+          "aba": true
+        },
+        {
+          "view": "left",
+          "state": "death",
+          "old": {
+            "body": 61,
+            "foot": 5,
+            "calls": [
+              {
+                "index": 14,
+                "url": "http://127.0.0.1:8911/assets/sprites/champions/ilkan/v2/atlas.webp?v=979c6ea2",
+                "scale": 0.9257142857142858,
+                "flip": false
+              }
+            ],
+            "sha256": "86159c0de75a8d95c91ec6419d462cce2a8b4014769df611cb66985cb88bffaf"
+          },
+          "new": {
+            "body": 47,
+            "foot": 1,
+            "calls": [
+              {
+                "index": 37,
+                "url": "http://127.0.0.1:8911/art-source/entregas/ilkan-codex-20261029/produccion-01/candidate-atlas.png",
+                "scale": 0.9257142857142858,
+                "flip": false
+              }
+            ],
+            "sha256": "0f575e6cf5aa2c6ebf2f59a46128698d154cba798a25a75aea386ede44172ff0"
+          },
+          "aba": true
+        }
+      ],
+      "native": [
+        {
+          "index": 0,
+          "w": 192,
+          "h": 128,
+          "opaque": 2730,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.02,
+            "3": 1,
+            "4": 1.01,
+            "5": 1.04,
+            "6": 1.02,
+            "7": 1.02,
+            "8": 1.04
+          },
+          "tonos": 319,
+          "suave": 0.21,
+          "aa": 0,
+          "ruido": 123.1,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 1,
+          "w": 192,
+          "h": 128,
+          "opaque": 2677,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.03,
+            "3": 1.01,
+            "4": 1,
+            "5": 1.01,
+            "6": 1.01,
+            "7": 1.02,
+            "8": 1.01
+          },
+          "tonos": 312,
+          "suave": 0.208,
+          "aa": 0,
+          "ruido": 124,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 2,
+          "w": 192,
+          "h": 128,
+          "opaque": 2621,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1,
+            "4": 1.03,
+            "5": 1.02,
+            "6": 1.03,
+            "7": 1.01,
+            "8": 1.02
+          },
+          "tonos": 318,
+          "suave": 0.197,
+          "aa": 0,
+          "ruido": 111.8,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 3,
+          "w": 192,
+          "h": 128,
+          "opaque": 2715,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1,
+            "3": 1.03,
+            "4": 1.02,
+            "5": 1.02,
+            "6": 1.03,
+            "7": 1,
+            "8": 1.01
+          },
+          "tonos": 321,
+          "suave": 0.211,
+          "aa": 0,
+          "ruido": 123,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 4,
+          "w": 192,
+          "h": 128,
+          "opaque": 2740,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.04,
+            "3": 1.01,
+            "4": 1.02,
+            "5": 1.04,
+            "6": 1.01,
+            "7": 1,
+            "8": 1.02
+          },
+          "tonos": 321,
+          "suave": 0.213,
+          "aa": 0,
+          "ruido": 112.8,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 5,
+          "w": 192,
+          "h": 128,
+          "opaque": 2711,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.02,
+            "3": 1.01,
+            "4": 1,
+            "5": 1.01,
+            "6": 1.01,
+            "7": 1.01,
+            "8": 1
+          },
+          "tonos": 331,
+          "suave": 0.217,
+          "aa": 0,
+          "ruido": 111,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 6,
+          "w": 192,
+          "h": 128,
+          "opaque": 2734,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1.04,
+            "4": 1.02,
+            "5": 1.01,
+            "6": 1.01,
+            "7": 1.03,
+            "8": 1.01
+          },
+          "tonos": 321,
+          "suave": 0.217,
+          "aa": 0,
+          "ruido": 124,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 7,
+          "w": 192,
+          "h": 128,
+          "opaque": 2725,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.02,
+            "3": 1.02,
+            "4": 1.04,
+            "5": 1.03,
+            "6": 1.01,
+            "7": 1.04,
+            "8": 1.02
+          },
+          "tonos": 327,
+          "suave": 0.209,
+          "aa": 0,
+          "ruido": 101.7,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 8,
+          "w": 192,
+          "h": 128,
+          "opaque": 2358,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1,
+            "3": 1.03,
+            "4": 1,
+            "5": 1.02,
+            "6": 1.01,
+            "7": 1.01,
+            "8": 1.04
+          },
+          "tonos": 259,
+          "suave": 0.3,
+          "aa": 0,
+          "ruido": 104.3,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 9,
+          "w": 192,
+          "h": 128,
+          "opaque": 2407,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.06,
+            "3": 1.03,
+            "4": 1.01,
+            "5": 1,
+            "6": 1.08,
+            "7": 1.03,
+            "8": 1.01
+          },
+          "tonos": 283,
+          "suave": 0.28,
+          "aa": 0,
+          "ruido": 101,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 10,
+          "w": 192,
+          "h": 128,
+          "opaque": 2331,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.05,
+            "3": 1.07,
+            "4": 1.01,
+            "5": 1.01,
+            "6": 1.06,
+            "7": 1.01,
+            "8": 1.04
+          },
+          "tonos": 267,
+          "suave": 0.3,
+          "aa": 0,
+          "ruido": 109.4,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 11,
+          "w": 192,
+          "h": 128,
+          "opaque": 2370,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.05,
+            "3": 1.01,
+            "4": 1.05,
+            "5": 1.06,
+            "6": 1.06,
+            "7": 1.01,
+            "8": 1.04
+          },
+          "tonos": 262,
+          "suave": 0.309,
+          "aa": 0,
+          "ruido": 90.7,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 12,
+          "w": 192,
+          "h": 128,
+          "opaque": 2387,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1.01,
+            "4": 1.04,
+            "5": 1.03,
+            "6": 1.04,
+            "7": 1.06,
+            "8": 1.04
+          },
+          "tonos": 260,
+          "suave": 0.303,
+          "aa": 0,
+          "ruido": 109.8,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 13,
+          "w": 192,
+          "h": 128,
+          "opaque": 2573,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.04,
+            "3": 1.01,
+            "4": 1.01,
+            "5": 1.01,
+            "6": 1.06,
+            "7": 1.03,
+            "8": 1.03
+          },
+          "tonos": 253,
+          "suave": 0.316,
+          "aa": 0,
+          "ruido": 101,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 14,
+          "w": 192,
+          "h": 128,
+          "opaque": 2562,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.08,
+            "3": 1.05,
+            "4": 1.05,
+            "5": 1,
+            "6": 1.04,
+            "7": 1.04,
+            "8": 1
+          },
+          "tonos": 267,
+          "suave": 0.31,
+          "aa": 0,
+          "ruido": 107.3,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 15,
+          "w": 192,
+          "h": 128,
+          "opaque": 3109,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.03,
+            "3": 1.01,
+            "4": 1.02,
+            "5": 1.01,
+            "6": 1.04,
+            "7": 1,
+            "8": 1.01
+          },
+          "tonos": 251,
+          "suave": 0.358,
+          "aa": 0,
+          "ruido": 90.4,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 16,
+          "w": 192,
+          "h": 128,
+          "opaque": 2924,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.05,
+            "3": 1.01,
+            "4": 1.04,
+            "5": 1.01,
+            "6": 1.05,
+            "7": 1.01,
+            "8": 1.07
+          },
+          "tonos": 229,
+          "suave": 0.361,
+          "aa": 0,
+          "ruido": 102.3,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 17,
+          "w": 192,
+          "h": 128,
+          "opaque": 3073,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1.01,
+            "4": 1.03,
+            "5": 1.02,
+            "6": 1.01,
+            "7": 1.01,
+            "8": 1
+          },
+          "tonos": 235,
+          "suave": 0.365,
+          "aa": 0,
+          "ruido": 92.1,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 18,
+          "w": 192,
+          "h": 128,
+          "opaque": 3001,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1.01,
+            "4": 1.01,
+            "5": 1,
+            "6": 1.04,
+            "7": 1.01,
+            "8": 1
+          },
+          "tonos": 245,
+          "suave": 0.357,
+          "aa": 0,
+          "ruido": 95,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 19,
+          "w": 192,
+          "h": 128,
+          "opaque": 2975,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.06,
+            "3": 1.02,
+            "4": 1.07,
+            "5": 1.03,
+            "6": 1.03,
+            "7": 1.05,
+            "8": 1.03
+          },
+          "tonos": 250,
+          "suave": 0.366,
+          "aa": 0,
+          "ruido": 95.5,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 20,
+          "w": 192,
+          "h": 128,
+          "opaque": 2780,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1.02,
+            "4": 1.04,
+            "5": 1.01,
+            "6": 1.02,
+            "7": 1.06,
+            "8": 1
+          },
+          "tonos": 239,
+          "suave": 0.337,
+          "aa": 0,
+          "ruido": 95.7,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 21,
+          "w": 192,
+          "h": 128,
+          "opaque": 2890,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1,
+            "3": 1.01,
+            "4": 1.05,
+            "5": 1.01,
+            "6": 1.04,
+            "7": 1.09,
+            "8": 1.01
+          },
+          "tonos": 256,
+          "suave": 0.359,
+          "aa": 0,
+          "ruido": 97.6,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 22,
+          "w": 192,
+          "h": 128,
+          "opaque": 2940,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.12,
+            "3": 1.03,
+            "4": 1.01,
+            "5": 1.02,
+            "6": 1.06,
+            "7": 1.03,
+            "8": 1.01
+          },
+          "tonos": 242,
+          "suave": 0.353,
+          "aa": 0,
+          "ruido": 91.2,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 23,
+          "w": 192,
+          "h": 128,
+          "opaque": 2509,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.03,
+            "3": 1.04,
+            "4": 1,
+            "5": 1.07,
+            "6": 1.02,
+            "7": 1.03,
+            "8": 1.2
+          },
+          "tonos": 274,
+          "suave": 0.295,
+          "aa": 0,
+          "ruido": 99.2,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 24,
+          "w": 192,
+          "h": 128,
+          "opaque": 2541,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.03,
+            "3": 1.03,
+            "4": 1.03,
+            "5": 1.01,
+            "6": 1.01,
+            "7": 1.09,
+            "8": 1.04
+          },
+          "tonos": 276,
+          "suave": 0.276,
+          "aa": 0,
+          "ruido": 92.9,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 25,
+          "w": 192,
+          "h": 128,
+          "opaque": 2498,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1.03,
+            "4": 1,
+            "5": 1,
+            "6": 1.07,
+            "7": 1.03,
+            "8": 1.02
+          },
+          "tonos": 265,
+          "suave": 0.303,
+          "aa": 0,
+          "ruido": 106.9,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 26,
+          "w": 192,
+          "h": 128,
+          "opaque": 2463,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1.02,
+            "4": 1.01,
+            "5": 1.09,
+            "6": 1.13,
+            "7": 1.03,
+            "8": 1.04
+          },
+          "tonos": 271,
+          "suave": 0.285,
+          "aa": 0,
+          "ruido": 90.9,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 27,
+          "w": 192,
+          "h": 128,
+          "opaque": 2549,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.03,
+            "3": 1.01,
+            "4": 1.01,
+            "5": 1.01,
+            "6": 1.01,
+            "7": 1.03,
+            "8": 1.06
+          },
+          "tonos": 266,
+          "suave": 0.305,
+          "aa": 0,
+          "ruido": 105.1,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 28,
+          "w": 192,
+          "h": 128,
+          "opaque": 2592,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.04,
+            "3": 1.05,
+            "4": 1,
+            "5": 1.01,
+            "6": 1,
+            "7": 1.04,
+            "8": 1.02
+          },
+          "tonos": 261,
+          "suave": 0.311,
+          "aa": 0,
+          "ruido": 110.3,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 29,
+          "w": 192,
+          "h": 128,
+          "opaque": 2559,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1.05,
+            "4": 1.01,
+            "5": 1,
+            "6": 1.04,
+            "7": 1.12,
+            "8": 1.02
+          },
+          "tonos": 276,
+          "suave": 0.302,
+          "aa": 0,
+          "ruido": 90.7,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 30,
+          "w": 192,
+          "h": 128,
+          "opaque": 2605,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.03,
+            "3": 1.06,
+            "4": 1.01,
+            "5": 1.01,
+            "6": 1.03,
+            "7": 1.08,
+            "8": 1.04
+          },
+          "tonos": 271,
+          "suave": 0.31,
+          "aa": 0,
+          "ruido": 97.1,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 31,
+          "w": 192,
+          "h": 128,
+          "opaque": 2951,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1,
+            "3": 1.04,
+            "4": 1.01,
+            "5": 1.01,
+            "6": 1.06,
+            "7": 1,
+            "8": 1.02
+          },
+          "tonos": 333,
+          "suave": 0.223,
+          "aa": 0,
+          "ruido": 129.8,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 32,
+          "w": 192,
+          "h": 128,
+          "opaque": 2916,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1.01,
+            "4": 1.04,
+            "5": 1.05,
+            "6": 1,
+            "7": 1.01,
+            "8": 1.01
+          },
+          "tonos": 290,
+          "suave": 0.225,
+          "aa": 0,
+          "ruido": 113.9,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 33,
+          "w": 192,
+          "h": 128,
+          "opaque": 3017,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1,
+            "3": 1.01,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1.02,
+            "8": 1
+          },
+          "tonos": 308,
+          "suave": 0.223,
+          "aa": 0,
+          "ruido": 125.3,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 34,
+          "w": 192,
+          "h": 128,
+          "opaque": 2767,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1,
+            "3": 1.05,
+            "4": 1,
+            "5": 1.03,
+            "6": 1,
+            "7": 1.06,
+            "8": 1
+          },
+          "tonos": 327,
+          "suave": 0.213,
+          "aa": 0,
+          "ruido": 125,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 35,
+          "w": 192,
+          "h": 128,
+          "opaque": 3132,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1,
+            "3": 1,
+            "4": 1.03,
+            "5": 1.11,
+            "6": 1.01,
+            "7": 1.06,
+            "8": 1.01
+          },
+          "tonos": 302,
+          "suave": 0.209,
+          "aa": 0,
+          "ruido": 120.1,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 36,
+          "w": 192,
+          "h": 128,
+          "opaque": 3017,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1,
+            "3": 1.03,
+            "4": 1.02,
+            "5": 1.01,
+            "6": 1,
+            "7": 1.01,
+            "8": 1
+          },
+          "tonos": 322,
+          "suave": 0.182,
+          "aa": 0,
+          "ruido": 124,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 37,
+          "w": 192,
+          "h": 128,
+          "opaque": 2490,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.03,
+            "3": 1.05,
+            "4": 1.07,
+            "5": 1.01,
+            "6": 1.14,
+            "7": 1,
+            "8": 1.01
+          },
+          "tonos": 288,
+          "suave": 0.219,
+          "aa": 0,
+          "ruido": 115.7,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 38,
+          "w": 192,
+          "h": 128,
+          "opaque": 1995,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.02,
+            "3": 1.02,
+            "4": 1.02,
+            "5": 1.04,
+            "6": 1.03,
+            "7": 1.06,
+            "8": 1.02
+          },
+          "tonos": 295,
+          "suave": 0.177,
+          "aa": 0,
+          "ruido": 103.3,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 39,
+          "w": 192,
+          "h": 128,
+          "opaque": 3278,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.02,
+            "3": 1.01,
+            "4": 1.01,
+            "5": 1.07,
+            "6": 1,
+            "7": 1.02,
+            "8": 1.05
+          },
+          "tonos": 365,
+          "suave": 0.207,
+          "aa": 0,
+          "ruido": 105.9,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 40,
+          "w": 192,
+          "h": 128,
+          "opaque": 2819,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.04,
+            "3": 1,
+            "4": 1.01,
+            "5": 1.01,
+            "6": 1.08,
+            "7": 1.13,
+            "8": 1.01
+          },
+          "tonos": 315,
+          "suave": 0.235,
+          "aa": 0,
+          "ruido": 97.2,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 41,
+          "w": 192,
+          "h": 128,
+          "opaque": 2510,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.04,
+            "3": 1.1,
+            "4": 1.02,
+            "5": 1,
+            "6": 1.18,
+            "7": 1.04,
+            "8": 1.02
+          },
+          "tonos": 308,
+          "suave": 0.242,
+          "aa": 0,
+          "ruido": 106,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 42,
+          "w": 192,
+          "h": 128,
+          "opaque": 3135,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1.06,
+            "4": 1.04,
+            "5": 1.07,
+            "6": 1.02,
+            "7": 1.02,
+            "8": 1.03
+          },
+          "tonos": 370,
+          "suave": 0.201,
+          "aa": 0,
+          "ruido": 104.3,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 43,
+          "w": 192,
+          "h": 128,
+          "opaque": 3474,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1.01,
+            "4": 1.01,
+            "5": 1.06,
+            "6": 1.02,
+            "7": 1.19,
+            "8": 1.03
+          },
+          "tonos": 314,
+          "suave": 0.25,
+          "aa": 0,
+          "ruido": 107.1,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 44,
+          "w": 192,
+          "h": 128,
+          "opaque": 3634,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.04,
+            "3": 1.01,
+            "4": 1.02,
+            "5": 1,
+            "6": 1,
+            "7": 1.04,
+            "8": 1.07
+          },
+          "tonos": 325,
+          "suave": 0.252,
+          "aa": 0,
+          "ruido": 109.2,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 45,
+          "w": 192,
+          "h": 128,
+          "opaque": 3153,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.05,
+            "3": 1.01,
+            "4": 1.08,
+            "5": 1.05,
+            "6": 1,
+            "7": 1.06,
+            "8": 1.01
+          },
+          "tonos": 304,
+          "suave": 0.261,
+          "aa": 0,
+          "ruido": 97.7,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 46,
+          "w": 192,
+          "h": 128,
+          "opaque": 2701,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.02,
+            "3": 1.02,
+            "4": 1,
+            "5": 1.01,
+            "6": 1.01,
+            "7": 1.03,
+            "8": 1.02
+          },
+          "tonos": 264,
+          "suave": 0.268,
+          "aa": 0,
+          "ruido": 90.3,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 47,
+          "w": 192,
+          "h": 128,
+          "opaque": 2935,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.02,
+            "3": 1.03,
+            "4": 1.01,
+            "5": 1.01,
+            "6": 1,
+            "7": 1.01,
+            "8": 1.06
+          },
+          "tonos": 274,
+          "suave": 0.286,
+          "aa": 0,
+          "ruido": 97.1,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 48,
+          "w": 192,
+          "h": 128,
+          "opaque": 2866,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1.05,
+            "4": 1.01,
+            "5": 1.02,
+            "6": 1.01,
+            "7": 1.01,
+            "8": 1.04
+          },
+          "tonos": 250,
+          "suave": 0.289,
+          "aa": 0,
+          "ruido": 90,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 49,
+          "w": 192,
+          "h": 128,
+          "opaque": 2703,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1,
+            "4": 1.01,
+            "5": 1,
+            "6": 1.06,
+            "7": 1.03,
+            "8": 1.02
+          },
+          "tonos": 278,
+          "suave": 0.249,
+          "aa": 0,
+          "ruido": 105.4,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 50,
+          "w": 192,
+          "h": 128,
+          "opaque": 3164,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.02,
+            "3": 1,
+            "4": 1.02,
+            "5": 1.06,
+            "6": 1.02,
+            "7": 1.1,
+            "8": 1.01
+          },
+          "tonos": 309,
+          "suave": 0.248,
+          "aa": 0,
+          "ruido": 111.3,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 51,
+          "w": 192,
+          "h": 128,
+          "opaque": 3010,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1,
+            "4": 1,
+            "5": 1.04,
+            "6": 1.01,
+            "7": 1.07,
+            "8": 1.01
+          },
+          "tonos": 297,
+          "suave": 0.22,
+          "aa": 0,
+          "ruido": 113,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 52,
+          "w": 192,
+          "h": 128,
+          "opaque": 2825,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.02,
+            "3": 1.02,
+            "4": 1.01,
+            "5": 1.02,
+            "6": 1.05,
+            "7": 1.07,
+            "8": 1.08
+          },
+          "tonos": 290,
+          "suave": 0.25,
+          "aa": 0,
+          "ruido": 110.1,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 53,
+          "w": 192,
+          "h": 128,
+          "opaque": 3055,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.02,
+            "3": 1.07,
+            "4": 1.03,
+            "5": 1,
+            "6": 1.03,
+            "7": 1.03,
+            "8": 1.03
+          },
+          "tonos": 322,
+          "suave": 0.251,
+          "aa": 0,
+          "ruido": 99.8,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 54,
+          "w": 192,
+          "h": 128,
+          "opaque": 3043,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.02,
+            "3": 1.03,
+            "4": 1.01,
+            "5": 1.07,
+            "6": 1.07,
+            "7": 1,
+            "8": 1
+          },
+          "tonos": 311,
+          "suave": 0.25,
+          "aa": 0,
+          "ruido": 104.2,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 55,
+          "w": 192,
+          "h": 128,
+          "opaque": 3304,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1.01,
+            "4": 1.02,
+            "5": 1,
+            "6": 1.06,
+            "7": 1.01,
+            "8": 1.16
+          },
+          "tonos": 322,
+          "suave": 0.193,
+          "aa": 0,
+          "ruido": 120.8,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 56,
+          "w": 192,
+          "h": 128,
+          "opaque": 3500,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.02,
+            "3": 1.01,
+            "4": 1,
+            "5": 1.02,
+            "6": 1.02,
+            "7": 1.06,
+            "8": 1.06
+          },
+          "tonos": 328,
+          "suave": 0.223,
+          "aa": 0,
+          "ruido": 104.9,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 57,
+          "w": 192,
+          "h": 128,
+          "opaque": 3012,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.05,
+            "3": 1.05,
+            "4": 1.02,
+            "5": 1.05,
+            "6": 1.05,
+            "7": 1.04,
+            "8": 1.02
+          },
+          "tonos": 317,
+          "suave": 0.233,
+          "aa": 0,
+          "ruido": 112.5,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 58,
+          "w": 192,
+          "h": 128,
+          "opaque": 2895,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.05,
+            "3": 1.02,
+            "4": 1.04,
+            "5": 1.02,
+            "6": 1.08,
+            "7": 1.18,
+            "8": 1.03
+          },
+          "tonos": 287,
+          "suave": 0.256,
+          "aa": 0,
+          "ruido": 113.6,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 59,
+          "w": 192,
+          "h": 128,
+          "opaque": 3346,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.02,
+            "3": 1.04,
+            "4": 1.06,
+            "5": 1.02,
+            "6": 1.01,
+            "7": 1.02,
+            "8": 1.02
+          },
+          "tonos": 339,
+          "suave": 0.229,
+          "aa": 0,
+          "ruido": 106.1,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 60,
+          "w": 192,
+          "h": 128,
+          "opaque": 3244,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1,
+            "3": 1.03,
+            "4": 1.01,
+            "5": 1.02,
+            "6": 1.03,
+            "7": 1.01,
+            "8": 1.01
+          },
+          "tonos": 356,
+          "suave": 0.186,
+          "aa": 0,
+          "ruido": 114.7,
+          "eff": 0.78,
+          "issues": []
+        },
+        {
+          "index": 61,
+          "w": 192,
+          "h": 128,
+          "opaque": 3186,
+          "block": 1,
+          "blockScore": 0,
+          "pk": {
+            "2": 1.01,
+            "3": 1.01,
+            "4": 1,
+            "5": 1.01,
+            "6": 1.01,
+            "7": 1.04,
+            "8": 1
+          },
+          "tonos": 319,
+          "suave": 0.216,
+          "aa": 0,
+          "ruido": 115.8,
+          "eff": 0.78,
+          "issues": []
+        }
+      ]
+    }
+  ]
+}

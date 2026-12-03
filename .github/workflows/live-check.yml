@@ -1,0 +1,84 @@
+# LA HORDA — verificación del juego PUBLICADO (no del código local):
+#   canonical-art: GET en Fondal y SHA-256 de seis archivos críticos; no certifica despliegue completo.
+#   relay:  el servidor de salas de Render se despierta, A crea una sala y B se une con el código.
+#   phones: dos iPhone emulados abren el juego de GitHub Pages y hacen el flujo real de la Sala
+#           (crear, unirse con código, sala llena, enlace de invitación) contra el relay publicado.
+#   load:   carga del juego publicado con 4G simulado (tiempo hasta "Toca para continuar").
+#   android: Chrome para Android emulado (Pixel 7 y Galaxy S9+ acostados): solo, pantalla y una sala online
+#           iPhone (anfitrión) + Android con red de celular (invitado) comparando lo que dibuja cada uno
+#           (tools/audit/android.js).
+# Se corre a mano (Actions → "Live check" → Run workflow) o sola cada día.
+name: Live check
+on:
+  workflow_dispatch:
+  push:
+    branches: ["claude/**"]
+    paths: [".github/workflows/live-check.yml", "tools/net-test/live_relay.js", "tools/audit/android.js"]
+  schedule:
+    - cron: "17 11 * * *"
+permissions:
+  contents: read
+env:
+  RELAY: wss://la-horda-relay.onrender.com
+  SITE: https://drmarianojimenez94-sudo.github.io/La-Horda
+  ORIGIN: https://drmarianojimenez94-sudo.github.io
+jobs:
+  canonical-art:
+    name: Fondal canonical files (read-only)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: python tools/release/check-canonical-publication.py --output docs/art-gate/canonical-publication.json
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fondal-canonical-publication
+          path: docs/art-gate/canonical-publication.json
+  relay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --prefix server --no-audit --no-fund
+      - run: node tools/net-test/live_relay.js
+  phones:
+    needs: relay
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --prefix server --no-audit --no-fund
+      - run: npm install --no-save --no-audit --no-fund playwright@1 && npx playwright install --with-deps chromium
+      - run: node tools/net-test/lobby_code_skins.js mobile shots
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: phones-shots, path: shots, if-no-files-found: ignore }
+  load:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-save --no-audit --no-fund playwright@1 && npx playwright install --with-deps chromium
+      - run: SE_BASE_URL="$SITE" node tools/audit/loadtime.js load-out
+  android:
+    needs: relay
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-save --no-audit --no-fund playwright@1 && npx playwright install --with-deps chromium
+      - run: node tools/audit/android.js todo android-shots
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: android-shots, path: android-shots, if-no-files-found: ignore }

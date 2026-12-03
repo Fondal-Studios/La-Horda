@@ -1,0 +1,350 @@
+{
+  "generatedAt": "2026-11-07T03:06:34.819Z",
+  "method": "score = 0.35·Jaccard(vocabulario) + 0.45·Jaccard(etiquetas de mecánica) + 0.2·mismo rol; DUPLICATE ≥ 0.45, REVIEW ≥ 0.32",
+  "rosterSize": 46,
+  "roleDistribution": {
+    "tanque": 10,
+    "asesino": 11,
+    "mago": 15,
+    "soporte": 8
+  },
+  "report": [
+    {
+      "id": "nano_gm",
+      "role": "mago",
+      "category": "FOUNDER",
+      "tags": [
+        "lightdark",
+        "heal",
+        "shield",
+        "dash",
+        "execute",
+        "mark"
+      ],
+      "verdict": "REVIEW",
+      "forbidden": null,
+      "nearest": [
+        {
+          "other": "aurelia",
+          "score": 0.421,
+          "text": 0.082,
+          "tags": 0.429,
+          "sharedTags": [
+            "lightdark",
+            "heal",
+            "dash"
+          ]
+        },
+        {
+          "other": "solciju",
+          "score": 0.371,
+          "text": 0.061,
+          "tags": 0.333,
+          "sharedTags": [
+            "shield",
+            "mark"
+          ]
+        },
+        {
+          "other": "zahra",
+          "score": 0.347,
+          "text": 0.053,
+          "tags": 0.286,
+          "sharedTags": [
+            "shield",
+            "dash"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "facu_gm",
+      "role": "asesino",
+      "category": "FOUNDER",
+      "tags": [
+        "gravity",
+        "water",
+        "fortify",
+        "shield",
+        "dash"
+      ],
+      "verdict": "REVIEW",
+      "forbidden": null,
+      "nearest": [
+        {
+          "other": "veyra",
+          "score": 0.367,
+          "text": 0.049,
+          "tags": 0.333,
+          "sharedTags": [
+            "fortify",
+            "dash"
+          ]
+        },
+        {
+          "other": "orsa",
+          "score": 0.302,
+          "text": 0.077,
+          "tags": 0.167,
+          "sharedTags": [
+            "dash"
+          ]
+        },
+        {
+          "other": "khepri",
+          "score": 0.3,
+          "text": 0.072,
+          "tags": 0.167,
+          "sharedTags": [
+            "shield"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aurelia",
+      "role": "mago",
+      "category": "ASCENSION",
+      "tags": [
+        "geometry",
+        "lightdark",
+        "heal",
+        "dash"
+      ],
+      "verdict": "REVIEW",
+      "forbidden": null,
+      "nearest": [
+        {
+          "other": "nano_gm",
+          "score": 0.421,
+          "text": 0.082,
+          "tags": 0.429,
+          "sharedTags": [
+            "lightdark",
+            "heal",
+            "dash"
+          ]
+        },
+        {
+          "other": "iria",
+          "score": 0.383,
+          "text": 0.095,
+          "tags": 0.333,
+          "sharedTags": [
+            "geometry",
+            "dash"
+          ]
+        },
+        {
+          "other": "sira",
+          "score": 0.323,
+          "text": 0.093,
+          "tags": 0.2,
+          "sharedTags": [
+            "dash"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "khepri",
+      "role": "asesino",
+      "category": "ASCENSION",
+      "tags": [
+        "swarm",
+        "shield"
+      ],
+      "verdict": "DISTINCT",
+      "forbidden": null,
+      "nearest": [
+        {
+          "other": "facu_gm",
+          "score": 0.3,
+          "text": 0.072,
+          "tags": 0.167,
+          "sharedTags": [
+            "shield"
+          ]
+        },
+        {
+          "other": "tibor",
+          "score": 0.24,
+          "text": 0.043,
+          "tags": 0.5,
+          "sharedTags": [
+            "shield"
+          ]
+        },
+        {
+          "other": "veyra",
+          "score": 0.222,
+          "text": 0.063,
+          "tags": 0,
+          "sharedTags": []
+        }
+      ]
+    },
+    {
+      "id": "velmira",
+      "role": "soporte",
+      "category": "ASCENSION",
+      "tags": [
+        "mask"
+      ],
+      "verdict": "DISTINCT",
+      "forbidden": null,
+      "nearest": [
+        {
+          "other": "oriel",
+          "score": 0.218,
+          "text": 0.052,
+          "tags": 0,
+          "sharedTags": []
+        },
+        {
+          "other": "saelis",
+          "score": 0.218,
+          "text": 0.052,
+          "tags": 0,
+          "sharedTags": []
+        },
+        {
+          "other": "soporte",
+          "score": 0.212,
+          "text": 0.034,
+          "tags": 0,
+          "sharedTags": []
+        }
+      ]
+    },
+    {
+      "id": "vhal",
+      "role": "mago",
+      "category": "ASCENSION",
+      "tags": [
+        "gravity",
+        "dash"
+      ],
+      "verdict": "REVIEW",
+      "forbidden": null,
+      "nearest": [
+        {
+          "other": "sira",
+          "score": 0.367,
+          "text": 0.05,
+          "tags": 0.333,
+          "sharedTags": [
+            "dash"
+          ]
+        },
+        {
+          "other": "axiom",
+          "score": 0.334,
+          "text": 0.06,
+          "tags": 0.25,
+          "sharedTags": [
+            "dash"
+          ]
+        },
+        {
+          "other": "nigromante",
+          "score": 0.334,
+          "text": 0.061,
+          "tags": 0.25,
+          "sharedTags": [
+            "dash"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bront",
+      "role": "tanque",
+      "category": "ASCENSION",
+      "tags": [
+        "gravity",
+        "fortify",
+        "shield"
+      ],
+      "verdict": "REVIEW",
+      "forbidden": null,
+      "nearest": [
+        {
+          "other": "brakk",
+          "score": 0.408,
+          "text": 0.079,
+          "tags": 0.4,
+          "sharedTags": [
+            "fortify",
+            "shield"
+          ]
+        },
+        {
+          "other": "tanque",
+          "score": 0.34,
+          "text": 0.079,
+          "tags": 0.25,
+          "sharedTags": [
+            "fortify"
+          ]
+        },
+        {
+          "other": "baltra",
+          "score": 0.317,
+          "text": 0.078,
+          "tags": 0.2,
+          "sharedTags": [
+            "shield"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oriel",
+      "role": "soporte",
+      "category": "ASCENSION",
+      "tags": [
+        "summon",
+        "portal",
+        "heal",
+        "shield",
+        "dash"
+      ],
+      "verdict": "REVIEW",
+      "forbidden": null,
+      "nearest": [
+        {
+          "other": "ynara",
+          "score": 0.393,
+          "text": 0.069,
+          "tags": 0.375,
+          "sharedTags": [
+            "heal",
+            "shield",
+            "dash"
+          ]
+        },
+        {
+          "other": "soporte",
+          "score": 0.38,
+          "text": 0.085,
+          "tags": 0.333,
+          "sharedTags": [
+            "heal",
+            "shield"
+          ]
+        },
+        {
+          "other": "dariel",
+          "score": 0.37,
+          "text": 0.058,
+          "tags": 0.333,
+          "sharedTags": [
+            "heal",
+            "shield"
+          ]
+        }
+      ]
+    }
+  ]
+}

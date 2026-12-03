@@ -1,0 +1,79 @@
+{
+  "hero": "nano_gm",
+  "status": "base_atlas_integrated_in_containing_commit",
+  "currentProductionManifest": "docs/art-production/manifest.json",
+  "legacySources": [
+    {
+      "path": "art-source/sprite-rework/nano_gm/cast-directions-source.png",
+      "size": 2433314,
+      "dimensions": [
+        1323,
+        1189
+      ]
+    },
+    {
+      "path": "art-source/sprite-rework/nano_gm/hurt-directions-source.png",
+      "size": 2749768,
+      "dimensions": [
+        1261,
+        1247
+      ]
+    },
+    {
+      "path": "art-source/sprite-rework/nano_gm/idle-directions-source.png",
+      "size": 2444350,
+      "dimensions": [
+        1263,
+        1246
+      ]
+    },
+    {
+      "path": "art-source/sprite-rework/nano_gm/death-directions-source.png",
+      "size": 2079652,
+      "dimensions": [
+        1262,
+        1246
+      ]
+    },
+    {
+      "path": "art-source/sprite-rework/nano_gm/ultimate-directions-source.png",
+      "size": 2561499,
+      "dimensions": [
+        1261,
+        1247
+      ]
+    },
+    {
+      "path": "art-source/sprite-rework/nano_gm/attack-directions-source.png",
+      "size": 2973241,
+      "dimensions": [
+        1277,
+        1231
+      ]
+    },
+    {
+      "path": "art-source/sprite-rework/nano_gm/walk-directions-source.png",
+      "size": 2218823,
+      "dimensions": [
+        1278,
+        1230
+      ]
+    }
+  ],
+  "legacyStatus": "superseded_not_integrated",
+  "currentSourceDirectory": "art-source/sprite-rework/nano_gm/2026-10-28",
+  "newSourceSheets": 5,
+  "acceptedSourceSheets": 4,
+  "rejectedSupersededSourceSheets": 1,
+  "validatedUniqueFrames": 112,
+  "newRuntimeAssetFiles": 3,
+  "integratedCombatAssets": 3,
+  "integrationNote": "Atlas and consuming loaders are committed atomically with this manifest. Runtime verification in docs/art-gate/nano-gm-codex-v2.",
+  "baseClipsPending": 0,
+  "remainingAudit": [
+    "Alternative skin art audit (routing and unchanged pixels tested; no redraw in this delivery)",
+    "Full visual audit of judgement transformation, VFX and projectiles",
+    "Production-device multiplayer and performance validation"
+  ],
+  "globalMissingCount": null
+}
