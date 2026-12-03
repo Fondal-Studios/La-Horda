@@ -10,8 +10,8 @@
 
 | Categoría | Total | Estados | Fuente |
 |---|---|---|---|
-| Campeones (cuerpo base) | 46 | parcial 25 · hecho 12 · arte_viejo 9 | ATLAS_ARTE.json (medido en el motor) |
-| Skins, cromas y formas de Ascensión | 104 | parcial 90 · hecho 11 · arte_viejo 3 | ATLAS_ARTE.json |
+| Campeones (cuerpo base) | 46 | parcial 24 · hecho 13 · arte_viejo 9 | ATLAS_ARTE.json (medido en el motor) |
+| Skins, cromas y formas de Ascensión | 104 | parcial 88 · hecho 13 · arte_viejo 3 | ATLAS_ARTE.json |
 | Jefes y subjefes | 28 | hecho 14 · parcial 13 · arte_viejo 1 | ATLAS_ARTE.json |
 | Enemigos (normales, subélites, élites) | 76 | hecho 63 · parcial 13 | ATLAS_ARTE.json + enemy-coverage.json |
 | Mundo: pisos, centros, fachadas, props (trabajos Runway) | 29 | hecho 14 · falta 11 · rechazado 3 · hecho_sin_integrar 1 | estado-runway.json |
@@ -22,7 +22,7 @@
 | Cosméticos (bloques 05-cosmeticos) | 48 | falta 37 · bloqueado 8 · hecho 3 | asset-blocks.json |
 | Láminas del Códice de campeones | 46 | hecho 43 · falta 3 (ilsa, kora, vorn) | estado-runway.json + assets/ui/codex/champions |
 
-**Campeones por clasificación de cuerpo (sección B):** estados propios completos 11 · completo salvo idle 1 cuadro 24 · arte_viejo 8 · depende de código (en curso) 3.
+**Campeones por clasificación de cuerpo (sección B):** estados propios completos 12 · completo salvo idle 1 cuadro 23 · arte_viejo 8 · depende de código (en curso) 3.
 
 **Trabajo con Runway (todas las categorías):** 95 entradas · hecho 58 · falta 15 · rechazado 14 · hecho_sin_integrar 7 · bloqueado 1 · créditos registrados: 1415.
 
@@ -32,17 +32,17 @@
 |---|---|
 | Interfaz / HUD / íconos: qué está realmente integrado | No hay un auditor del motor para UI como el de ATLAS_ARTE (campeones/enemigos). `asset-blocks.json` mide la cola, no lo integrado; `estado-runway.json` solo registra 2 retratos/HUD. Hay que auditarlo antes de afirmar cobertura. |
 | Efectos (FX) y íconos de habilidades por campeón | `manifiestos/campeones_faltantes.json` los marca `BLOQUEADO_SIN_HOOK` (la auditoría del 18-oct no encontró dónde engancharlos); sin auditoría posterior del motor. |
-| Idle de 1 cuadro (28 campeones) | ATLAS_ARTE lo mide como brecha, pero no se verificó si el motor ya anima el reposo por código (balanceo): no pedir hojas de idle sin esa comprobación. |
+| Idle de 1 cuadro (27 campeones) | ATLAS_ARTE lo mide como brecha, pero no se verificó si el motor ya anima el reposo por código (balanceo): no pedir hojas de idle sin esa comprobación. |
 | Aprobación de arte humana de lo instalado | Ningún archivo registra una aprobación humana; STATUS.md la declara «pendiente» (Ynara lanzar/definitiva, Cazadora y Musashi definitiva). |
 | Saldo de créditos de Runway actual | Solo hay la cifra escrita en STATUS.md (no se llamó a Runway); la cuenta es compartida y baja por consumo ajeno. Correr `node tools/art-world/runway-world.js status` (no gasta) antes de planificar. |
 
-**Fuentes leídas:** `docs/art/ATLAS_ARTE.json` (huella `6c052b708032`, 51 archivos), `runway-pack/estado-campeones.json`, `runway-pack/estado-runway.json` (auditado 2026-11-12), `docs/production/asset-blocks.json`, `docs/art-brief/enemy-coverage.json` (medido contra el atlas `42c3e6d9bc90` — **DESACTUALIZADO respecto de ATLAS_ARTE: regenerar con `python3 tools/art/art-checklist.py enemigos`**), `docs/beta-release/STATUS.md`, `ART_CREDITS.md`, `docs/steam/DECLARACION_IA.md`.
+**Fuentes leídas:** `docs/art/ATLAS_ARTE.json` (huella `a96cded3d4fd`, 51 archivos), `runway-pack/estado-campeones.json`, `runway-pack/estado-runway.json` (auditado 2026-11-12), `docs/production/asset-blocks.json`, `docs/art-brief/enemy-coverage.json` (medido contra el atlas `42c3e6d9bc90` — **DESACTUALIZADO respecto de ATLAS_ARTE: regenerar con `python3 tools/art/art-checklist.py enemigos`**), `docs/beta-release/STATUS.md`, `ART_CREDITS.md`, `docs/steam/DECLARACION_IA.md`.
 
 ## B) Campeones (cuerpo base)
 
 Detalle por campeón (láminas, atlas actual, auditoría vieja, skins y lo probado con Runway): **[`runway-pack/CHECKLIST_CAMPEONES.md`](runway-pack/CHECKLIST_CAMPEONES.md)**; medición del motor: [`docs/art/ATLAS_ARTE.md`](../art/ATLAS_ARTE.md). Antes de generar algo de un campeón se lee su fila y sus «intentos descartados».
 
-- Con todos los estados propios (medidos y en registro): **11**. Completos salvo idle de 1 cuadro: **24**. Huecos de registro a verificar: **0**. Cuerpo pre-Códice: **8**. Dependen de código (en curso): **3**.
+- Con todos los estados propios (medidos y en registro): **12**. Completos salvo idle de 1 cuadro: **23**. Huecos de registro a verificar: **0**. Cuerpo pre-Códice: **8**. Dependen de código (en curso): **3**.
 - Láminas del Códice que faltan: ilsa, kora, vorn (`estado-runway.json`: pendientes; sin lámina no hay referencia para el cuerpo).
 - **Dependen de código, no de arte (`codigo_en_curso`):** otro agente implementa cambios de despacho retrocompatibles en `js/champions/{ilkan,libertador,nigromante}.js` y `js/rendering`. Hasta que aterricen, no se genera arte para ellos.
 
@@ -94,7 +94,7 @@ Costo de las hojas = 20 c por hoja de 4 poses (`gpt_image_2`). Fuente: `ART_CRED
 | velmira | parcial | completo salvo idle de 1 cuadro | idle 1 · walk 4 · atk 4 · cast 4 · ult 4 · hit 1 · death 4 | completo |
 | vhal | parcial | completo salvo idle de 1 cuadro | idle 1 · walk 4 · atk 4 · cast 4 · ult 4 · hit 1 · death 4 | completo |
 | bront | parcial | completo salvo idle de 1 cuadro | idle 1 · walk 4 · atk 3 · cast 4 · ult 4 · hit 1 · death 4 | completo |
-| oriel | parcial | completo salvo idle de 1 cuadro | idle 1 · walk 4 · atk 4 · cast 4 · ult 4 · hit 1 · death 4 | completo |
+| oriel | hecho | estados propios completos | idle 3 · walk 4 · atk 4 · cast 4 · ult 4 · hit 1 · death 4 | completo |
 | saelis | arte_viejo | cuerpo pre-Códice | idle 1 · walk 4 · atk 4 · cast 4 · ult 4 · hit 1 · death 4 | completo |
 | ilsa | arte_viejo | cuerpo pre-Códice | idle 3 · walk 4 · atk 4 · cast 4 · ult 4 · hit 1 · death 4 | completo |
 | vorn | arte_viejo | cuerpo pre-Códice | idle 3 · walk 4 · atk 4 · cast 4 · ult 4 · hit 1 · death 4 | completo |
@@ -107,12 +107,12 @@ Costo de las hojas = 20 c por hoja de 4 poses (`gpt_image_2`). Fuente: `ART_CRED
 
 ## C) Skins, cromas y formas de Ascensión
 
-Fuente: `ATLAS_ARTE.json` → `champions.<id>.skins`. `croma` = **recolor** del cuerpo base (el atlas lo declara así: mismo dibujo, otra paleta); `set` = apariencia con **atlas propio**; `asc` = forma de Ascensión (atlas propio). Totales: croma 48 · set 34 · asc 22. Estados: parcial 90 · hecho 11 · arte_viejo 3.
+Fuente: `ATLAS_ARTE.json` → `champions.<id>.skins`. `croma` = **recolor** del cuerpo base (el atlas lo declara así: mismo dibujo, otra paleta); `set` = apariencia con **atlas propio**; `asc` = forma de Ascensión (atlas propio). Totales: croma 48 · set 34 · asc 22. Estados: parcial 88 · hecho 13 · arte_viejo 3.
 
 | Tipo | Origen del arte | Cantidad | Estados | Cast de 1 cuadro | Definitiva de 1 cuadro | Ataque de 1 cuadro |
 |---|---|---|---|---|---|---|
 | set | atlas propio | 34 | parcial 23 · hecho 8 · arte_viejo 3 | 0 | 0 | 0 |
-| asc | atlas propio (forma) | 22 | parcial 22 | 0 | 0 | 0 |
+| asc | atlas propio (forma) | 22 | parcial 20 · hecho 2 | 0 | 0 | 0 |
 | croma | recolor | 48 | parcial 45 · hecho 3 | 0 | 0 | 0 |
 
 Por campeón (solo se listan las apariencias; entre paréntesis el estado; `!` = algún ciclo de lanzar/definitiva/ataque con 1 cuadro; el detalle de cuadros está en `ATLAS_ARTE.md`):
@@ -155,7 +155,7 @@ Por campeón (solo se listan las apariencias; entre paréntesis el estado; `!` =
 | velmira | — | velmira_alt1 (parcial), velmira_alt2 (parcial) | — |
 | vhal | — | vhal_alt1 (parcial), vhal_alt2 (parcial) | — |
 | bront | — | bront_alt1 (parcial), bront_alt2 (parcial) | — |
-| oriel | — | oriel_alt1 (parcial), oriel_alt2 (parcial) | — |
+| oriel | — | oriel_alt1 (hecho), oriel_alt2 (hecho) | — |
 | saelis | — | saelis_alt1 (parcial), saelis_alt2 (parcial) | — |
 | ilsa | — | ilsa_alt1 (parcial), ilsa_alt2 (parcial) | — |
 | vorn | — | vorn_alt1 (parcial), vorn_alt2 (parcial) | — |
@@ -443,7 +443,7 @@ Para saber qué UI está pintada de verdad hace falta una auditoría del motor (
 | — | Skins de Ynara (2 apariencias) con lanzar y definitiva = ataque (STATUS.md): 1 hoja por estado y apariencia (2 estados). | arte (Runway) | 80 | 2 a | 0.2 | est.: 2 × 2 × 20 c; los cromas son recolor (0 c) si se recolorea el cuerpo base ya hecho |
 | — | Enemigos sin arte propio de ataque o muerte (lista en la sección E): una hoja por criatura (29 con algún hueco). | arte (Runway) | 145 | 3 a | 0.2 | est. 5 c por hoja; medir con enemy_coverage.js antes y después |
 | — | Cuerpo Códice completo para campeones con arte viejo, sin Libertador (8: aurelia, facu_gm, ilsa, kora, myla, saelis, vorn, ynara). | arte (Runway) | 1600 | 4 a | 0.0 | est.: ~10 estados × 20 c por campeón; necesita su lámina del Códice |
-| — | Idle de 1 cuadro en 28 campeones (brecha medida). Verificar primero si el motor ya anima el reposo por código. | arte (Runway) | 560 | 1 a | 0.0 | est.; `sin_verificar` si hace falta |
+| — | Idle de 1 cuadro en 27 campeones (brecha medida). Verificar primero si el motor ya anima el reposo por código. | arte (Runway) | 540 | 1 a | 0.0 | est.; `sin_verificar` si hace falta |
 
 **Costo de los 15 primeros por clase:** arte (Runway) 185 c · arte sin créditos 0 c · requiere cambio de código (en curso) 60 c · requiere decisión/aprobación humana 0 c. Los pasos 16 en adelante van marcados con «—». El saldo disponible no se verificó (ver A).
 

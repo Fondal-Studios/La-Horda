@@ -56,7 +56,7 @@
    "maxL": 45,
    "to": "#6a4418",
    "keepLight": 0.6,
-   "chroma": 1.0
+   "chroma": 1
   }
  ],
  "accessories": [
@@ -115,7 +115,7 @@
      "maxL": 45,
      "to": "#6a4418",
      "keepLight": 0.6,
-     "chroma": 1.0
+     "chroma": 1
     },
     {
      "hue": [
@@ -130,13 +130,6 @@
    "neckBand": 9,
    "minDx": 12,
    "frames": {
-    "32": {
-     "transplant": 0,
-     "remap": true
-    },
-    "33": "full",
-    "34": "full",
-    "35": "full",
     "12": [
      [
       38,
@@ -174,7 +167,14 @@
       39,
       52
      ]
-    ]
+    ],
+    "32": {
+     "transplant": 0,
+     "remap": true
+    },
+    "33": "full",
+    "34": "full",
+    "35": "full"
    },
    "detached": false,
    "radius": 60,
@@ -240,5 +240,12 @@
     "#fffbe8"
    ]
   }
- ]
+ ],
+ "installedExtension": {
+  "baseRows": 9,
+  "rows": 11,
+  "kind": "oriel_idle_codex",
+  "sha256": "dfc3486c88dce60f161feeb51662396eece66f43772283e5fe535cae6030c46b",
+  "evidence": "art-source/entregas/oriel-codex-20261202/produccion-idle-01/VERIFY_RESULT.json"
+ }
 }

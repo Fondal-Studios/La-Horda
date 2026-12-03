@@ -3,7 +3,7 @@
  "generator": "tools/art/build-art-atlas.js",
  "reference": "Códice (docs/LA_HORDA_CODEX.md); decisión curada en docs/art/ATLAS_VIGENTE.json",
  "sources": {
-  "hash": "6c052b708032df023d52001b9741e97a65a60e78",
+  "hash": "a96cded3d4fdaf130fac822758f0fc8f3b2d830d",
   "files": 51
  },
  "runtime": {
@@ -13,13 +13,13 @@
  },
  "summary": {
   "champions": {
-   "FALTA_ANIMACION": 25,
-   "CODEX_OK": 12,
+   "FALTA_ANIMACION": 24,
+   "CODEX_OK": 13,
    "ARTE_VIEJO": 9
   },
   "championSkins": {
-   "CODEX_OK": 11,
-   "FALTA_ANIMACION": 90,
+   "CODEX_OK": 13,
+   "FALTA_ANIMACION": 88,
    "ARTE_VIEJO": 3
   },
   "enemies": {
@@ -9090,7 +9090,7 @@
   },
   "oriel": {
    "name": "Oriel, la Portera de las Cicatrices",
-   "status": "FALTA_ANIMACION",
+   "status": "CODEX_OK",
    "generation": "audit-fiel",
    "auditScore": 84,
    "vigente": [
@@ -9102,9 +9102,9 @@
      "loadedAs": "png",
      "size": [
       448,
-      1008
+      1232
      ],
-     "bytes": 297099
+     "bytes": 319034
     }
    ],
    "packs": [
@@ -9130,10 +9130,10 @@
    ],
    "clips": {
     "idle": {
-     "down": 1,
-     "side": 1,
-     "up": 1,
-     "left": 1
+     "down": 3,
+     "side": 3,
+     "up": 3,
+     "left": 3
     },
     "walk": {
      "down": 4,
@@ -9173,7 +9173,7 @@
     }
    },
    "minFrames": {
-    "idle": 1,
+    "idle": 3,
     "walk": 4,
     "attack": 4,
     "cast": 4,
@@ -9181,40 +9181,38 @@
     "hit": 1,
     "death": 4
    },
-   "gaps": [
-    "idle"
-   ],
+   "gaps": [],
    "skins": [
     {
      "id": "oriel_alt1",
      "kind": "asc",
-     "status": "FALTA_ANIMACION",
+     "status": "CODEX_OK",
      "atlases": [
       {
        "file": "assets/sprites/champions/oriel/atlas.png",
        "loadedAs": "png",
        "size": [
         448,
-        1008
+        1232
        ],
-       "bytes": 297099
+       "bytes": 319034
       },
       {
        "file": "assets/sprites/champions/oriel/skins/oriel_alt1/atlas.png",
        "loadedAs": "png",
        "size": [
         448,
-        1008
+        1232
        ],
-       "bytes": 305185
+       "bytes": 327764
       }
      ],
      "clips": {
       "idle": {
-       "down": 1,
-       "side": 1,
-       "up": 1,
-       "left": 1
+       "down": 3,
+       "side": 3,
+       "up": 3,
+       "left": 3
       },
       "walk": {
        "down": 4,
@@ -9254,7 +9252,7 @@
       }
      },
      "minFrames": {
-      "idle": 1,
+      "idle": 3,
       "walk": 4,
       "attack": 4,
       "cast": 4,
@@ -9262,40 +9260,38 @@
       "hit": 1,
       "death": 4
      },
-     "gaps": [
-      "idle"
-     ]
+     "gaps": []
     },
     {
      "id": "oriel_alt2",
      "kind": "asc",
-     "status": "FALTA_ANIMACION",
+     "status": "CODEX_OK",
      "atlases": [
       {
        "file": "assets/sprites/champions/oriel/atlas.png",
        "loadedAs": "png",
        "size": [
         448,
-        1008
+        1232
        ],
-       "bytes": 297099
+       "bytes": 319034
       },
       {
        "file": "assets/sprites/champions/oriel/skins/oriel_alt2/atlas.png",
        "loadedAs": "png",
        "size": [
         448,
-        1008
+        1232
        ],
-       "bytes": 288928
+       "bytes": 310375
       }
      ],
      "clips": {
       "idle": {
-       "down": 1,
-       "side": 1,
-       "up": 1,
-       "left": 1
+       "down": 3,
+       "side": 3,
+       "up": 3,
+       "left": 3
       },
       "walk": {
        "down": 4,
@@ -9335,7 +9331,7 @@
       }
      },
      "minFrames": {
-      "idle": 1,
+      "idle": 3,
       "walk": 4,
       "attack": 4,
       "cast": 4,
@@ -9343,9 +9339,7 @@
       "hit": 1,
       "death": 4
      },
-     "gaps": [
-      "idle"
-     ]
+     "gaps": []
     }
    ]
   },
@@ -15162,11 +15156,11 @@
   {"file":"assets/sprites/champions/nigromante/walkA3.png","category":"champions","size":[60,94],"bytes":6562,"webp":true,"loaded":true,"usedBy":["js/assets/champion-sprites.js","ASSET_MANIFEST"],"status":"CODEX_OK"},
   {"file":"assets/sprites/champions/nigromante/walkA5.png","category":"champions","size":[60,93],"bytes":6368,"webp":true,"loaded":true,"usedBy":["js/assets/champion-sprites.js","ASSET_MANIFEST"],"status":"CODEX_OK"},
   {"file":"assets/sprites/champions/nigromante/walkA6.png","category":"champions","size":[51,93],"bytes":6187,"webp":true,"loaded":true,"usedBy":["js/assets/champion-sprites.js","ASSET_MANIFEST"],"status":"CODEX_OK"},
-  {"file":"assets/sprites/champions/oriel/atlas.png","category":"champions","size":[448,1008],"bytes":297099,"webp":false,"loaded":true,"usedBy":["runtime(dibujado)","js/champions/ascension/art.js","js/modes/crystal-wars/atlas.js"],"status":"CODEX_OK"},
+  {"file":"assets/sprites/champions/oriel/atlas.png","category":"champions","size":[448,1232],"bytes":319034,"webp":false,"loaded":true,"usedBy":["runtime(dibujado)","js/champions/ascension/art.js","js/modes/crystal-wars/atlas.js"],"status":"CODEX_OK"},
   {"file":"assets/sprites/champions/oriel/preview.png","category":"champions","size":[112,112],"bytes":8183,"webp":false,"loaded":false,"usedBy":[],"status":"HUERFANO"},
-  {"file":"assets/sprites/champions/oriel/skins/oriel_alt1/atlas.png","category":"champions","size":[448,1008],"bytes":305185,"webp":false,"loaded":true,"usedBy":["runtime(dibujado)","js/champions/ascension/art.js"],"status":"CODEX_OK"},
+  {"file":"assets/sprites/champions/oriel/skins/oriel_alt1/atlas.png","category":"champions","size":[448,1232],"bytes":327764,"webp":false,"loaded":true,"usedBy":["runtime(dibujado)","js/champions/ascension/art.js"],"status":"CODEX_OK"},
   {"file":"assets/sprites/champions/oriel/skins/oriel_alt1/preview.png","category":"champions","size":[112,112],"bytes":8368,"webp":false,"loaded":false,"usedBy":[],"status":"HUERFANO"},
-  {"file":"assets/sprites/champions/oriel/skins/oriel_alt2/atlas.png","category":"champions","size":[448,1008],"bytes":288928,"webp":false,"loaded":true,"usedBy":["runtime(dibujado)","js/champions/ascension/art.js"],"status":"CODEX_OK"},
+  {"file":"assets/sprites/champions/oriel/skins/oriel_alt2/atlas.png","category":"champions","size":[448,1232],"bytes":310375,"webp":false,"loaded":true,"usedBy":["runtime(dibujado)","js/champions/ascension/art.js"],"status":"CODEX_OK"},
   {"file":"assets/sprites/champions/oriel/skins/oriel_alt2/preview.png","category":"champions","size":[112,112],"bytes":8029,"webp":false,"loaded":false,"usedBy":[],"status":"HUERFANO"},
   {"file":"assets/sprites/champions/orsa/atlas.png","category":"champions","size":[448,1008],"bytes":273360,"webp":false,"loaded":true,"usedBy":["runtime(dibujado)","js/champions/expedition/art.js","js/modes/crystal-wars/atlas.js"],"status":"CODEX_OK"},
   {"file":"assets/sprites/champions/orsa/croma-preview.png","category":"champions","size":[112,112],"bytes":7088,"webp":false,"loaded":false,"usedBy":[],"status":"HUERFANO"},

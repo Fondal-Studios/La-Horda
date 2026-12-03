@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "component": "A-SPR-oriel-idle/base+alt1+alt2",
+  "state": "EN_CORRECCION",
+  "approval": "FIX_NOT_APPROVED",
+  "integration": "NO_INTEGRAR",
+  "pr": 313,
+  "prUrl": "https://github.com/Fondal-Studios/La-Horda/pull/313",
+  "branch": "art/oriel-codex-idle-20261202",
+  "mainAudited": "3d46c39c20af62a2071e59f3eb265a1bd288718a",
+  "headAudited": "2ed804a3dd8bf4673eccdbb9a91cf92b17c21a56",
+  "exactReference": "assets/ui/codex/champions/oriel.png",
+  "environmentAudit": {
+    "launcher": "/usr/bin/chromium",
+    "launcherTarget": "/usr/lib/chromium/chromium",
+    "targetExists": false,
+    "versionExitCode": 127,
+    "alternateBrowserFound": false,
+    "gameplayCapturesProduced": 0
+  },
+  "workflowsObserved": [
+    {
+      "id": 46984474345,
+      "name": "QA regresion central",
+      "conclusion": "success"
+    },
+    {
+      "id": 46932112579,
+      "name": "QA regresion central",
+      "conclusion": "success"
+    },
+    {
+      "id": 46937157959,
+      "name": "QA regresion central",
+      "conclusion": "cancelled",
+      "note": "duplicate/superseded"
+    },
+    {
+      "id": 46930279501,
+      "name": "Emoji lint (arte pixel)",
+      "conclusion": "success"
+    }
+  ],
+  "changedRuntimeFiles": 0,
+  "changedArtFiles": 0,
+  "merge": false,
+  "next": "Run real before/after renderer captures with a valid Chromium binary; validate desktop/mobile, arenas, all three appearances and multiplayer scope before approval."
+}

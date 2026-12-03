@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "component": "A-SPR-oriel-idle/base+alt1+alt2",
+  "state": "EN_CORRECCION",
+  "approval": "FIX_NOT_APPROVED",
+  "integration": "NO_INTEGRAR",
+  "pr": 313,
+  "prUrl": "https://github.com/Fondal-Studios/La-Horda/pull/313",
+  "branch": "art/oriel-codex-idle-20261202",
+  "base": "3d46c39c20af62a2071e59f3eb265a1bd288718a",
+  "correctiveHead": "1ad0a35b93398cf46b646f94a057710c3639e1fe",
+  "exactReference": "assets/ui/codex/champions/oriel.png",
+  "changedFiles": 8,
+  "localVerification": {
+    "nodeSyntax": "PASS",
+    "pythonCompile": "PASS",
+    "jsonParse": "PASS",
+    "gitBlobExact": "8/8",
+    "forgeRuntime": "BLOCKED_MISSING_CV2",
+    "gameplayCapture": "BLOCKED_MISSING_CHROMIUM"
+  },
+  "githubActions": {
+    "status": "NOT_OBSERVED",
+    "queriedEvents": [
+      "pull_request",
+      "push"
+    ],
+    "claim": "No workflow runs were returned; this is not a passing CI result."
+  },
+  "merge": false,
+  "next": "Query final-head workflows and obtain real gameplay captures before approval."
+}

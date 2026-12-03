@@ -13,12 +13,12 @@ Generado por `node tools/art/build-art-atlas.js` (no editar a mano). Fuente de v
 
 ## Resumen
 
-- Campeones: FALTA_ANIMACION 25 · CODEX_OK 12 · ARTE_VIEJO 9
-- Skins/cromas/formas de Ascensión: CODEX_OK 11 · FALTA_ANIMACION 90 · ARTE_VIEJO 3
+- Campeones: FALTA_ANIMACION 24 · CODEX_OK 13 · ARTE_VIEJO 9
+- Skins/cromas/formas de Ascensión: CODEX_OK 13 · FALTA_ANIMACION 88 · ARTE_VIEJO 3
 - Enemigos: CODEX_OK 63 · FALTA_ANIMACION 13
 - Jefes y subjefes: CODEX_OK 14 · FALTA_ANIMACION 13 · ARTE_VIEJO 1
 - Archivos (arenas, props, battlefield, enemigos, jefes, campeones): CODEX_OK 875 · HUERFANO 106 · ARTE_VIEJO 31
-- Fuentes del registro: 51 archivos, huella `6c052b708032`
+- Fuentes del registro: 51 archivos, huella `a96cded3d4fd`
 
 ## Campeones (cuerpo base)
 
@@ -62,7 +62,7 @@ Cuadros DISTINTOS medidos al dibujar el cuerpo real, mínimo entre las 4 direcci
 | velmira | FALTA_ANIMACION | audit-fiel (84) | `velmira/atlas.png` 448x1008 | 1 | 4 | 4 | 4 | 4 | 1 | 4 | idle |
 | vhal | FALTA_ANIMACION | audit-fiel (80) | `vhal/atlas.png` 448x1008 | 1 | 4 | 4 | 4 | 4 | 1 | 4 | idle |
 | bront | FALTA_ANIMACION | audit-fiel (82) | `bront/atlas.png` 448x1008 | 1 | 4 | 3 | 4 | 4 | 1 | 4 | idle |
-| oriel | FALTA_ANIMACION | audit-fiel (84) | `oriel/atlas.png` 448x1008 | 1 | 4 | 4 | 4 | 4 | 1 | 4 | idle |
+| oriel | CODEX_OK | audit-fiel (84) | `oriel/atlas.png` 448x1232 | 3 | 4 | 4 | 4 | 4 | 1 | 4 | - |
 | saelis | ARTE_VIEJO | viejo (64) | `saelis/atlas.png` 448x1008 | 1 | 4 | 4 | 4 | 4 | 1 | 4 | idle |
 | ilsa | ARTE_VIEJO | viejo (76) | `ilsa/atlas.png` 448x1232 | 3 | 4 | 4 | 4 | 4 | 1 | 4 | - |
 | vorn | ARTE_VIEJO | viejo (76) | `vorn/atlas.png` 448x1232 | 3 | 4 | 4 | 4 | 4 | 1 | 4 | - |
@@ -156,8 +156,8 @@ Cuadros DISTINTOS medidos al dibujar el cuerpo real, mínimo entre las 4 direcci
 | vhal | vhal_alt2 | asc | FALTA_ANIMACION | `vhal/atlas.png` 448x1008<br>`vhal/skins/vhal_alt2/atlas.png` 448x1008 | 4 | 4 | 4 | idle |
 | bront | bront_alt1 | asc | FALTA_ANIMACION | `bront/atlas.png` 448x1008<br>`bront/skins/bront_alt1/atlas.png` 448x1008 | 4 | 3 | 4 | idle |
 | bront | bront_alt2 | asc | FALTA_ANIMACION | `bront/atlas.png` 448x1008<br>`bront/skins/bront_alt2/atlas.png` 448x1008 | 4 | 3 | 4 | idle |
-| oriel | oriel_alt1 | asc | FALTA_ANIMACION | `oriel/atlas.png` 448x1008<br>`oriel/skins/oriel_alt1/atlas.png` 448x1008 | 4 | 4 | 4 | idle |
-| oriel | oriel_alt2 | asc | FALTA_ANIMACION | `oriel/atlas.png` 448x1008<br>`oriel/skins/oriel_alt2/atlas.png` 448x1008 | 4 | 4 | 4 | idle |
+| oriel | oriel_alt1 | asc | CODEX_OK | `oriel/atlas.png` 448x1232<br>`oriel/skins/oriel_alt1/atlas.png` 448x1232 | 4 | 4 | 4 | - |
+| oriel | oriel_alt2 | asc | CODEX_OK | `oriel/atlas.png` 448x1232<br>`oriel/skins/oriel_alt2/atlas.png` 448x1232 | 4 | 4 | 4 | - |
 | saelis | saelis_alt1 | asc | FALTA_ANIMACION | `saelis/atlas.png` 448x1008<br>`saelis/skins/saelis_alt1/atlas.png` 448x1008 | 4 | 4 | 4 | idle |
 | saelis | saelis_alt2 | asc | FALTA_ANIMACION | `saelis/atlas.png` 448x1008<br>`saelis/skins/saelis_alt2/atlas.png` 448x1008 | 4 | 4 | 4 | idle |
 | ilsa | ilsa_alt1 | asc | FALTA_ANIMACION | `ilsa/atlas.png` 448x1232<br>`ilsa/skins/ilsa_alt1/atlas.png` 448x1008 | 4 | 4 | 4 | idle |
@@ -443,7 +443,6 @@ Un registro por imagen (PNG; el `.webp` es su copia sin pérdida) en `ATLAS_ARTE
 - **velmira**: sin ciclo propio en idle (1 cuadro); falta animación nueva.
 - **vhal**: sin ciclo propio en idle (1 cuadro); falta animación nueva.
 - **bront**: sin ciclo propio en idle (1 cuadro); falta animación nueva.
-- **oriel**: sin ciclo propio en idle (1 cuadro); falta animación nueva.
 - **saelis**: arte de generación anterior al Códice (puntaje de auditoría 64); falta cuerpo Códice (`codex-v1`).
 - **saelis**: sin ciclo propio en idle (1 cuadro); falta animación nueva.
 - **ilsa**: arte de generación anterior al Códice (puntaje de auditoría 76); falta cuerpo Códice (`codex-v1`).
