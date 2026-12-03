@@ -1,0 +1,218 @@
+{
+  "method": "connected-component cleanup; preserves original RGBA pixels; removes isolated fragments <50 alpha-connected pixels; centers without scaling or filtering",
+  "source_sheet_sha256": "ddf3dc3253941a1b7e212ae1ea2b6e233da2a7d11eb7f925514a8a8e02019012",
+  "cells": [
+    {
+      "index": 24,
+      "file": "cells-clean/24-cast-0.png",
+      "component_count": 2,
+      "source_bbox": [
+        108,
+        79,
+        336,
+        371
+      ],
+      "bbox": [
+        107,
+        75,
+        335,
+        367
+      ],
+      "margins_px": [
+        107,
+        75,
+        108,
+        76
+      ],
+      "min_margin_pct": 16.93,
+      "touches_edge": false,
+      "sha256": "aa85467a371963d3de81ae25d0d3c9469e945827e7cff2864131b6c6fba87a9a"
+    },
+    {
+      "index": 25,
+      "file": "cells-clean/25-cast-1.png",
+      "component_count": 1,
+      "source_bbox": [
+        551,
+        80,
+        782,
+        371
+      ],
+      "bbox": [
+        106,
+        76,
+        337,
+        367
+      ],
+      "margins_px": [
+        106,
+        76,
+        106,
+        76
+      ],
+      "min_margin_pct": 17.16,
+      "touches_edge": false,
+      "sha256": "2c3e07f9c4de5d8395a8cc11d02cc9d5403fd026491fa28614554058403a4a77"
+    },
+    {
+      "index": 26,
+      "file": "cells-clean/26-cast-2.png",
+      "component_count": 1,
+      "source_bbox": [
+        992,
+        80,
+        1241,
+        371
+      ],
+      "bbox": [
+        97,
+        76,
+        346,
+        367
+      ],
+      "margins_px": [
+        97,
+        76,
+        97,
+        76
+      ],
+      "min_margin_pct": 17.16,
+      "touches_edge": false,
+      "sha256": "8c280e2fb3d6155335f06883df136264d7cd191b1ce8e4bc2f7e956d8bd2b134"
+    },
+    {
+      "index": 27,
+      "file": "cells-clean/27-cast-3.png",
+      "component_count": 1,
+      "source_bbox": [
+        1438,
+        80,
+        1688,
+        370
+      ],
+      "bbox": [
+        96,
+        76,
+        346,
+        366
+      ],
+      "margins_px": [
+        96,
+        76,
+        97,
+        77
+      ],
+      "min_margin_pct": 17.16,
+      "touches_edge": false,
+      "sha256": "205a521ae192dde329189bb2d04c8d36f6bd9c0ebbc64eaeddad8dc2a5029f71"
+    },
+    {
+      "index": 28,
+      "file": "cells-clean/28-ultimate-0.png",
+      "component_count": 1,
+      "source_bbox": [
+        108,
+        523,
+        336,
+        814
+      ],
+      "bbox": [
+        107,
+        76,
+        335,
+        367
+      ],
+      "margins_px": [
+        107,
+        76,
+        108,
+        76
+      ],
+      "min_margin_pct": 17.16,
+      "touches_edge": false,
+      "sha256": "51188d3ff34d2fe15d659e85d93a9cd618f8cb6ffc7404b16cd80fd4dbd086e8"
+    },
+    {
+      "index": 29,
+      "file": "cells-clean/29-ultimate-1.png",
+      "component_count": 3,
+      "source_bbox": [
+        529,
+        525,
+        799,
+        809
+      ],
+      "bbox": [
+        86,
+        79,
+        356,
+        363
+      ],
+      "margins_px": [
+        86,
+        79,
+        87,
+        80
+      ],
+      "min_margin_pct": 17.83,
+      "touches_edge": false,
+      "sha256": "6f1a79a25ff030e963eb565a1e8910fb71f0f198f607c0d38cea0229efe61515"
+    },
+    {
+      "index": 30,
+      "file": "cells-clean/30-ultimate-2.png",
+      "component_count": 6,
+      "source_bbox": [
+        958,
+        485,
+        1255,
+        809
+      ],
+      "bbox": [
+        73,
+        59,
+        370,
+        383
+      ],
+      "margins_px": [
+        73,
+        59,
+        73,
+        60
+      ],
+      "min_margin_pct": 13.32,
+      "touches_edge": false,
+      "sha256": "5bcda898da70960ee8a910d7fad28038104a01bfbd963156c6ccaf896dff8d63"
+    },
+    {
+      "index": 31,
+      "file": "cells-clean/31-ultimate-3.png",
+      "component_count": 4,
+      "source_bbox": [
+        1425,
+        524,
+        1676,
+        813
+      ],
+      "bbox": [
+        96,
+        77,
+        347,
+        366
+      ],
+      "margins_px": [
+        96,
+        77,
+        96,
+        77
+      ],
+      "min_margin_pct": 17.38,
+      "touches_edge": false,
+      "sha256": "f3e1ded85559aa33566cb9fff9c38b09fd8818e1a38b06d7c62fb73b2554b8e2"
+    }
+  ],
+  "gate": {
+    "required_min_margin_pct": 12,
+    "pass_count": 8
+  }
+}
