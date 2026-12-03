@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "status": "REMOTE_NATIVE_SOURCE_CHECKPOINT_PENDING_CI",
+  "component": "A-SKIN-aurelia-alt1-vitral-native-source-candidate-05",
+  "branch": "art/aurelia-skins-codex-20261203",
+  "base_main": "3d46c39c20af62a2071e59f3eb265a1bd288718a",
+  "production_commit": "615a5f04b89ae077e4dc6dd60dc5de8b3bc86e29",
+  "atlas_sha256": "3624a92dc9e6ff18fe4841caab84f77a77b6b9adcc06cb11275ee3160b3b9263",
+  "native_gate": {
+    "frames": 36,
+    "cell": [112, 112],
+    "alpha_partial_pixels": 0,
+    "frames_touching_edge": 0,
+    "style_gate": "PASS",
+    "reproducible_sha": true
+  },
+  "runtime": {
+    "atlases_installed": 0,
+    "consumer_changes": 0,
+    "gameplay_captures": 0
+  },
+  "integration": "NO_INTEGRAR",
+  "next": "Review the complete native cycle at gameplay scale; only after approval, install in isolation and capture desktop, mobile and multiplayer evidence."
+}
