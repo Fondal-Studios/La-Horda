@@ -58,3 +58,32 @@ Auditoría estática de consumidores actuales:
 - `js/champions/ascension/render.js`
 
 Esta nota no modifica assets ni runtime y no declara el inventario global completo.
+
+
+## Reconciliación de evidencia — 2026-12-05
+
+Se corrigió una afirmación del apartado anterior: **sí existe una especificación visual suficientemente concreta para la skin `nano_gm_alt1`**. La referencia autoritativa es `docs/founders/ART_BRIEFS.md`, sección “Nano GM”, y el registro de cosméticos en `docs/production/ascension/nano_gm.json`. El diseño exige hombreras con aro de eclipse detrás, ribetes dorados dibujados en los tatuajes y corona baja de oro mate; el VFX del eclipse corresponde a `ASC_SKIN_PROFILES` y debe permanecer como capa separada. Por tanto, ya no corresponde bloquear el trabajo por falta de concepto. La fuente anterior que pide un genérico “new outfit variant” es una instrucción histórica incompleta y queda subordinada a ese brief.
+
+### Hallazgos cruzados
+
+1. `docs/art-gate/nano-gm-codex-v2/README.md` y `art-source/sprite-rework/nano_gm/status.json` certifican el cuerpo base: 112 cuadros únicos, 28 clips y 4 direcciones propias; no regenerar ni contar otra vez.
+2. `docs/art-production/manifest.json` registra la skin alternativa como atlas propio con 21 clips, izquierda por espejo y seis clips de una celda. Esto confirma defectos reales de cobertura, pero la documentación de la entrega base no autoriza a afirmar que la skin también está aprobada.
+3. `docs/art/ATLAS_ARTE.md` etiqueta la skin `FALTA_ANIMACION`; `docs/art-brief/ASSETS_FALTANTES_CAMPEONES.md` clasifica `nano_gm_alt1` como recolor (IoU ≥ 0,90) y pide rediseño. Es un defecto artístico independiente de los huecos de clips.
+4. `js/champions/ascension/render.js` implementa halo, alas/ornamentos, conductos y Forma del Juicio de manera procedural. Son capas intencionales, no assets PNG ausentes. La skin no debe hornear sus VFX dentro del cuerpo.
+5. `docs/art-audit/combat-inventory/summary.json` mantiene `scopeComplete:false`, categorías suplementarias sin cerrar y faltantes globales `null`. No se publican totales globales.
+
+### Estado de esta ejecución
+
+- Entidad: Nano GM — auditoría documental reconciliada; no se generó ni integró una imagen nueva.
+- Assets nuevos integrados: 0. Reemplazados: 0. Cuadros únicos nuevos: 0.
+- Fuentes generadas pendientes de validar: 0.
+- Cuerpo base: 0 clips pendientes según gate vigente.
+- Skin alternativa: siete slots direccionales propios pendientes; seis clips estáticos pendientes de redibujo/animación; además, atlas marcado como recolor y requiere rediseño. No se suman categorías distintas como si fueran un único conteo de cuadros.
+- Transformación/VFX/proyectiles: existe implementación procedural; revisión visual rama por rama sigue pendiente.
+- Inventario global: abierto; faltantes globales desconocidos.
+
+### Siguiente paso de producción
+
+Producir la skin completa de `nano_gm_alt1` con la hoja canónica de Nano GM como referencia obligatoria y el brief de fundadores como contrato de vestuario. El atlas debe tener las mismas 7 animaciones y 4 vistas propias del cuerpo base, mantener los tatuajes legibles y el vestuario oscuro/dorado; aro de eclipse y efectos quedan en capa VFX. Pasar packing, alfa binaria, densidad, pivotes, Roster Visual Gate, render de los 28 clips y prueba de selección/combate antes de integrar. No reutilizar el atlas de cuerpo base recoloreándolo ni espejar una vista con las alas asimétricas.
+
+Esta reconciliación no declara aprobada la skin ni completa la auditoría de Nano GM o del juego.
