@@ -1,6 +1,6 @@
 # Checkpoint de producción — expansión de cinco skins existentes
 Fecha de auditoría: 2026-12-07
-Base auditada: `main` en `3d46c39c20af62a2071e59f3eb265a1bd288718a`.
+Base auditada: `main` en `62664a02612dd494ee5b3f8fc7c705c4cdfd605a` (head observado al abrir este PR). La lectura de la entrega quality-five y sus contratos conserva los mismos hashes en esta base.
 Rama de este checkpoint: `production/skin-expansion-audit-20261207`.
 
 ## Resultado de la conciliación
@@ -40,6 +40,8 @@ PRs abiertos observados en main: #309 (enemigos/jefes), #312 (muerte de Saelis),
 Leídos en main: `AGENTS.md`, `docs/ART_BIBLE.md`, `docs/production/PRODUCTION_BIBLES.md`, `docs/production/quality-five/README.md`, `docs/bible/ABILITY_GATE.md`, `tools/factory/README.md`, `tools/factory/contracts.js`, `tools/balance/entry-gate.js`, `tools/bible/ability-gate.js`, `tools/quality/test-talent-gate.js` y `tools/art/complete_skins/check.js`.
 
 Para cada skin candidata: preservar estadísticas/progreso y skin base; producir atlas original con cuatro direcciones y estados reales; importar mediante `tools/factory/import-authored-sheet.py`; comprobar estilo estricto, roster, frames/consumidor, cosméticos y que la selección no altera combate. Ejecutar las pruebas existentes y el contrato de fábrica. La CLI define gates de referencia, talentos, habilidades estrictas, recursos, pasivas, balance, visuales, estilo, audio, multiplayer y performance. `STRUCTURAL_PASS`, métricas numéricas o una preview no autorizan integración por sí solos. Si una skin no altera kits, Balance/Ability/Talent deben conservarse como regresión, no modificarse para forzar un resultado.
+
+La última actualización de main al momento de abrir este checkpoint es una auditoría separada de NanoGM (`docs/art-production/manifest.json`, commit `62664a0`); no aporta skins a esta cuota ni modifica los cinco campeones originales.
 
 ## Discrepancia que requiere reconciliación
 
