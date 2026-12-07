@@ -249,87 +249,41 @@
     "approvedEnemies": 0
   },
   "latestExecution": {
-    "id": "nano-gm-audit-recovery-2026-11-26",
-    "date": "2026-11-26",
+    "id": "nano-gm-audit-2026-12-07",
+    "date": "2026-12-07",
     "entity": "nano_gm",
-    "baseCommit": "a6139857700a02cf36e17c4c8d584daafe3c41bc",
-    "status": "audit_only",
+    "baseCommit": "e9346b5fc7771f8554a17c25b9600493d51edcba",
+    "status": "audit_only_blocked_for_visual_reference_and_binary_integration",
     "newAssetFiles": 0,
     "replacedAssetFiles": 0,
     "newUniqueFrames": 0,
     "generatedSources": 0,
-    "generatedPendingValidationThisDelivery": 0,
+    "generatedPendingValidationThisRun": 0,
     "inventoryComplete": false,
     "globalMissingAssets": null,
     "globalMissingFrames": null,
     "before": {
-      "basePendingClips": 0,
       "skinMissingAuthoredLeftClips": 7,
-      "skinSingleCellClips": 6
+      "skinSingleCellClips": 6,
+      "skinVisualRedesignRequired": true
     },
     "after": {
-      "basePendingClips": 0,
       "skinMissingAuthoredLeftClips": 7,
-      "skinSingleCellClips": 6
+      "skinSingleCellClips": 6,
+      "skinVisualRedesignRequired": true
     },
+    "confirmedFindings": [
+      "base codex-v2 metadata sets embeddedWings=true",
+      "ART_BRIEFS.md says Nano wings must remain VFX outside body atlas",
+      "ascension renderer skips procedural wings when loaded pack declares embeddedWings",
+      "nano_gm_alt1 folder contains atlas.png and preview.png; no local meta.json"
+    ],
     "unknowns": [
-      "full semantic inventory and reachable runtime use",
-      "all skin directional animation quality",
-      "Nano transformations/VFX/projectiles visual and runtime approval",
-      "current full roster completion counts"
+      "whether alt1 metadata is supplied entirely by runtime JS and all exact load paths",
+      "full visual review of transformation/VFX/projectiles",
+      "full semantic inventory"
     ],
-    "packs": [
-      {
-        "id": "nano_gm",
-        "path": "assets/sprites/champions/nano_gm/codex-v2/atlas.png",
-        "left": "authored",
-        "clips": 28,
-        "singleCellClips": [],
-        "missingLeft": []
-      },
-      {
-        "id": "nano_gm_alt1",
-        "path": "assets/sprites/champions/nano_gm/skins/nano_gm_alt1/atlas.png",
-        "left": "mirror",
-        "clips": 21,
-        "singleCellClips": [
-          "idle_down",
-          "hit_down",
-          "idle_side",
-          "hit_side",
-          "idle_up",
-          "hit_up"
-        ],
-        "missingLeft": [
-          "idle",
-          "walk",
-          "attack",
-          "cast",
-          "ultimate",
-          "hit",
-          "death"
-        ]
-      }
-    ],
-    "publicCheck": {
-      "url": "https://la-horda-nano.onrender.com/assets/sprites/champions/nano_gm/codex-v2/meta.json",
-      "checkedAt": "2026-11-26T12:55:34.788675+00:00",
-      "status": 404
-    },
-    "tests": [
-      "Read current loader metadata: base 28 clips, alt 21 clips, 7 missing authored left slots, 6 single-cell clips",
-      "Git object identities of 3 base atlas files match original integration",
-      "Complete current assets tree: 3409 entries; not a count of missing art"
-    ],
-    "historicalCounts": {
-      "approvedBaseHeroes": 1,
-      "pendingBaseHeroes": 42,
-      "fullyAuditedHeroes": 0,
-      "approvedEnemies": 0,
-      "pendingEnemies": 104,
-      "notice": "Historical ledger counts; not revalidated as current roster totals"
-    },
-    "sourceIndex": "docs/art-audit/combat-inventory/asset-tree-2026-11-26.tsv",
-    "recoveredHistoricalIndex": "docs/art-audit/combat-inventory/source-index-2026-11-12.json"
+    "nextGate": "Resolve wing-layer contract, recover canonical visual reference, redesign nano_gm_alt1 and validate/import before advancing to Ilkan",
+    "report": "docs/art-audit/combat-inventory/automation-2026-12-07.md"
   }
 }
