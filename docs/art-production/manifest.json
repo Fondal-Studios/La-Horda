@@ -257,9 +257,9 @@
     "newAssetFiles": 0,
     "replacedAssetFiles": 0,
     "newUniqueFrames": 0,
-    "generatedSources": 1,
+    "generatedSources": 2,
     "generatedAccepted": 0,
-    "generatedRejected": 1,
+    "generatedRejected": 2,
     "generatedPendingValidation": 0,
     "inventoryComplete": false,
     "globalMissingAssets": null,
@@ -284,7 +284,12 @@
       "path": "not committed; current-run generated file rejected before integration",
       "dimensions": "1024x1536",
       "alphaPartialPixels": 644481,
-      "result": "REJECT: non-binary alpha, non-engine cell size, weak frame differentiation and dark background contamination"
+      "result": "REJECT: non-binary alpha, non-engine cell size, weak frame differentiation and dark background contamination",
+      "second": {
+        "dimensions": "1536x1024",
+        "alphaPartialPixels": 1015480,
+        "result": "REJECT: embedded labels/text, panels/background, irregular layout and non-binary alpha"
+      }
     },
     "blockers": [
       "no accepted full-skin atlas available in this execution",
