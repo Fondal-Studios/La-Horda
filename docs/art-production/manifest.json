@@ -249,41 +249,48 @@
     "approvedEnemies": 0
   },
   "latestExecution": {
-    "id": "nano-gm-audit-2026-12-07",
-    "date": "2026-12-07",
+    "id": "nano-gm-audit-2026-12-08",
+    "date": "2026-12-08",
     "entity": "nano_gm",
-    "baseCommit": "e9346b5fc7771f8554a17c25b9600493d51edcba",
-    "status": "audit_only_blocked_for_visual_reference_and_binary_integration",
+    "baseCommit": "62664a02612dd494ee5b3f8fc7c705c4cdfd605a",
+    "status": "audit_only_generated_candidate_rejected",
     "newAssetFiles": 0,
     "replacedAssetFiles": 0,
     "newUniqueFrames": 0,
-    "generatedSources": 0,
-    "generatedPendingValidationThisRun": 0,
+    "generatedSources": 1,
+    "generatedAccepted": 0,
+    "generatedRejected": 1,
+    "generatedPendingValidation": 0,
     "inventoryComplete": false,
     "globalMissingAssets": null,
     "globalMissingFrames": null,
     "before": {
       "skinMissingAuthoredLeftClips": 7,
-      "skinSingleCellClips": 6,
-      "skinVisualRedesignRequired": true
+      "skinSingleCellClips": 6
     },
     "after": {
       "skinMissingAuthoredLeftClips": 7,
-      "skinSingleCellClips": 6,
-      "skinVisualRedesignRequired": true
+      "skinSingleCellClips": 6
     },
     "confirmedFindings": [
-      "base codex-v2 metadata sets embeddedWings=true",
-      "ART_BRIEFS.md says Nano wings must remain VFX outside body atlas",
-      "ascension renderer skips procedural wings when loaded pack declares embeddedWings",
-      "nano_gm_alt1 folder contains atlas.png and preview.png; no local meta.json"
+      "main contains 43 codex PNGs and 46 champion sprite directories",
+      "sprite directories ilsa, kora and vorn have no homonymous codex PNG; classify as legacy/prototype vs active before roster totals change",
+      "base codex-v2 atlas visibly embeds both wings and metadata declares embeddedWings=true",
+      "ascension renderer suppresses procedural wings when embeddedWings is true; changing the flag alone would duplicate wings",
+      "alt1 has 36 physical cells and 21 inline-registered clips across three directions; idle/hit clips are single-cell and left is mirrored",
+      "Nano's wings, conduits, judgement transformation and ultimate-form VFX have procedural implementation and are not automatically missing PNGs"
     ],
-    "unknowns": [
-      "whether alt1 metadata is supplied entirely by runtime JS and all exact load paths",
-      "full visual review of transformation/VFX/projectiles",
-      "full semantic inventory"
+    "generatedCandidate": {
+      "path": "not committed; current-run generated file rejected before integration",
+      "dimensions": "1024x1536",
+      "alphaPartialPixels": 644481,
+      "result": "REJECT: non-binary alpha, non-engine cell size, weak frame differentiation and dark background contamination"
+    },
+    "blockers": [
+      "no accepted full-skin atlas available in this execution",
+      "binary generated-asset upload/import path not available through the connected GitHub text-file operations",
+      "engine/device/multiplayer gates not run"
     ],
-    "nextGate": "Resolve wing-layer contract, recover canonical visual reference, redesign nano_gm_alt1 and validate/import before advancing to Ilkan",
-    "report": "docs/art-audit/combat-inventory/automation-2026-12-07.md"
+    "report": "docs/art-audit/combat-inventory/automation-2026-12-08.md"
   }
 }
