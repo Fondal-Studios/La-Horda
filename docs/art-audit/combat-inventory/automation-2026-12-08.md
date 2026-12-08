@@ -73,3 +73,7 @@ La captura previa registra 43 héroes, 113 skins, 104 tipos de enemigos y 154 pa
 5. No pasar a Ilkan hasta cerrar la auditoría integral de Nano GM. Luego Ilkan y Renko; después el resto de héroes y finalmente enemigos/jefes.
 
 **Pruebas de esta ejecución:** lectura de árbol de GitHub, metadatos del atlas, cargador inline, ART_BIBLE, ART_BRIEFS, registro de producción y revisión de la hoja candidata. No se ejecutaron tests de motor, dispositivo ni multiplayer.
+
+### Segunda generación evaluada
+
+Se produjo una segunda hoja de exploración (1536×1024). También fue **REJECT**: contiene rótulos y texto dentro del atlas, paneles/fondos, distribución irregular de filas y 1.015.480 píxeles con alfa parcial. No cumple una grilla de celdas uniforme ni alfa 0/255. No se integra ni se contabiliza como sprites nuevos. Total de candidatos generados en esta ejecución: 2; aceptados: 0; rechazados: 2.
