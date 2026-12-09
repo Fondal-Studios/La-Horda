@@ -249,18 +249,17 @@
     "approvedEnemies": 0
   },
   "latestExecution": {
-    "id": "nano-gm-audit-2026-12-08",
-    "date": "2026-12-08",
+    "id": "nano-gm-audit-2026-12-09",
+    "date": "2026-12-09",
     "entity": "nano_gm",
-    "baseCommit": "62664a02612dd494ee5b3f8fc7c705c4cdfd605a",
-    "status": "audit_only_generated_candidate_rejected",
+    "baseCommit": "49a5e46d0a9130c9d3cb6d8aa7d6502ddf0eb2c0",
+    "status": "audit_only_no_binary_art_integrated",
+    "report": "docs/art-audit/combat-inventory/automation-2026-12-09.md",
     "newAssetFiles": 0,
     "replacedAssetFiles": 0,
     "newUniqueFrames": 0,
-    "generatedSources": 2,
-    "generatedAccepted": 0,
-    "generatedRejected": 2,
     "generatedPendingValidation": 0,
+    "historicalRejectedCandidates": 2,
     "inventoryComplete": false,
     "globalMissingAssets": null,
     "globalMissingFrames": null,
@@ -272,30 +271,20 @@
       "skinMissingAuthoredLeftClips": 7,
       "skinSingleCellClips": 6
     },
-    "confirmedFindings": [
-      "main contains 43 codex PNGs and 46 champion sprite directories",
-      "sprite directories ilsa, kora and vorn have no homonymous codex PNG; classify as legacy/prototype vs active before roster totals change",
-      "base codex-v2 atlas visibly embeds both wings and metadata declares embeddedWings=true",
-      "ascension renderer suppresses procedural wings when embeddedWings is true; changing the flag alone would duplicate wings",
-      "alt1 has 36 physical cells and 21 inline-registered clips across three directions; idle/hit clips are single-cell and left is mirrored",
-      "Nano's wings, conduits, judgement transformation and ultimate-form VFX have procedural implementation and are not automatically missing PNGs"
-    ],
-    "generatedCandidate": {
-      "path": "not committed; current-run generated file rejected before integration",
-      "dimensions": "1024x1536",
-      "alphaPartialPixels": 644481,
-      "result": "REJECT: non-binary alpha, non-engine cell size, weak frame differentiation and dark background contamination",
-      "second": {
-        "dimensions": "1536x1024",
-        "alphaPartialPixels": 1015480,
-        "result": "REJECT: embedded labels/text, panels/background, irregular layout and non-binary alpha"
-      }
+    "verifiedCounts": {
+      "trackedMediaFiles": 3254,
+      "heroes": 43,
+      "skins": 113,
+      "enemyTypes": 104,
+      "heroAppearancesProbed": 141,
+      "enemyTypesProbed": 104,
+      "atlasPacksChecked": 154
     },
     "blockers": [
-      "no accepted full-skin atlas available in this execution",
-      "binary generated-asset upload/import path not available through the connected GitHub text-file operations",
-      "engine/device/multiplayer gates not run"
-    ],
-    "report": "docs/art-audit/combat-inventory/automation-2026-12-08.md"
-  }
+      "binary PNG/WebP upload unavailable through connected GitHub text-file operations",
+      "Render account exposes two workspaces; no workspace was selected or deployment triggered",
+      "engine/device/multiplayer/live-publication gates not run"
+    ]
+  },
+  "lastUpdated": "2026-12-09"
 }
