@@ -3,6 +3,15 @@
  * No account identifiers, chat text, error stacks or URLs enter telemetry. */
 const AlphaServices = (() => {
   const BUILD = "alpha-completion-2";
+  // Plataforma desde donde se juega (solo una palabra, sin datos personales): sirve para ver cuanta gente llega de cada sitio.
+  const PLATFORM = (()=>{try{const h=String(location.hostname||"").toLowerCase();
+    if(/(^|\.)fondalstudios\.com$/.test(h))return "fondal";
+    if(/gamejolt|gjcdn/.test(h))return "gamejolt";
+    if(/newgrounds|ngfiles/.test(h))return "newgrounds";
+    if(/itch\.io|itch\.zone|hwcdn/.test(h))return "itch";
+    if(/github\.io|githack/.test(h))return "pages";
+    if(/crimsongames|idev|playgama|crazygames|poki/.test(h))return "otros";
+    return "otro";}catch{return "otro";}})();
   const bytes = new Uint8Array(16); crypto.getRandomValues(bytes);
   const session = Array.from(bytes, n => n.toString(16).padStart(2,"0")).join("");
   let world = null, offset = 0, queue = [], sending = false, panel = null, poll = null;
@@ -27,7 +36,7 @@ const AlphaServices = (() => {
   async function flush(){
     if(sending||!queue.length||!enabled()||!accountAvailable())return;
     sending=true;const events=queue.splice(0,25);
-    try{await accountFetch("POST","/api/telemetry",{session,build:BUILD,version:BUILD,alpha:"02",events},{auth:false,timeout:6000});}catch{/* Telemetry never blocks a run; bounded best-effort delivery. */}finally{sending=false;}
+    try{await accountFetch("POST","/api/telemetry",{session,build:BUILD,version:BUILD+"_"+PLATFORM,alpha:"02",events},{auth:false,timeout:6000});}catch{/* Telemetry never blocks a run; bounded best-effort delivery. */}finally{sending=false;}
   }
   function now(){return Date.now()+offset;}
   function activeEvents(){return (world?.events||[]).filter(e=>e.enabled!==false&&e.start<=now()&&now()<e.end);}
