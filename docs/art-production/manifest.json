@@ -249,29 +249,40 @@
     "approvedEnemies": 0
   },
   "latestExecution": {
-    "id": "nano-gm-audit-2026-12-09",
-    "date": "2026-12-09",
-    "entity": "nano_gm",
-    "baseCommit": "49a5e46d0a9130c9d3cb6d8aa7d6502ddf0eb2c0",
-    "status": "audit_only_no_binary_art_integrated",
-    "report": "docs/art-audit/combat-inventory/automation-2026-12-09.md",
+    "id": "nano-gm-audit-2026-12-10",
+    "date": "2026-12-10",
+    "entity": "nano_gm_alt1",
+    "status": "source_recovered_candidate_rejected_no_binary_art_integrated",
+    "report": "docs/art-audit/combat-inventory/automation-2026-12-10.md",
     "newAssetFiles": 0,
     "replacedAssetFiles": 0,
     "newUniqueFrames": 0,
+    "generatedSources": 1,
+    "generatedAccepted": 0,
+    "generatedRejected": 1,
     "generatedPendingValidation": 0,
-    "historicalRejectedCandidates": 2,
-    "inventoryComplete": false,
-    "globalMissingAssets": null,
-    "globalMissingFrames": null,
+    "recoveredConversationSource": "atlas_de_sprites_del_guardián_alado.png",
+    "recoveredSourceStatus": "rejected_as_production_atlas: wings embedded, irregular grid, partial alpha",
     "before": {
       "skinMissingAuthoredLeftClips": 7,
-      "skinSingleCellClips": 6
+      "skinSingleCellClips": 6,
+      "globalMissingAssets": null,
+      "globalMissingFrames": null
     },
     "after": {
       "skinMissingAuthoredLeftClips": 7,
-      "skinSingleCellClips": 6
+      "skinSingleCellClips": 6,
+      "globalMissingAssets": null,
+      "globalMissingFrames": null
     },
-    "verifiedCounts": {
+    "candidateTechnicalGate": {
+      "dimensions": "1254x1254 RGBA",
+      "partialAlphaPixels": 562410,
+      "alphaGate": "FAIL",
+      "uniform4x4Grid": "FAIL",
+      "runtimePivotContinuity": "NOT_RUN"
+    },
+    "verifiedInventory": {
       "trackedMediaFiles": 3254,
       "heroes": 43,
       "skins": 113,
@@ -280,11 +291,15 @@
       "enemyTypesProbed": 104,
       "atlasPacksChecked": 154
     },
+    "inventoryComplete": false,
+    "globalMissingAssets": null,
+    "globalMissingFrames": null,
     "blockers": [
-      "binary PNG/WebP upload unavailable through connected GitHub text-file operations",
-      "previous (now retired) hosting account exposed two workspaces; no workspace was selected or deployment triggered",
-      "engine/device/multiplayer/live-publication gates not run"
-    ]
+      "canonical codex image was not available as an attached visual reference to ImageGen in this execution",
+      "candidate failed alpha and grid gates; no art binary integrated",
+      "engine/device/multiplayer/public deployment gates not run"
+    ],
+    "note": "GitHub Git-object APIs support base64 binary blobs; binary upload is not an inherent connector blocker. No candidate passed the Visual Gate."
   },
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-10"
 }
