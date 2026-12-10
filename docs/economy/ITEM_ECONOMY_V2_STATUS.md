@@ -135,7 +135,7 @@ Game Master incluye configuración económica, tablas, Bóveda, reserva de premi
 4. **Conectividad y cuentas offline:** falta completar la conciliación de partidas iniciadas antes de cargar la economía y de inventarios que nunca se subieron a la nube.
 5. **Regresión completa y balance:** falta cerrar toda la matriz de modos, PostgreSQL, balance y evidencia gráfica actualizada. Los checks de lógica/API aprobados no sustituyen esos controles.
 
-Estos son pendientes de implementación y validación, no limitaciones inventadas de permisos. **No se ha fusionado a main ni desplegado en Render.**
+Estos son pendientes de implementación y validación, no limitaciones inventadas de permisos. **No se ha fusionado a main ni desplegado en el servidor.**
 
 ## Despliegue de QA y recuperación
 

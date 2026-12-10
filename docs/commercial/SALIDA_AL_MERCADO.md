@@ -31,7 +31,7 @@ Orden de importancia. Mientras uno de estos falte, `MP_ENABLED` queda en `0`.
 
 | # | Requisito | Estado hoy | Quién |
 |---|---|---|---|
-| 1 | **Base de datos que no se borre.** | HECHO: el servidor público reportó `store:file, persistent:false` (`LAUNCH.md`) y **la base gratuita de Postgres vence el 28/10/2026** (`INDEPENDENT_HOSTING.md`; reutilizarla no reinicia el vencimiento). El servidor **se niega a cobrar** sin almacenamiento persistente. | Vos: contratar Postgres de pago o un volumen respaldado, probar backup y restauración (`docs/ACCOUNTS_DEPLOY.md`) |
+| 1 | **Base de datos que no se borre.** | HECHO: el servidor público reportó `store:file, persistent:false` (`LAUNCH.md`) y la base gratuita del despliegue independiente (ya retirado, `INDEPENDENT_HOSTING.md`) no servía para cobrar. El servidor **se niega a cobrar** sin almacenamiento persistente. | Vos: contratar Postgres de pago o un volumen respaldado, probar backup y restauración (`docs/ACCOUNTS_DEPLOY.md`) |
 | 2 | **Cuenta de Mercado Pago y credenciales** | Falta | Vos |
 | 3 | **Política de privacidad, Términos y Reembolsos publicados** | Hay **borradores** en `docs/legal/` (no son válidos hasta que un abogado los revise) | Vos + abogado |
 | 4 | **Soporte**: un correo real y una persona que conteste | HECHO: falta ("Falta insertar un canal de soporte confirmado", `MARKETING.md`) | Vos |
@@ -116,9 +116,9 @@ El juego se publica como **alfa** de Fondal Studios hasta que las métricas diga
 ## 8. Costos de infraestructura (ESTIMACIÓN, sin cifras inventadas)
 
 No hay precios en el repo y los planes cambian: **verificá los vigentes** antes de decidir. Lo que sí es un hecho del repo:
-- La base de datos gratuita de Render vence el 28/10/2026 (`INDEPENDENT_HOSTING.md`). Los servicios gratis duermen por inactividad y comparten horas; **no son una promesa de 24/7** (mismo documento).
+- Los servicios gratis duermen por inactividad y comparten horas; **no son una promesa de 24/7**.
 - El relay se probó en local con 50 conexiones sintéticas, 13 salas, 60 s, 0 errores (`LAUNCH.md`, `capacity-local.json`). No equivale a la capacidad del servidor público ni a la carga de cuentas.
-- La página y el relay corren hoy en Fly.io (fondalstudios.com) y, de forma independiente, en Render (`INDEPENDENT_HOSTING.md`).
+- La página y el relay corren en Fly.io (fondalstudios.com); el despliegue independiente anterior ya se retiró (`INDEPENDENT_HOSTING.md`).
 
 Qué componentes se pagan (los montos no están acá a propósito):
 1. **Base de datos Postgres con respaldo** (el costo ineludible para cobrar).

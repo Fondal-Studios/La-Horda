@@ -7,7 +7,7 @@
 // Qué viaja:   index.html (reescrito, ver abajo) · css/ · js/ · assets/ · legal/ (la abre el juego: js/data/legal-config.js base "legal/")
 //              + cualquier archivo local de la raíz que index.html siga referenciando después de la reescritura.
 // Qué NO viaja: art-source/, docs/, tools/, server/, tests/, reviews/, .github/, deploy/, contracts/, desktop/, .git, .claude, los .md de
-//              la raíz, lan.*, render.yaml, package.json, sw.js, manifest.webmanifest, instalar.html, crystal-wars.html, assets/og/
+//              la raíz, lan.*, package.json, sw.js, manifest.webmanifest, instalar.html, crystal-wars.html, assets/og/
 //              (imagen para redes), *.map, .DS_Store.
 //
 // PNG con gemelo .webp: SE COPIAN LOS DOS. Se revisó el código de carga (js/assets/lazy-images.js + js/assets/asset-webp.js): el

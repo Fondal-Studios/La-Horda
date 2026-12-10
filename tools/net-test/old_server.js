@@ -1,4 +1,4 @@
-// LA HORDA — el juego nuevo contra un SERVIDOR VIEJO (el de Render/Fondal puede quedar sin actualizar).
+// LA HORDA — el juego nuevo contra un SERVIDOR VIEJO (el de Fondal puede quedar sin actualizar).
 //   v0 = relay de antes de las cuentas (commit 3bb85e4): sin /api (ni cuentas, ni ranking, ni salas
 //        abiertas) y sin {t:"trade"}. Sus 404 no traen permiso CORS: pedirlos = error rojo en la consola.
 //   v1 = relay con cuentas pero sin salas abiertas, ranking ni intercambio (commit 3c5156a).

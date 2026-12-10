@@ -178,8 +178,8 @@ que está equipado.
   partida) y A recupera su objeto; después del commit cada uno, al volver a conectarse (también al
   abrir el juego), pregunta con la clave secreta de su lado y termina su parte. Nadie pierde nada.
 - Si el relay ya no conoce un id (se borró su disco) los dos lo tratan como anulado. Único caso de
-  copia doble posible: que el disco se pierda entre `applied` y el aviso a A. En el plan gratuito de
-  Render el disco se borra al redeployar: conviene un disco persistente en `DATA_DIR`.
+  copia doble posible: que el disco se pierda entre `applied` y el aviso a A. Si el servidor no tiene
+  disco persistente, el disco se borra al actualizarlo: conviene un volumen persistente en `DATA_DIR`.
 - Límites: objeto de hasta 8 KB, 1 oferta abierta por jugador, 1,5 s entre ofertas y 8 por minuto,
   60 mensajes de intercambio por minuto por conexión; los textos llegan sin HTML y el juego vuelve a
   validar tipo, rareza, nivel y valor al recibirlo.
@@ -198,18 +198,16 @@ online aparece como "no configurado" y todo lo demás funciona igual. Para proba
 el archivo: agregar `?server=wss://...` a la URL del juego (los enlaces de invitación lo
 copian solos).
 
-## Desplegar el servidor (Render, plan gratuito)
+## El servidor (Fondal, en Fly.io)
 
-1. Crear cuenta en https://render.com (se puede entrar con GitHub).
-2. **New → Blueprint** → conectar el repositorio `La-Horda` → Render lee `render.yaml` y
-   propone el servicio `la-horda-relay` (plan **Free**, carpeta `server/`).
-3. **Apply**. Al terminar, el servicio tiene una dirección tipo
-   `https://la-horda-relay.onrender.com` (abrirla debe decir `LA HORDA relay OK`).
-4. La dirección del juego es la misma cambiando `https://` por `wss://`.
+El único servidor del juego es el de Fondal: `https://fondalstudios.com/la-horda/red`
+(WebSocket `wss://fondalstudios.com/la-horda/red`; abrir `…/health` debe decir `LA HORDA relay OK`),
+alojado en **Fly.io**. Corre `server/` (`node relay.js`). Cómo montar o actualizar un servidor
+propio: [`commercial/DESPLIEGUE_FONDAL.md`](commercial/DESPLIEGUE_FONDAL.md); pasos del dueño:
+[`ALFA_PASOS_DEL_DUENO.md`](ALFA_PASOS_DEL_DUENO.md).
 
-Plan gratuito: sin costo; se "duerme" tras 15 minutos sin uso y tarda ~1 minuto en despertar
-(el juego lo despierta solo al entrar a la pre-sala y espera hasta 75 s al conectar); 750
-horas de instancia por mes por workspace.
+Si el servidor se apaga sin uso o se reinicia, tarda en volver a contestar: el juego lo despierta
+solo al entrar a la pre-sala y reintenta al conectar.
 
 **Cuentas de usuario y guardado en la nube**: el mismo servicio atiende también `/api/*`
 (`server/accounts.js`). Para que las cuentas no se borren hace falta pegar la dirección de una base

@@ -14,7 +14,7 @@ Chromium necesitó una excepción explícita de TLS en este entorno por la CA de
 
 ## Últimas actualizaciones aún sin confirmar en la web
 
-`publication.json` aplica el nuevo control de archivos seleccionados: compara HTML, metadata de sprites, renderer, Códice y atlas Soporte v3/caída de Libertador contra el candidato. Cuatro archivos servidos difieren y los dos atlas nuevos responden404. Estado NOT_CONFIRMED; main y publicación siguen separados. Son seis archivos concretos, no una auditoría exhaustiva del despliegue. No hay conexión disponible que permita actualizar con garantías este hosting canónico; los controles anteriores de Render/GitHub Pages siguen siendo alternativos y no prueban publicación en Fondal.
+`publication.json` aplica el nuevo control de archivos seleccionados: compara HTML, metadata de sprites, renderer, Códice y atlas Soporte v3/caída de Libertador contra el candidato. Cuatro archivos servidos difieren y los dos atlas nuevos responden404. Estado NOT_CONFIRMED; main y publicación siguen separados. Son seis archivos concretos, no una auditoría exhaustiva del despliegue. No hay conexión disponible que permita actualizar con garantías este hosting canónico; los controles anteriores del servidor anterior (ya retirado) y de GitHub Pages siguen siendo alternativos y no prueban publicación en Fondal.
 
 ## Validación de la herramienta de campaña
 
@@ -26,6 +26,6 @@ La caída de Libertador se integró en PR170/6f47511f con11 workflows exitosos,4
 
 `health.json`: a las22:58:10 UTC del19/10/2026, el endpoint público https://fondalstudios.com/la-horda/red/api/health respondió200 con `ok:true`, `status:ready`, `store:file`, `persistent:false`. El servicio está respondiendo, pero su propia declaración no confirma almacenamiento durable. Falta comprobar montaje/configuración real y respaldos de cuentas, partidas, billeteras y permisos. El estado de NanoGM en una sesión autenticada sigue sin verificar.
 
-Se preservó el servicio sin reinicios, despliegues ni cambios de almacenamiento. Antes de una intervención operativa, el responsable del hosting debe identificar el servicio y almacenamiento canónicos, verificar un respaldo recuperable y confirmar la durabilidad. La documentación del repositorio describe Fly.io como host principal y Render como alternativa; esta lectura HTTP no autentica al operador ni habilita migrar datos entre ambos. No subir archivos de cuentas, copias privadas, credenciales o cadenas de conexión a GitHub.
+Se preservó el servicio sin reinicios, despliegues ni cambios de almacenamiento. Antes de una intervención operativa, el responsable del hosting debe identificar el servicio y almacenamiento canónicos, verificar un respaldo recuperable y confirmar la durabilidad. La documentación del repositorio describía Fly.io como host principal y el servidor anterior (ya retirado) como alternativa; esta lectura HTTP no autentica al operador ni habilita migrar datos entre ambos. No subir archivos de cuentas, copias privadas, credenciales o cadenas de conexión a GitHub.
 
 Este bloqueo P0 es independiente del avance de arte/código y de los cinco campeones ya comprobados en la web. El control de seis archivos estáticos tampoco certifica persistencia del backend.

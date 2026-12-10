@@ -35,11 +35,8 @@ function harness(href,initial={}){
  assert.equal(other.run('accountState().logged'),false,'manual server never inherits main token');
  await other.run('accountFetch("GET","/api/save")');
  assert.equal(other.calls[0].options.headers.authorization,undefined);
- const old=harness('https://drmarianojimenez94-sudo.github.io/La-Horda/?server=wss://la-horda-relay.onrender.com',{horda_account:legacy});
- assert.equal(old.run('accountState().logged'),true);
- assert.equal(old.run('netEnvironment().kind'),'legacy');
  const fresh=harness('https://drmarianojimenez94-sudo.github.io/La-Horda/',{horda_account:legacy});
- assert.equal(fresh.run('accountState().logged'),false,'legacy Render credentials not transferred to Fondal');
+ assert.equal(fresh.run('accountState().logged'),false,'legacy session without apiBase is not migrated outside the official site');
  for(const u of ['javascript:alert(1)','wss://user:password@x.test','wss://x.test/?token=secret','ws://remote.test'])assert.equal(main.run(`netNormalizeServer(${JSON.stringify(u)})`),'');
  assert.equal(main.run('netNormalizeServer("ws://127.0.0.1:9910")'),'ws://127.0.0.1:9910');
  main.run('var save={cosmeticUnlocks:{},gold:123}; function cosmeticCatalog(){return [{id:"skin_ok"}]}; function persistNow(){}; _acctEmit=()=>{}; acct.sync={version:4,user:"nanogm"}');
@@ -52,5 +49,5 @@ function harness(href,initial={}){
  assert.equal(main.run('_acctMeaningful({champions:{free:{unlocked:true,level:1}},gold:600})'),false,'free starter gifts are not earned progress');
  assert.equal(main.run('_acctMeaningful({champions:{free:{unlocked:true,level:1,xp:1}}})'),true,'earned XP preserved');
  assert.equal(main.run('_acctMeaningful({champions:{bought:{unlocked:true,level:1}}})'),true,'purchased champion preserved');
- console.log('PASS account environments: principal/legacy/manual, token isolation, retained migration, URL validation, reward CAS');
+ console.log('PASS account environments: principal/manual, token isolation, retained migration, URL validation, reward CAS');
 })().catch(e=>{console.error(e);process.exitCode=1});

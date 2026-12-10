@@ -370,8 +370,8 @@ netOn("error", (m)=>{
   if(tj) tj.textContent = netLobby.lastError;
   showNetToast(netLobby.lastError);
 });
-// Por qué ya no estás en la sala, en palabras de jugador (Render plan gratis: el servidor se duerme o se
-// reinicia y pierde las salas; el anfitrión nunca se entera por otro lado).
+// Por qué ya no estás en la sala, en palabras de jugador (el servidor puede dormirse o
+// reiniciarse y pierde las salas; el anfitrión nunca se entera por otro lado).
 function netClosedText(reason, role){
   if(reason==="host_left") return "El anfitrión cerró la sala.";
   if(reason==="kicked") return "Te sacaron de la sala.";

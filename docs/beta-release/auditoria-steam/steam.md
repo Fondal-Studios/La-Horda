@@ -195,7 +195,7 @@ Archivos del borrador:
 
 Faltan por crear cuando haya datos reales: `build/icon.ico|png|icns`, `licenses/`, `steam/app_build.vdf` y `depot_build_*.vdf`.
 
-**Exclusiones del paquete** (no viajan): `server/`, `tools/`, `docs/` (821 MB), `art-source/` (1,5 GB), `reviews/`, `contracts/`, `deploy/`, `tests/`, `.github/`, `.claude/`, todos los `.md` de la raíz, `lan.bat`, `lan.sh`, `render.yaml`, `package.json` de la raíz, `instalar.html`, `crystal-wars.html` (solo redirige), `manifest.webmanifest`, `sw.js`, `assets/og/`. Candidatos tras verificar: PNG con gemelo WebP (~176 MB), `js/ui/admin*.js`, `js/systems/test-lab.js`, `js/net/net-debug.js`, `js/net/fondal-telemetry.js`.
+**Exclusiones del paquete** (no viajan): `server/`, `tools/`, `docs/` (821 MB), `art-source/` (1,5 GB), `reviews/`, `contracts/`, `deploy/`, `tests/`, `.github/`, `.claude/`, todos los `.md` de la raíz, `lan.bat`, `lan.sh`, `package.json` de la raíz, `instalar.html`, `crystal-wars.html` (solo redirige), `manifest.webmanifest`, `sw.js`, `assets/og/`. Candidatos tras verificar: PNG con gemelo WebP (~176 MB), `js/ui/admin*.js`, `js/systems/test-lab.js`, `js/net/net-debug.js`, `js/net/fondal-telemetry.js`.
 
 **Steam Cloud**: Auto-Cloud sobre `userData/saves/*.json` (raíz `WinAppDataRoaming`, y las equivalentes de Linux y macOS con la misma subcarpeta), sin código de Steam. Pendiente de diseño: el orden de carga (disco antes de `loadSave()`) y la resolución de conflictos; el juego ya tiene una pantalla de conflicto para la nube de cuentas (`js/net/account.js:467`).
 

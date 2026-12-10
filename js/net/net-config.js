@@ -4,7 +4,7 @@
    Configuración del multijugador cooperativo (B1). Es PÚBLICA a propósito: no contiene
    secretos, solo la dirección del servidor de salas (server/relay.js).
 
-   serverUrl: dirección wss:// del relay desplegado (ej. "wss://la-horda-relay.onrender.com").
+   serverUrl: dirección wss:// del relay desplegado (el oficial: "wss://fondalstudios.com/la-horda/red").
    Vacío = el modo online queda desactivado y el juego sigue funcionando solo, como siempre.
    Para probar sin tocar este archivo: agregar ?server=wss://... a la URL del juego.
    ============================================================ */

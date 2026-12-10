@@ -30,7 +30,7 @@ Solciju, Brakk, Veyra, Morveth y Aelith tienen kits reales, talentos, maestría,
 
 El candidato habilita los cinco como STANDARD/RELEASED en el catálogo Alpha y conserva sus identificadores y progreso. knownChampions no cambia: continúan sometidos al Balance Gate de entrada. La aprobación de merge requiere CI verde sobre el commit final.
 
-Main no equivale a despliegue. El 12/10/2026 el sitio oficial Fondal respondió HTTP 200; /la-horda/red/api/health informó store:file y persistent:false. No reiniciar ni redesplegar ese servidor sin verificar respaldo y persistencia. No se modificaron cuentas, permisos, billeteras, cobros ni infraestructura. Render es el servidor anterior; el canónico está documentado como Fly.io.
+Main no equivale a despliegue. El 12/10/2026 el sitio oficial Fondal respondió HTTP 200; /la-horda/red/api/health informó store:file y persistent:false. No reiniciar ni redesplegar ese servidor sin verificar respaldo y persistencia. No se modificaron cuentas, permisos, billeteras, cobros ni infraestructura. El servidor anterior ya se retiró; el canónico es el de Fondal, en Fly.io.
 
 La nota de despliegue del párrafo anterior describe el 12/10, no el estado del frontend al 19/10. La publicación de los originales ya se comprobó; el health canónico aún informa almacenamiento no persistente. La corrección posterior de legibilidad y caché está en #146 hasta que termine su validación: ver `vfx-20261019/README.md`.
 

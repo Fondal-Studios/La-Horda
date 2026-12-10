@@ -120,12 +120,12 @@ Perfiles reproducibles: novato (`training-test`), explorador/speedrunner/caótic
 
 Verificación directa el 3 de octubre UTC / 2 de octubre Argentina:
 
-- Principal: `https://fondalstudios.com/la-horda/jugar/`, relay `wss://fondalstudios.com/la-horda/red`. API informa `store:file`, `persistent:true`. Se sirve mediante Fly.io. No se asume que esos archivos sean compartidos con Render.
-- Anterior: `wss://la-horda-relay.onrender.com`, servicio Render `srv-dara1grncjis73cml3jg`, PostgreSQL persistente. Sigue la rama histórica `claude/horda-latest-updates-gv4tlf`; se conserva explícitamente como entorno anterior, sin borrar cuentas.
+- Principal: `https://fondalstudios.com/la-horda/jugar/`, relay `wss://fondalstudios.com/la-horda/red`. API informa `store:file`, `persistent:true`. Se sirve mediante Fly.io. No se asume que esos archivos sean compartidos con el servidor anterior.
+- Anterior: el servidor anterior (ya retirado), con PostgreSQL propio; seguía la rama histórica `claude/horda-latest-updates-gv4tlf`.
 - URLs manuales o túneles: categoría de pruebas visible. No se encontró una URL de túnel distinta; no se atribuye identidad/latencia a un servicio sin evidencia.
-- `NET_CONFIG` ahora usa Fondal como principal. No hay fallback automático entre almacenes. La UI muestra el entorno y enlace a la Alpha principal; cuentas previas de Render no se transfieren silenciosamente.
+- `NET_CONFIG` ahora usa Fondal como principal. No hay fallback automático entre almacenes. La UI muestra el entorno y enlace a la Alpha principal; cuentas previas del servidor anterior no se transfieren silenciosamente.
 - `server/operator-config.json` designa **NanoGM**, exclusivamente en servidor. Al arrancar se resuelve el ID de una cuenta ya existente; si falta, el acceso falla cerrado y el nombre no puede registrarse para capturar OWNER. ADMIN_USERS explícito conserva precedencia como configuración operativa.
-- **Bloqueo de publicación real:** los conectores disponibles administran GitHub y Render; no ofrecen acceso al alojamiento Fly.io de Fondal. Se inspeccionaron servicios, fuentes disponibles e historial, sin hallar acceso administrativo ni configuración de despliegue de Fondal. No se inventaron credenciales, no se eliminó ningún servidor y no se cambió la base. El código de NanoGM queda listo para su siguiente despliegue, pero no se afirma que el servidor público ya lo haya activado.
+- **Bloqueo de publicación real:** los conectores disponibles administran GitHub y el hosting del servidor anterior; no ofrecen acceso al alojamiento Fly.io de Fondal. Se inspeccionaron servicios, fuentes disponibles e historial, sin hallar acceso administrativo ni configuración de despliegue de Fondal. No se inventaron credenciales, no se eliminó ningún servidor y no se cambió la base. El código de NanoGM queda listo para su siguiente despliegue, pero no se afirma que el servidor público ya lo haya activado.
 
 ### Límites que no se pueden certificar con este entorno
 

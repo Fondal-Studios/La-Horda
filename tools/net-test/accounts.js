@@ -79,7 +79,7 @@ async function cloudSave(token){ const r = await fetch(API + '/api/save', { head
   {
     const off = await device('offline');
     await off.ctx.route('**/*', r => r.request().url().startsWith(SITE) ? r.continue() : r.abort());
-    await off.boot(`${SITE}/index.html?account=1`, true); // servidor por defecto (Render), bloqueado
+    await off.boot(`${SITE}/index.html?account=1`, true); // servidor por defecto (el oficial), bloqueado
     // se mide DENTRO de la página: el cambio de pantalla es sincrónico (no espera a la red)
     const clickSync = sel => off.E(q => { const t = performance.now(); document.querySelector(q).click(); return { ms: Math.round(performance.now() - t), st: state }; }, sel);
     // (el audio se inicializa antes: startMusic() ya tardaba lo suyo en el primer toque, sin cuentas)

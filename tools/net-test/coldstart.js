@@ -1,4 +1,4 @@
-// PRE-ALFA: el servidor del multijugador "dormido" (plan gratuito). El relay arranca recién a los
+// PRE-ALFA: el servidor del multijugador "dormido" (apagado sin uso o reiniciándose). El relay arranca recién a los
 // COLD_MS milisegundos: crear sala desde el teléfono A tiene que reintentar solo, mostrar
 // "Despertando el servidor… N s" y terminar creando la sala; el teléfono B se une con el código.
 //   (python3 -m http.server 8771 &) ; node tools/net-test/coldstart.js

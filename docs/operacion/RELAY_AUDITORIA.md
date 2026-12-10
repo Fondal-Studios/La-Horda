@@ -1,6 +1,6 @@
 # Relay multijugador: cómo se conecta el cliente y qué se puede (y no se puede) verificar
 
-Alcance: lectura del repositorio en `main` @ `e194910b` + una consulta de solo lectura a `GET /api/health` hecha el 31-oct. **No** se accedió al servidor del socio, **no** se asumió ninguna plataforma (ni Render ni Fly.io) y **no** se cambió ni se desplegó nada.
+Alcance: lectura del repositorio en `main` @ `e194910b` + una consulta de solo lectura a `GET /api/health` hecha el 31-oct. **No** se accedió al servidor del socio, **no** se asumió ninguna plataforma (ni Fly.io ni otra) y **no** se cambió ni se desplegó nada.
 
 ## 1. Cuatro entornos distintos (no mezclarlos)
 

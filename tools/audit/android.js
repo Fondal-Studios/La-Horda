@@ -14,7 +14,7 @@
 // uso:  python3 -m http.server 8771 (raíz del repo) · PORT=8799 node server/relay.js
 //       node tools/audit/android.js [solo|pantalla|online|todo] [carpeta_capturas]
 //       SITE=http://127.0.0.1:8785 RELAY=ws://127.0.0.1:8913 node tools/audit/android.js
-//       (contra lo publicado: SITE=https://….github.io/La-Horda RELAY=wss://….onrender.com)
+//       (contra lo publicado: SITE=https://….github.io/La-Horda RELAY=wss://fondalstudios.com/la-horda/red)
 // Sale con código 1 si falla algo (imprime PASS/FAIL por chequeo y "SUMMARY fails=N").
 let pw;
 try { pw = require('playwright'); } catch (e) { pw = require(process.env.PLAYWRIGHT_MODULE || '/opt/node22/lib/node_modules/playwright'); }

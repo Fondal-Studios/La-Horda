@@ -49,7 +49,6 @@ const OFFICIAL = 'wss://fondalstudios.com/la-horda/red', OFFICIAL_API = 'https:/
     for (const [label, q, expectUrl, expectApi] of [
       ['sin parámetros (servidor oficial)', '', OFFICIAL, OFFICIAL_API],
       ['?server= el oficial', '?server=' + encodeURIComponent(OFFICIAL), OFFICIAL, OFFICIAL_API],
-      ['?server= el servidor anterior de Render', '?server=wss://la-horda-relay.onrender.com', 'wss://la-horda-relay.onrender.com', 'https://la-horda-relay.onrender.com'],
       ['?server= ws://127.0.0.1:9 (desarrollo)', '?server=ws://127.0.0.1:9', 'ws://127.0.0.1:9', 'http://127.0.0.1:9'],
       ['?server= ws://localhost:8787 (desarrollo)', '?server=ws://localhost:8787', 'ws://localhost:8787', 'http://localhost:8787'],
     ]) {
@@ -59,7 +58,7 @@ const OFFICIAL = 'wss://fondalstudios.com/la-horda/red', OFFICIAL_API = 'https:/
     }
 
     // ---------- ?server= no oficial ----------
-    for (const evil of ['wss://evil.example.com', 'wss://fondalstudios.com.evil.example.com', 'wss://fondalstudios.com:8443/x', 'wss://la-horda-relay.onrender.com.evil.example.com', 'wss://evil.example.com@fondalstudios.com']) {
+    for (const evil of ['wss://evil.example.com', 'wss://fondalstudios.com.evil.example.com', 'wss://fondalstudios.com:8443/x', 'wss://la-horda-relay.example.com', 'wss://evil.example.com@fondalstudios.com']) {
       const { ctx, page, out } = await open('?server=' + encodeURIComponent(evil)); const s = await state(page);
       let host; try { host = new URL(evil).host; } catch (e) { host = ''; }
       if (/@/.test(evil)) { check(`${evil}: con credenciales embebidas se rechaza (sin servidor, sin salir a la red)`, s.url === '' && !out.hosts.length, s); await ctx.close(); continue; }

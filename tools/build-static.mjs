@@ -37,5 +37,8 @@ if(process.env.GAME_PERF==='1'){
   execFileSync('node',[path.join(root,'tools/perf/bundle.js'),'--root',out,'--out',out,'--html','index.html',...minify],{stdio:'inherit'});
   execFileSync('node',[path.join(root,'tools/perf/stamp-sw.js'),out],{stdio:'inherit'});
 }
-await writeFile(path.join(out,'deployment.json'),JSON.stringify({revision:process.env.RENDER_GIT_COMMIT||null,relay:relay.href,builtAt:new Date().toISOString()},null,2));
+// Revisión publicada: GIT_COMMIT si el despliegue la pasa; si no, el commit del repositorio local (o null).
+let revision=process.env.GIT_COMMIT||null;
+if(!revision){try{const {execFileSync}=await import('node:child_process');revision=execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8',stdio:['ignore','pipe','ignore']}).trim()||null;}catch(e){revision=null;}}
+await writeFile(path.join(out,'deployment.json'),JSON.stringify({revision,relay:relay.href,builtAt:new Date().toISOString()},null,2));
 console.log('Static game built in dist with relay '+relay.href);

@@ -15,16 +15,16 @@ y lleva unos 15 minutos.
 - **Ranking semanal de la Horda Infinita**: con cuenta, cada partida entra a la tabla de la semana
   (top 50, también por guardián). Los invitados ven la tabla, pero su récord queda en el dispositivo.
 
-Las cuentas viven en **el mismo servidor del multijugador** (el servicio `la-horda-relay` de Render).
-No hay que crear otro servidor ni tocar el juego publicado en GitHub Pages: usa la misma dirección
-que ya tiene para las salas (`js/net/net-config.js`).
+Las cuentas viven en **el mismo servidor del multijugador**: el servidor de Fondal
+(`wss://fondalstudios.com/la-horda/red`, alojado en **Fly.io**). No hay que crear otro servidor ni
+tocar el juego publicado: usa la misma dirección que ya tiene para las salas (`js/net/net-config.js`).
 
 ## Lo único que falta: una base de datos
 
 El servidor necesita un lugar donde guardar las cuentas **para siempre**. Sin base de datos el
-servidor las guarda en su propio disco, pero en el plan gratuito de Render ese disco **se borra
-cada vez que el servidor se duerme** (15 minutos sin jugadores), se reinicia o se actualiza. O sea:
-sin base de datos las cuentas se pierden a cada rato. El juego lo avisa en la pantalla de cuenta
+servidor las guarda en su propio disco, pero si ese disco no es un volumen persistente **se borra
+cada vez que el servidor se reinicia o se actualiza**. O sea: sin base de datos (ni volumen) las
+cuentas se pierden a cada rato. El juego lo avisa en la pantalla de cuenta
 ("Servidor de prueba sin base de datos") y el servidor en `/health`. El progreso de cada jugador
 **no** se pierde (queda en su dispositivo), pero tiene que volver a crear la cuenta.
 
@@ -35,9 +35,9 @@ sin base de datos las cuentas se pierden a cada rato. El juego lo avisa en la pa
 1. Entrá a **https://neon.tech** y tocá **Sign up**. Podés entrar con tu cuenta de GitHub o de Google.
 2. Creá un proyecto (**Create project**):
    - Nombre: `la-horda`.
-   - Región: elegí la **misma zona** que tu servicio de Render (en Render la ves en la página del
-     servicio, arriba: *Oregon*, *Ohio*, *Virginia*, *Frankfurt* o *Singapore*). Por ejemplo, Render
-     *Oregon* → Neon *AWS US West 2 (Oregon)*; Render *Frankfurt* → Neon *AWS Europe Central 1 (Frankfurt)*.
+   - Región: elegí la **misma zona** que la app en Fly.io (la ves en el panel de la app, en
+     **Machines**: por ejemplo `gru` es San Pablo, `iad` Virginia, `fra` Frankfurt). Por ejemplo, Fly.io
+     `gru` → Neon *AWS South America East 1 (São Paulo)*; Fly.io `fra` → Neon *AWS Europe Central 1 (Frankfurt)*.
      Si no sabés, dejá la que viene: anda igual, apenas un poco más lento.
    - Lo demás, como viene.
 3. En la página del proyecto tocá **Connect**. Aparece la *connection string*: una dirección larga
@@ -46,23 +46,26 @@ sin base de datos las cuentas se pierden a cada rato. El juego lo avisa en la pa
 4. Guardá esa dirección en un lugar seguro (es como una llave: **no** la pegues en el repositorio,
    en chats públicos ni en capturas de pantalla).
 
-### Pegar la dirección en Render
+### Pegar la dirección en Fly.io
 
-1. Entrá a **https://dashboard.render.com** y abrí el servicio **la-horda-relay**.
-2. En el menú de la izquierda, **Environment**.
-3. **Add Environment Variable** (o *+ Add*):
-   - **Key**: `DATABASE_URL`
-   - **Value**: pegá la dirección que copiaste de Neon.
-4. **Save Changes** (si pregunta, elegí **Save, rebuild, and deploy**). Render reinicia el servidor
-   solo; tarda entre 1 y 3 minutos. Las tablas de la base se crean solas al arrancar.
+La dirección se carga como **secreto** de la app (nunca en un archivo del repositorio).
 
-> ¿El servicio se creó con el Blueprint (`render.yaml`) y es nuevo? Entonces Render te pide
-> `DATABASE_URL` en el momento de crearlo: pegá ahí la misma dirección.
+- **Desde el panel:** entrá a **https://fly.io/dashboard**, abrí la app del juego (la que atiende
+  `fondalstudios.com/la-horda/red`) → **Secrets** → **New secret**: **Name** `DATABASE_URL`, **Value** la
+  dirección que copiaste de Neon → guardar.
+- **Desde la consola** (quien tenga `flyctl`), reemplazando `<tu-app>` por el nombre de la app:
+
+  ```bash
+  fly secrets set DATABASE_URL='postgresql://…?sslmode=require' -a <tu-app>
+  ```
+
+Fly.io reinicia el servidor solo al guardar el secreto; tarda alrededor de un minuto. Las tablas de
+la base se crean solas al arrancar.
 
 ## Cómo probar que anda
 
-1. Abrí en el navegador: **https://la-horda-relay.onrender.com/health**
-   (si está dormido tarda hasta un minuto en contestar: esperá y recargá).
+1. Abrí en el navegador: **https://fondalstudios.com/la-horda/red/health**
+   (si está dormido o reiniciándose tarda hasta un minuto en contestar: esperá y recargá).
 2. Tiene que decir dos líneas:
 
    ```
@@ -73,10 +76,10 @@ sin base de datos las cuentas se pierden a cada rato. El juego lo avisa en la pa
    | Si dice… | Significa | Qué hacer |
    |---|---|---|
    | `cuentas: base de datos Postgres OK` | Todo bien | Nada |
-   | `cuentas: ARCHIVO EN DISCO (sin DATABASE_URL)…` | Falta la variable | Revisá el paso "Pegar la dirección en Render" (que el Key sea exactamente `DATABASE_URL`) |
+   | `cuentas: ARCHIVO EN DISCO (sin DATABASE_URL)…` | Falta la variable | Revisá el paso "Pegar la dirección en Fly.io" (que el Key sea exactamente `DATABASE_URL`) |
    | `cuentas: ERROR (postgres): …` | La dirección está mal copiada o la base no responde | Volvé a copiarla de Neon (con **Show password**) y pegala de nuevo. Si dice `password authentication failed`, la contraseña quedó mal |
    | `cuentas: base de datos Postgres conectando…` | Está arrancando | Recargá en unos segundos |
-   | No carga | El servidor está dormido o caído | Esperá un minuto y recargá; si sigue, mirá **Logs** en Render |
+   | No carga | El servidor está dormido o caído | Esperá un minuto y recargá; si sigue, mirá **Logs** de la app en Fly.io |
 
 3. Probá en el juego (el publicado):
    - Tocá **Toca para continuar** → **Crear cuenta** → usuario y contraseña → **Crear cuenta**.
@@ -89,20 +92,17 @@ sin base de datos las cuentas se pierden a cada rato. El juego lo avisa en la pa
 ## Otras opciones de base de datos
 
 - **Supabase** (gratis): creá un proyecto en https://supabase.com, tocá **Connect** y copiá la
-  dirección del **Session pooler** (la *Direct connection* no anda desde Render). Reemplazá
+  dirección del **Session pooler** (la *Direct connection* puede no andar desde el servidor). Reemplazá
   `[YOUR-PASSWORD]` por la contraseña que elegiste al crear el proyecto. Ojo: en el plan gratis,
   si nadie juega por una semana el proyecto se *pausa* y hay que entrar a Supabase a reactivarlo.
-- **Render Postgres** (todo en Render): **New → Postgres**, en la **misma región** que el servicio.
-  Copiá la **Internal Database URL** y pegala como `DATABASE_URL`. La base gratis de Render **vence
-  a los 30 días** (se borra): para usarla en serio hace falta un plan pago (el más chico cuesta
-  unos pocos dólares por mes).
-- **Sin base de datos pero con disco** (pago): un servicio de Render con plan pago y un **Disk**
-  montado, por ejemplo, en `/var/data`, más la variable `DATA_DIR=/var/data`. Las cuentas quedan en
-  archivos en ese disco.
+- **Sin base de datos pero con disco**: un **volumen de Fly.io** (`fly volumes create la_horda_data -a <tu-app>`)
+  montado, por ejemplo, en `/data` (sección `[mounts]` del `fly.toml`), más la variable `DATA_DIR=/data`.
+  Las cuentas quedan en archivos en ese disco y sobreviven a los reinicios (`/api/health` dice
+  `"persistent":true`). Ojo: un volumen vive en **una sola máquina**; hacé copias de seguridad.
 
 ## Qué pasa si…
 
-- **…el servidor está dormido** (plan gratuito, 15 min sin uso): la primera vez que alguien entra tarda
+- **…el servidor está dormido o reiniciándose**: la primera vez que alguien entra tarda
   hasta un minuto en despertar. La pantalla de cuenta muestra "Despertando el servidor… N s". Quien
   ya tenía la sesión recordada entra directo y juega igual; el guardado se sincroniza en segundo plano.
 - **…no hay internet**: se juega igual. El progreso queda pendiente y se sube solo cuando vuelve la red.
@@ -112,7 +112,7 @@ sin base de datos las cuentas se pierden a cada rato. El juego lo avisa en la pa
 - **…alguien se olvida la contraseña**: por ahora no hay recuperación automática por correo. Puede
   crear otra cuenta: su progreso sigue en su dispositivo y se sube a la cuenta nueva.
 - **…se filtró la dirección de la base**: en Neon, cambiá la contraseña del usuario de la base (opción **Reset password**), copiá la dirección nueva
-  y reemplazala en Render (Environment → `DATABASE_URL`).
+  y reemplazala en Fly.io (secreto `DATABASE_URL`, ver "Pegar la dirección en Fly.io").
 
 ## Seguridad (resumen)
 
@@ -148,8 +148,8 @@ Autorización: `Authorization: Bearer <token>`. Control de versión optimista: c
 versión de la nube que conocía; si no coincide, 409 y el cliente pregunta.
 
 Variables de entorno: `DATABASE_URL`, `PGSSL` (`0`/`1`, por defecto automático: SSL salvo en
-direcciones internas de Render), `DATA_DIR`, `SESSION_DAYS` (60), `AUTH_MAX_FAILS` (8 por usuario
-cada 15 min), `AUTH_MAX_FAILS_IP` (30), `REGISTER_MAX_IP` (10 por hora), `TRUST_PROXY` (automático en Render).
+direcciones internas de la red privada del hosting, un nombre sin puntos), `DATA_DIR`, `SESSION_DAYS` (60), `AUTH_MAX_FAILS` (8 por usuario
+cada 15 min), `AUTH_MAX_FAILS_IP` (30), `REGISTER_MAX_IP` (10 por hora), `TRUST_PROXY` (automático en Fly.io).
 
 Tablas (se crean solas): `horda_users`, `horda_sessions` (hash SHA-256 del token), `horda_saves`,
 `horda_leaderboard` (sin base de datos: `leaderboard.json` en `DATA_DIR`, últimas 12 semanas).

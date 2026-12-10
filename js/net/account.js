@@ -144,7 +144,7 @@ async function accountFetch(method, path, body, opts){
     const x = new Error(ctl && ctl.signal.aborted ? "TIMEOUT" : "OFFLINE"); x.code = x.message; x.offline = true; throw x;
   }finally{ clearTimeout(t); }
 }
-// despierta al servidor (plan gratuito: se duerme y tarda ~1 min en arrancar) sin bloquear nada
+// despierta al servidor (si estuvo dormido o reiniciándose puede tardar ~1 min) sin bloquear nada
 function accountWarmup(){
   if(!accountAvailable()) return Promise.resolve(false);
   if(acct.warm && Date.now() - acct.warm.at < 60000) return acct.warm.p;
@@ -309,7 +309,7 @@ function _acctRetryLater(){
   acct.retryMs = Math.min(300000, acct.retryMs ? acct.retryMs * 2 : 20000);
   _acctSchedule(acct.retryMs);
 }
-// Sesión rechazada. Si el servidor no tiene base de datos (Render plan gratis sin DATABASE_URL), lo más
+// Sesión rechazada. Si el servidor no tiene base de datos (sin DATABASE_URL ni disco persistente), lo más
 // probable es que se haya reiniciado y BORRADO las cuentas: "entrá de nuevo" no serviría (diría "usuario o
 // contraseña incorrectos"), así que se explica qué pasó y qué hacer.
 const ACCOUNT_RESET_MSG = "El servidor de prueba se reinició y borró las cuentas. Tu progreso sigue en este dispositivo: creá la cuenta de nuevo (con el mismo nombre) y se sube sola.";
@@ -732,7 +732,7 @@ async function _acctSubmit(reg){
   inputs.forEach(x => { x.disabled = true; }); btn.disabled = true;
   const t0 = Date.now();
   _acctStatus(reg ? "Creando tu cuenta…" : "Entrando…");
-  // plan gratuito: el servidor dormido tarda en despertar; se muestra cuánto va
+  // el servidor dormido o reiniciándose tarda en responder; se muestra cuánto va
   const tick = setInterval(() => {
     const s = Math.round((Date.now() - t0) / 1000);
     if(s >= 3) _acctStatus(`Despertando el servidor… ${s} s (la primera vez puede tardar hasta un minuto)`);
@@ -995,11 +995,11 @@ function _acctRenderChip(){
 (function accountInit(){
   acct.session = _acctLoad(ACCOUNT_KEY);
   acct.sync = _acctLoad(ACCOUNT_SYNC_KEY);
-  // Migrate legacy sessions only on their known original service. Unknown manual
-  // sessions require signing in again; the legacy records and local save remain intact.
+  // Migrate legacy sessions only on the official Fondal site (or when they recorded their own
+  // apiBase). Anywhere else they require signing in again; the legacy records and local save remain intact.
   if(!acct.session && !_acctLoad("horda_account_migrated:"+ACCOUNT_SCOPE)){
     const old=_acctLoad("horda_account");
-    const legacyBase=old?.apiBase || (location.hostname==="fondalstudios.com" ? "https://fondalstudios.com/la-horda/red" : "https://la-horda-relay.onrender.com");
+    const legacyBase=old?.apiBase || (location.hostname==="fondalstudios.com" ? "https://fondalstudios.com/la-horda/red" : "");
     if(old && legacyBase===ACCOUNT_API_BASE && !new URLSearchParams(location.search).has("api")){
       acct.session=Object.assign({},old,{apiBase:legacyBase});
       acct.sync=_acctLoad("horda_account_sync");

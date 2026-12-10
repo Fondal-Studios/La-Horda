@@ -28,7 +28,7 @@ Notas: `.claude/worktrees/` contiene copias de package.json pero está ignorado 
 
 Versiones resueltas en `server/node_modules` / lock: `pg 8.23.0`, `ws 8.21.3`, y transitivas de pg (pg-pool 3.14.0, pg-protocol 1.16.0, pg-types 2.2.0, pg-connection-string 2.14.0, pgpass 1.0.5, split2 4.2.0, xtend 4.0.2, etc.). `npm audit` con y sin `--package-lock-only`: **0 vulnerabilidades (info 0, low 0, moderate 0, high 0, critical 0)**.
 
-Uso real: `server/relay.js:44` (`WebSocketServer` con `maxPayload`), `server/accounts.js:401` (`pg.Pool`). Despliegue con `npm ci --omit=dev` (deploy/update.sh, rollback.sh), por lo que el lockfile manda. Observación: `render.yaml` usa `npm install` (no `npm ci`), así que en Render las versiones podrían derivar dentro del rango semver; riesgo bajo, mejora recomendada.
+Uso real: `server/relay.js:44` (`WebSocketServer` con `maxPayload`), `server/accounts.js:401` (`pg.Pool`). Despliegue con `npm ci --omit=dev` (deploy/update.sh, rollback.sh), por lo que el lockfile manda. Observación: el despliegue del servidor anterior (ya retirado) usaba `npm install` (no `npm ci`), así que sus versiones podían derivar dentro del rango semver; riesgo bajo.
 
 Conclusión: las alertas del server, si existen, ya están corregidas por el lock actual (el lock podría haberse actualizado después del aviso). Esto es una **medición de hoy**, no de lo que GitHub tenía indexado cuando emitió el aviso.
 
@@ -75,7 +75,7 @@ Antes de cada lote: rama nueva desde `main`; ningún lote se hace en esta rama d
 
 **Lote 1 — Lockfile para desktop.** Commitear `desktop/package-lock.json` generado con el rango actual para que las alertas sean reproducibles y se pueda usar `npm ci`. Prueba: `node desktop/test-stage.mjs`. Rollback: `git revert` del commit (solo agrega un archivo).
 
-**Lote 2 — Server patch (opcional): `pg` 8.23.1 y `render.yaml` a `npm ci`.** Riesgo: muy bajo. Pruebas: `cd server && npm test` (incluye test-relay, test-accounts, test-wallet, test-payments-mp...). Rollback: `git revert` y `npm ci --omit=dev` (deploy/rollback.sh ya hace `git reset` + `npm ci`).
+**Lote 2 — Server patch (opcional): `pg` 8.23.1 y el despliegue a `npm ci`.** Riesgo: muy bajo. Pruebas: `cd server && npm test` (incluye test-relay, test-accounts, test-wallet, test-payments-mp...). Rollback: `git revert` y `npm ci --omit=dev` (deploy/rollback.sh ya hace `git reset` + `npm ci`).
 
 **Lote 3 — electron-builder 26.x (dev).** Cambia solo el empaquetado. Prueba: `npm run test:stage` y un `dist:linux` de humo en CI/máquina de dev (ver riesgos). Rollback: revertir package.json + lock.
 
@@ -103,7 +103,7 @@ Orden: 0 -> 1 -> 2 -> 3 -> 4. Tras cada lote correr `node tools/quality/run-all.
 1. No se pudo leer la lista de 105 alertas (403): las cifras del aviso son **no verificadas**; hay que dar acceso o exportarlas.
 2. `desktop/` no tiene lockfile: las alertas no son reproducibles ni auditables localmente y `npm ci` no es posible.
 3. `electron ^33` resuelve a 33.4.11, rama fuera de parches (última estable: 45.3.2): riesgo real de Chromium en producción si se publica.
-4. `render.yaml` usa `npm install` (no `npm ci`): el servidor en Render puede divergir del lock.
+4. El despliegue del servidor anterior (ya retirado) usaba `npm install` (no `npm ci`) y podía divergir del lock.
 5. `electron-builder ^25` (hoy 26.18.0) y su árbol transitivo son la fuente probable del grueso de alertas, aunque solo de ámbito build (no medido).
 
 Alertas solo de desarrollo: **no medido**. Lo medido: 0 alertas en server (producción); desktop sin datos; hipótesis: la mayoría de las 105 vendrían del árbol de `electron-builder` (desarrollo), sin cifra.

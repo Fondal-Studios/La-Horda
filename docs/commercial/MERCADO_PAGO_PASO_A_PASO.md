@@ -149,7 +149,7 @@ Mercado Pago te pide "activar" la cuenta para cobrar de verdad (verificar el pro
 
 Marcá todo. Si algo queda sin marcar, `MP_ENABLED` se queda en `0`.
 
-- [ ] La base de datos es **persistente** y probaste un **backup y una restauración** (`https://fondalstudios.com/la-horda/red/api/health` dice `"persistent":true`). Si usás la base gratis de Render, **vence el 28/10/2026** (según `docs/commercial/INDEPENDENT_HOSTING.md`): no cobres sobre una base que se va a borrar.
+- [ ] La base de datos es **persistente** y probaste un **backup y una restauración** (`https://fondalstudios.com/la-horda/red/api/health` dice `"persistent":true`). No cobres sobre una base gratuita que puede vencer o borrarse.
 - [ ] `node tools/release/mp-readiness.js --strict` sin `[FALTA]`, y el ensayo local en `ok`.
 - [ ] Probaste en sandbox: aprobado, pendiente, rechazado, aviso repetido y devolución (sección 7).
 - [ ] Credenciales de **producción** cargadas y `MP_MODE=live`; no quedó `MP_API_BASE` en el servidor.

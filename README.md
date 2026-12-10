@@ -73,13 +73,13 @@ tocar el balance: ver [ARCHITECTURE.md](ARCHITECTURE.md).**
 
 ## Servidor del multijugador
 
-`server/relay.js`, desplegado en Render con `render.yaml`. Acepta conexiones del juego publicado
-(GitHub Pages) y de las previews. En el plan gratuito se duerme: el juego lo despierta al abrir y, al
-crear o unirse, reintenta solo hasta ~100 s mostrando "Despertando el servidor… N s". Si el servidor
+`server/relay.js`, desplegado en el servidor de Fondal (Fly.io): `wss://fondalstudios.com/la-horda/red`.
+Acepta conexiones del juego publicado y de las previews. Si el servidor está dormido o reiniciándose,
+el juego lo despierta al abrir y, al crear o unirse, reintenta solo hasta ~100 s mostrando "Despertando el servidor… N s". Si el servidor
 rechaza la conexión, la Sala muestra el motivo. Prueba: `node tools/net-test/coldstart.js`.
 
 **Verificación del juego publicado:** el workflow `Live check` (`.github/workflows/live-check.yml`) corre
-una vez por día y a mano desde la pestaña Actions. Despierta el relay de Render, crea una sala y se une
+una vez por día y a mano desde la pestaña Actions. Despierta el relay de Fondal, crea una sala y se une
 con el código (`tools/net-test/live_relay.js`), hace el flujo de la Sala con dos iPhone emulados contra
 GitHub Pages y mide la carga en 4G.
 

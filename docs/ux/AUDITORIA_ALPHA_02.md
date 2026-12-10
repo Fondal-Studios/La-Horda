@@ -58,7 +58,7 @@ El panel está en Opciones → Administración y solo aparece para una sesión a
 
 La escritura exige la versión consultada: si otro dispositivo modifica el perfil, rechaza la operación y pide consultarlo de nuevo. El servidor registra quién hizo el cambio, a quién, el héroe y los niveles; no entrega contraseña ni guardado completo al panel.
 
-Para activarlo en Render, desplegar el servidor actualizado y configurar `ADMIN_USERS` con el **nombre exacto de usuario de tu cuenta del juego**. Puede ser una lista separada por comas. No es el apodo de la sala ni el usuario de GitHub. No se asignó un administrador por suposición. Tras cambiar un nivel, el jugador debe salir de la partida y cargar la versión de la nube al sincronizar; no modifica una arena que ya está en curso.
+Para activarlo en el servidor, desplegar el servidor actualizado y configurar `ADMIN_USERS` con el **nombre exacto de usuario de tu cuenta del juego**. Puede ser una lista separada por comas. No es el apodo de la sala ni el usuario de GitHub. No se asignó un administrador por suposición. Tras cambiar un nivel, el jugador debe salir de la partida y cargar la versión de la nube al sincronizar; no modifica una arena que ya está en curso.
 
 ## Puntuación y distancia a 100
 
