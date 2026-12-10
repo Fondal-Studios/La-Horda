@@ -66,7 +66,7 @@ primera pasada está en la sección 26.
 - el **audio** (no hay parlantes);
 - la **sensación** de golpe con un dedo real;
 - el **rendimiento en un iPhone físico**;
-- el **relay público** (el proxy del entorno bloquea `la-horda-relay.onrender.com`);
+- el **relay público** (el proxy del entorno bloqueaba el servidor anterior, ya retirado);
 - la **carga por red móvil real**.
 
 Todo eso figura como **NOT VERIFIED IN RUNTIME**.
@@ -275,7 +275,7 @@ Los primeros 2 minutos ahora son limpios:
 | `disconnect` (caída del socket, reconexión, abandono, anfitrión que se va) | **OK** (0 fallas) |
 | `minas_coop`, `ciudad_coop` | **OK** |
 | `e2e 2` y `e2e 4 --fifth` | **FALLAN, igual en `main`** (7 fallas en `main`, 5–6 en la rama): la prueba quedó vieja. Da por hecho que el jefe del Bosque aparece en 1,5 s (ahora tiene presentación y fases) y usa umbrales de curación anteriores. Es deuda de herramientas (P2); los flujos reales están cubiertos por las pruebas de arriba. |
-| **Relay público `wss://la-horda-relay.onrender.com`** | **NOT VERIFIED IN RUNTIME**: el proxy de este entorno responde 403. Si es un plan gratuito de Render, **se duerme** y la primera conexión tarda unos 30–60 s. Hay que probarlo desde un teléfono antes de mandar el enlace. |
+| **Relay público (el servidor anterior, ya retirado)** | **NOT VERIFIED IN RUNTIME**: el proxy de este entorno responde 403. Si el servidor está dormido, la primera conexión tarda unos 30–60 s. Hay que probarlo desde un teléfono antes de mandar el enlace. |
 
 Otros puntos:
 - La arquitectura (anfitrión autoritativo y relay) **no se tocó**.
@@ -430,10 +430,10 @@ medir sigue marcado **NOT VERIFIED IN RUNTIME**.
 
 ### 27.1 Multijugador: por qué "crear sala no hacía nada" y qué se hizo
 
-- **Causa raíz:** el servidor de salas (Render) rechazaba en silencio las conexiones que venían del
+- **Causa raíz:** el servidor de salas (el servidor anterior, ya retirado) rechazaba en silencio las conexiones que venían del
   juego publicado. El filtro de orígenes (`ALLOWED_ORIGINS`) no incluía la página de GitHub Pages, y el
   rechazo cortaba la conexión **sin decir nada**: el botón quedaba "conectando" para siempre.
-- **Arreglo en el servidor** (`server/relay.js`, `render.yaml`): la página publicada y sus previews
+- **Arreglo en el servidor** (`server/relay.js` y la configuración del despliegue): la página publicada y sus previews
   siempre están permitidas. Si rechaza a alguien, primero manda el motivo (`ORIGIN`) y después corta.
 - **Arreglo en el juego** (`js/net/net-core.js`, `js/net/net-lobby.js`):
   - despierta al servidor al abrir el juego;
@@ -441,7 +441,7 @@ medir sigue marcado **NOT VERIFIED IN RUNTIME**.
   - si lo rechazan, muestra un cartel con el motivo;
   - confirma que de verdad entró a la sala antes de seguir.
 - **Verificado EN VIVO** con el workflow nuevo `.github/workflows/live-check.yml` (GitHub Actions, que sí
-  llega a Render):
+  llegaba al servidor publicado):
   - relay publicado: `/health` 220–315 ms; **crear sala 76 ms**; **unirse con código 100 ms**; el
     anfitrión ve al invitado; un origen no autorizado recibe el aviso `ORIGIN`;
   - **dos iPhone emulados** abren el juego de GitHub Pages contra el relay real y hacen el flujo completo:

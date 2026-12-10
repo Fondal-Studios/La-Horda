@@ -76,6 +76,6 @@ El ledger histórico marca Nano GM como base aprobada y mantiene 42 héroes pend
 
 ## Bloqueos de integración/publicación
 
-La conexión GitHub disponible permite leer y escribir archivos de texto, pero no subir los PNG/WebP binarios de una hoja nueva. La cuenta de Render devuelve dos workspaces y exige selección explícita; no se eligió ninguno ni se inició un deploy. El proyecto documenta que el juego web se publica en GitHub Pages; Render aloja el relay multijugador, no el frontend estático.
+La conexión GitHub disponible permite leer y escribir archivos de texto, pero no subir los PNG/WebP binarios de una hoja nueva. La cuenta del hosting anterior (ya retirado) devolvía dos workspaces y exige selección explícita; no se eligió ninguno ni se inició un deploy. El proyecto documenta que el juego web se publica en GitHub Pages; el relay multijugador es el servidor de Fondal (Fly.io), no el frontend estático.
 
 **Estado:** inventario parcial guardado; Nano GM sigue activo; no hay entrega visual nueva.

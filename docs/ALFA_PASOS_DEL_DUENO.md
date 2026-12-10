@@ -3,11 +3,11 @@
 Esta guía es para vos, sin saber nada de servidores. Cada paso dice **dónde tocar** y **qué tiene que
 aparecer**. Si algo no coincide, pará y mirá la sección **F (si algo falla)**.
 
-**Qué necesitás:** una compu (es más cómodo que el celular), tu correo, el usuario de Render (y de
-Fly.io si lo tenés) y unos 20 minutos. Nada de esto toca el juego publicado ni el progreso de nadie.
+**Qué necesitás:** una compu (es más cómodo que el celular), tu correo, el usuario de Fly.io (o a
+quien instaló el servidor) y unos 20 minutos. Nada de esto toca el juego publicado ni el progreso de nadie.
 
 > **Regla de oro:** las direcciones de base de datos, contraseñas y códigos secretos **no se pegan en
-> ningún chat** (ni con Claude, ni WhatsApp, ni capturas). Se pegan **solo** en Neon / Render / Fly.io.
+> ningún chat** (ni con Claude, ni WhatsApp, ni capturas). Se pegan **solo** en Neon / Fly.io.
 
 ---
 
@@ -19,15 +19,13 @@ El juego tiene **dos partes**:
 2. **El servidor** (una compu en Internet que arma las salas multijugador, guarda las cuentas, el
    ranking, los intercambios y el panel de administración).
 
-Hoy hay **dos servidores**:
+Hay **un solo servidor**, el de Fondal:
 
 | Nombre | Dirección del juego | Dirección del servidor | Para qué |
 |---|---|---|---|
-| **Principal (Fondal)** | https://fondalstudios.com/la-horda/jugar/ | `wss://fondalstudios.com/la-horda/red` | **El que usa el juego publicado.** Es el de la Comic Con. Está alojado en **Fly.io**. |
-| **Anterior (Render)** | el de GitHub Pages con `?server=wss://la-horda-relay.onrender.com` | `wss://la-horda-relay.onrender.com` | El servidor viejo, servicio **la-horda-relay** en Render. Se conserva con sus cuentas. |
+| **Fondal** | https://fondalstudios.com/la-horda/jugar/ | `wss://fondalstudios.com/la-horda/red` | **El que usa el juego publicado.** Es el de la Comic Con. Está alojado en **Fly.io**. |
 
-Las cuentas **no se pasan solas** de un servidor al otro: una cuenta creada en Render no existe en
-Fondal (y al revés).
+El servidor anterior ya se retiró: las cuentas que se habían creado ahí no existen en Fondal.
 
 **Lo que el jugador nunca pierde:** su progreso queda guardado **en su propio celular**. Si el servidor
 falla, "Jugar como invitado" y el modo SOLO andan igual, sin Internet.
@@ -38,7 +36,7 @@ falla, "Jugar como invitado" y el modo SOLO andan igual, sin Internet.
 
 1. Abrí **https://fondalstudios.com/la-horda/red/api/health** y fijate que diga `"ok":true` y
    `"persistent":true` (paso **C**).
-2. Si dice `"persistent":false` → hacé los pasos **A** y **B** en el servidor que corresponda.
+2. Si dice `"persistent":false` → hacé los pasos **A** y **B**.
 3. Cargá las 4 variables "del evento" (paso **B.3**) para que el wifi de la Comic Con no frene a nadie.
 4. El día del evento, 10 minutos antes: abrí la página de health otra vez y armá una sala de prueba
    con dos celulares (paso **E** y **F**).
@@ -56,9 +54,9 @@ celular, pero tiene que crear la cuenta de nuevo.)
 2. Si te pregunta, poné tu nombre y aceptá. Llegás al panel ("Console").
 3. Tocá **Create project** (o **New project**):
    - **Project name**: `la-horda`
-   - **Region**: elegí la más cercana al servidor. Render: la ves en la página del servicio (arriba
-     dice *Oregon*, *Ohio*, *Virginia*, *Frankfurt* o *Singapore*); elegí en Neon la que tenga el mismo
-     nombre (ej. *AWS US West 2 (Oregon)*). Si no sabés, dejá la que viene.
+   - **Region**: elegí la más cercana a la región de la app en Fly.io (la ves en el panel de la app,
+     en **Machines**: por ejemplo `gru` es San Pablo, `iad` Virginia, `fra` Frankfurt); en Neon elegí la
+     del mismo lugar (ej. *AWS South America East 1 (São Paulo)*). Si no sabés, dejá la que viene.
    - Lo demás, como viene → **Create project**.
 4. En la página del proyecto tocá el botón **Connect** (arriba a la derecha).
 5. Aparece un cuadro con una dirección larga que empieza con `postgresql://` y termina con
@@ -76,26 +74,10 @@ celular, pero tiene que crear la cuenta de nuevo.)
 
 Una **variable** es un par **nombre = valor** que el servidor lee al arrancar. Se cargan una vez.
 
-### B.1 En Render (servicio `la-horda-relay`)
+### B.1 En Fly.io (servidor de Fondal)
 
-1. Entrá a **https://dashboard.render.com** e iniciá sesión.
-2. En la lista, tocá el servicio **la-horda-relay**.
-3. En el menú de la izquierda tocá **Environment**.
-4. Para **cada** variable de la tabla B.3 que corresponda:
-   - Tocá **+ Add Environment Variable** (o **Edit** → **+ Add**). Aparece una fila nueva con dos
-     cuadritos: el de la izquierda es **Key** y el de la derecha **Value**.
-   - En **Key** escribí el nombre **exacto** (mayúsculas, guiones bajos, sin espacios).
-   - En **Value** pegá o escribí el valor.
-   - Si la variable **ya existe** (la ves en la lista), no la agregues de nuevo: tocá **Edit**, cambiá el
-     valor y seguí.
-5. Cuando terminaste, tocá **Save Changes**. Si pregunta, elegí **Save, rebuild, and deploy**.
-   ¿No aparece **Save Changes**? Bajá hasta el final de la página: está abajo de la lista.
-6. Esperá 1 a 3 minutos (arriba aparece **Deploy live** en verde) y hacé el paso **C**.
-
-### B.2 En Fly.io (servidor principal Fondal)
-
-> El servidor principal está en **Fly.io**. Si el que lo instaló fue otra persona, pedile acceso a la
-> cuenta de Fly.io o pasale esta tabla: los nombres y valores son los mismos que en Render.
+> El servidor está en **Fly.io**. Si el que lo instaló fue otra persona, pedile acceso a la
+> cuenta de Fly.io o pasale la tabla B.3.
 
 1. Entrá a **https://fly.io/dashboard** e iniciá sesión.
 2. Tocá la app del juego (la que atiende `fondalstudios.com/la-horda/red`).
@@ -103,6 +85,16 @@ Una **variable** es un par **nombre = valor** que el servidor lee al arrancar. S
 4. Para cada variable: **New secret** (o **Add secret**) → **Name** = el nombre exacto, **Value** = el
    valor → guardar.
 5. Fly.io reinicia la app sola al guardar un secreto (tarda ~1 minuto). Después, paso **C**.
+
+### B.2 Desde la consola (quien tenga `flyctl`)
+
+Lo mismo, en una línea por variable (reemplazá `<tu-app>` por el nombre de la app en Fly.io):
+
+```bash
+fly secrets set DATABASE_URL='postgresql://…' -a <tu-app>
+```
+
+No la escribas en un archivo del repositorio ni la pegues en un chat.
 
 ### B.3 Todas las variables (cuáles cargar)
 
@@ -134,29 +126,27 @@ Después del evento podés borrarlas (vuelven a los valores normales).
 | `ADMIN_USERS` | — | **No la crees.** El dueño (**NanoGM**) y los roles ya vienen en `server/operator-config.json`. Si la creás, **reemplaza** esa lista: si te olvidás de poner `NanoGM`, perdés el panel. |
 | `FOUNDERS_JSON` | — | **No la crees** (reemplaza la lista de Fundadores de `server/operator-config.json`; es para pruebas). |
 
-**Solo si usás un DISCO en lugar de base de datos** (Fly.io con volumen, o Render pago con Disk):
+**Solo si usás un DISCO en lugar de base de datos** (un volumen de Fly.io):
 
 | Nombre (Key) | Valor | Para qué |
 |---|---|---|
-| `DATA_DIR` | la carpeta del disco (ej. `/data` en Fly.io, `/var/data` en Render) | dónde se guardan los archivos |
+| `DATA_DIR` | la carpeta del disco (ej. `/data`, donde está montado el volumen) | dónde se guardan los archivos |
 | `DATA_PERSISTENT` | `1` | le dice al servidor que ese disco sobrevive a los reinicios (en Fly.io con `DATA_DIR` ya lo asume solo). Así `/api/health` dice `"persistent":true` y el juego no avisa "servidor de prueba". |
 
 **Opcionales (no hace falta tocarlas):** `SESSION_DAYS` (días que dura la sesión, 60), `AUTH_MAX_FAILS`
 (contraseñas mal por usuario, 8), `MAX_ROOMS` (salas a la vez, 300), `CHAT_BLOCKLIST` (palabras a tapar
-en el chat, separadas por comas), `PGSSL` (no tocar), `TRUST_PROXY` (no tocar: en Render y Fly.io es
+en el chat, separadas por comas), `PGSSL` (no tocar), `TRUST_PROXY` (no tocar: en Fly.io es
 automático).
 
 **Nunca** cargues `SIM_LATENCY_MS`, `TRADE_DELIVER_TIMEOUT_MS` ni `HORDA_TEST_PG_URL`: son solo para
-pruebas y harían el juego más lento. `PORT` lo pone Render/Fly.io solos.
+pruebas y harían el juego más lento. `PORT` lo pone Fly.io solo.
 
 ---
 
 ## C. Comprobar que funcionó
 
-1. En el navegador (compu o celular) abrí:
-   - Principal: **https://fondalstudios.com/la-horda/red/api/health**
-   - Render: **https://la-horda-relay.onrender.com/api/health**
-2. Si el servidor estaba dormido puede tardar **hasta 1 minuto** en contestar: esperá y recargá.
+1. En el navegador (compu o celular) abrí **https://fondalstudios.com/la-horda/red/api/health**
+2. Si el servidor estaba dormido o reiniciándose puede tardar **hasta 1 minuto** en contestar: esperá y recargá.
 3. Vas a ver un texto corto entre llaves `{ … }`, sin diseño (es normal: es para máquinas). No hace
    falta entenderlo entero: **buscá estas palabras** (el orden puede cambiar):
 
@@ -182,29 +172,19 @@ pruebas y harían el juego más lento. `PORT` lo pone Render/Fly.io solos.
 
 Hace falta cuando hay cambios nuevos del juego en GitHub que el servidor todavía no tiene.
 
-### En Render
-1. **https://dashboard.render.com** → servicio **la-horda-relay**.
-2. **Ojo con la rama:** menú izquierdo **Settings** → sección **Build & Deploy** → **Branch**. Ahí dice
-   de qué rama de GitHub se actualiza (hoy: `claude/horda-latest-updates-gv4tlf`). Si querés que siga
-   a `main`, tocá **Edit**, elegí `main` y **Save Changes**.
-3. Arriba a la derecha, botón **Manual Deploy** → **Deploy latest commit**.
-4. Abajo, en **Events**, aparece "Deploy started". Esperá hasta **Deploy live** (2 a 5 minutos).
-5. Hacé el paso **C**.
+La actualización la hace quien instaló el servidor en Fly.io (desde su compu). No hay botón equivalente
+seguro en el panel: pedíselo **antes** del evento, nunca durante. Después, paso **C**.
 
 > Mientras se actualiza, las salas abiertas en ese momento se cierran. El juego avisa ("el servidor se
 > reinició") y cada uno vuelve a un lugar donde puede seguir: **no actualices durante el evento**.
-
-### En Fly.io
-La actualización la hace quien instaló el servidor principal (desde su compu). No hay botón equivalente
-seguro en el panel: pedíselo **antes** del evento, nunca durante.
 
 ---
 
 ## E. Mantenerlo despierto durante la Comic Con
 
-**Render plan gratis** apaga el servidor después de **15 minutos sin nadie** y tarda **~50 segundos en
-despertar**. El juego lo maneja (muestra "Despertando el servidor… 23 s" y reintenta solo), pero en un
-stand es mejor que esté despierto.
+Según cómo esté configurada la app en Fly.io, el servidor puede **apagarse sin jugadores** y tardar
+unos segundos en despertar (o reiniciarse alguna vez). El juego lo maneja (muestra "Despertando el
+servidor… 23 s" y reintenta solo), pero en un stand es mejor que esté despierto.
 
 **Opción 1 (lo mínimo):** 1 o 2 minutos antes de que empiece a jugar la gente, abrí la página de
 health (paso C) y esperá a que conteste.
@@ -214,21 +194,16 @@ health (paso C) y esperá a que conteste.
 2. En el panel tocá **+ New monitor** (o **Add New Monitor**).
 3. **Monitor type**: `HTTP(s)`.
 4. **Friendly name**: `La Horda servidor`.
-5. **URL**: la de health **sin `/api`**:
-   - Render: `https://la-horda-relay.onrender.com/health`
-   - Principal: `https://fondalstudios.com/la-horda/red/health`
+5. **URL**: la de health **sin `/api`**: `https://fondalstudios.com/la-horda/red/health`
 6. **Monitoring interval**: `5 minutes` (el mínimo gratis).
 7. Si te ofrece avisos por correo, dejá tu correo: te escribe si el servidor se cae.
 8. **Create monitor**. En un minuto tiene que aparecer **Up** en verde.
 
 Límites a tener en cuenta:
-- Render gratis da **750 horas por mes** por cuenta. Un servicio despierto todo el mes usa ~744: alcanza
-  **si es el único servicio gratis** que tenés despierto. Si tenés otro, pausá el monitor después del
-  evento (en UptimeRobot: el monitor → **Pause**).
-- Aunque esté despierto, Render puede reiniciarlo alguna vez por su cuenta: con base de datos no se
-  pierde nada; las partidas en curso se cortan y el juego lo explica.
 - Fly.io: depende de cómo lo configuró quien lo instaló (si apaga máquinas sin uso). El monitor de
   UptimeRobot no hace daño: dejalo igual.
+- Aunque esté despierto, el servidor puede reiniciarse alguna vez: con base de datos no se pierde
+  nada; las partidas en curso se cortan y el juego lo explica.
 
 ---
 
@@ -246,7 +221,7 @@ Límites a tener en cuenta:
 | Lo que ves | Qué hacer |
 |---|---|
 | "Despertando el servidor… N s" | Normal la primera vez (hasta 1 minuto). Esperá: se conecta solo. |
-| "El servidor no respondió" después de 1–2 minutos | Abrí la página de health. Si no carga: en Render → **Logs** (mirar el último error) y **Manual Deploy → Restart service** si aparece; si sigue, que la gente juegue **SOLO** (no depende del servidor). |
+| "El servidor no respondió" después de 1–2 minutos | Abrí la página de health. Si no carga: en Fly.io → la app → **Monitoring** / **Logs** (mirar el último error) y avisale a quien lo instaló; mientras tanto, que la gente juegue **SOLO** (no depende del servidor). |
 | "El servidor se reinició" / "La sala ya no existe" | El servidor se reinició. El anfitrión toca **Crear sala online** de nuevo y pasa el **código nuevo**. |
 | "Reconectando con la partida… (intento N de 8)" | Corte de red de ese celular: esperá unos segundos, vuelve solo. |
 | "Esperando al anfitrión…" | El celular del anfitrión bloqueó la pantalla o perdió señal: que la desbloquee. |
@@ -275,9 +250,9 @@ Cuando el alfa ande, los dos documentos siguientes son los pasos para cobrar y p
 - Endpoints de control: `GET /health` (texto), `GET /api/health` (JSON: `ok`, `store`
   = `postgres`|`file`, `persistent`, `status` = `starting`|`ready`|`error`, `warning`, `error`),
   `GET /api/rooms` (salas públicas).
-- Guías previas: `docs/ACCOUNTS_DEPLOY.md` (cuentas y Neon/Supabase/Render Postgres),
-  `docs/MULTIPLAYER_B1.md` (multijugador y Render).
-- Pruebas del comportamiento "Render plan gratis" (dormido, reinicio en sala y en partida, servidor
+- Guías previas: `docs/ACCOUNTS_DEPLOY.md` (cuentas y Neon/Supabase/volumen de Fly.io),
+  `docs/MULTIPLAYER_B1.md` (multijugador), `docs/commercial/DESPLIEGUE_FONDAL.md` (servidor propio).
+- Pruebas del comportamiento "servidor que se duerme o se reinicia" (dormido, reinicio en sala y en partida, servidor
   viejo): `tools/net-test/server_restart.js`, `tools/net-test/old_server.js`, `tools/net-test/coldstart.js`.
 
 

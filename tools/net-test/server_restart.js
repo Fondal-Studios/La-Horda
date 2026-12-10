@@ -1,6 +1,6 @@
-// LA HORDA — el servidor como se porta en RENDER PLAN GRATIS (alfa en la Comic Con):
-//   1) DORMIDO: la primera conexión queda "colgada" ~N s mientras despierta (Render retiene el pedido,
-//      no lo rechaza). El jugador tiene que ver "Despertando el servidor… N s" y que termine solo.
+// LA HORDA — el servidor cuando se duerme o se reinicia (alfa en la Comic Con):
+//   1) DORMIDO: la primera conexión queda "colgada" ~N s mientras despierta (el proxy del hosting retiene el
+//      pedido, no lo rechaza). El jugador tiene que ver "Despertando el servidor… N s" y que termine solo.
 //   2) SE REINICIA EN LA SALA: pierde la memoria (salas) y el disco. Anfitrión e invitado tienen que
 //      recibir un aviso entendible y quedar en un lugar jugable (nunca una sala "fantasma"); después se
 //      crea una sala nueva y el amigo entra con el código nuevo.
@@ -8,7 +8,7 @@
 //      "Reconectando…" y, como la sala ya no existe, un cartel claro y el botón al menú (nada trabado).
 //   4) El modo SOLO no depende del servidor: con el servidor caído se juega igual y sin errores.
 // Clientes de Chromium INDEPENDIENTES en celular apaisado (844×390, táctil) contra el relay REAL, detrás
-// de un proxy que imita a Render (retiene conexiones mientras el servidor "despierta").
+// de un proxy que imita al del hosting (retiene conexiones mientras el servidor "despierta").
 //
 // uso: SITE=http://127.0.0.1:8903 RELAY_PORT=8926 node tools/net-test/server_restart.js
 //   (levanta su propio relay en RELAY_PORT+1 y el proxy en RELAY_PORT; WAKE_MS = demora al despertar)
@@ -25,10 +25,10 @@ let fails = 0;
 const check = (n, ok, x) => { console.log((ok ? 'PASS ' : 'FAIL ') + n + (x !== undefined ? '  ' + JSON.stringify(x).slice(0, 400) : '')); if (!ok) fails++; };
 const PHONE = { viewport: { width: 844, height: 390 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 };
 
-/* ---------------- relay real + proxy "Render" ---------------- */
+/* ---------------- relay real + proxy "del hosting" ---------------- */
 let relayCp = null, dataDir = null, backUp = false;
 function startRelay() {
-  dataDir = fs.mkdtempSync(path.join(os.tmpdir(), 'horda-restart-')); // disco nuevo: Render sin disco persistente
+  dataDir = fs.mkdtempSync(path.join(os.tmpdir(), 'horda-restart-')); // disco nuevo: servidor sin disco persistente
   const env = Object.assign({}, process.env, { PORT: String(BACK_PORT), DATA_DIR: dataDir, DATABASE_URL: '' });
   relayCp = spawn(process.execPath, [path.join(__dirname, '../../server/relay.js')], { env, stdio: 'ignore' });
   return new Promise(res => {
@@ -42,7 +42,7 @@ function killRelay() {
   if (relayCp) { try { relayCp.kill('SIGKILL'); } catch (e) {} relayCp = null; }
   if (dataDir) { try { fs.rmSync(dataDir, { recursive: true, force: true }); } catch (e) {} dataDir = null; }
 }
-// Como Render: mientras el servicio no está arriba, la conexión entrante queda esperando (no se rechaza).
+// Como el proxy del hosting: mientras el servicio no está arriba, la conexión entrante queda esperando (no se rechaza).
 const held = new Set(), live = new Set();
 const proxy = net.createServer(sock => {
   sock.on('error', () => {});
@@ -125,7 +125,7 @@ const snap = (c) => ev(c, () => ({ state, role: net.role, code: net.code, room: 
   const B = await client(browser, 'Beto', 'tanque');
   await toPrep(A); await toPrep(B);
   const t0 = Date.now();
-  setTimeout(() => { startRelay(); }, WAKE_MS); // Render tarda en despertar: el proxy retiene hasta entonces
+  setTimeout(() => { startRelay(); }, WAKE_MS); // el servidor tarda en despertar: el proxy retiene hasta entonces
   await tap(A, '#net-create-btn');
   const labels = new Set();
   for (let k = 0; k < 120; k++) {

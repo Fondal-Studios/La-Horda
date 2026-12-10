@@ -6,7 +6,7 @@ Este documento se basa en inspección directa del repositorio y de GitHub, no en
 ## 1. Arquitectura (verificado)
 - Juego web puro: HTML5 Canvas 2D, JS sin framework ni bundler (`index.html` ~1058 líneas cargando scripts en orden; `js/` por sistema). Sin `package.json` en la raíz; `server/` tiene el suyo (`ws`, `pg`).
 - Backend: `server/relay.js` (salas WebSocket, simulación en el **anfitrión**) + `server/accounts.js` (cuentas, guardado en nube, ranking, Postgres o archivo) + `wallet.js`, `payments.js` (Mercado Pago, apagado por defecto), `item-economy*.js`, `entitlements.js`, `trades.js`.
-- Despliegue: `deploy/` (nginx/apache/pm2/systemd, `update.sh`, `rollback.sh`), `render.yaml`. Hay PWA (`manifest.webmanifest`, `sw.js`).
+- Despliegue: `deploy/` (nginx/apache/pm2/systemd, `update.sh`, `rollback.sh`). Hay PWA (`manifest.webmanifest`, `sw.js`).
 - Tamaño: ~12.3k archivos, `assets/` 274 MB (3.298 archivos), `art-source/` 1,2 GB, repo 3,5 GB. Ninguna build de tienda: **no existen** `android/`, `ios/`, Electron, Capacitor ni Steam en el repo (`tools/build-static.mjs` solo empaqueta web).
 - CI: 30 workflows en `.github/workflows` (calidad, arte, economía, HUD, balance de campeones…). Gates propios: `tools/balance/entry-gate.js`, `tools/bible/ability-gate.js`, `tools/factory/cli.js`.
 

@@ -72,7 +72,7 @@ Estado: **Conectada** = pasa por una operación idempotente del servidor; **Reem
 
 - Por omisión: V2 **encendida solo con almacenamiento persistente** (`DATABASE_URL`, o `DATA_DIR` + `DATA_PERSISTENT=1`). Sin eso (servidor gratuito de hoy) las rutas `/api/economy*` responden 503, el cliente no activa V2 y el ranking y todo lo demás siguen como antes. En esta integración se corrigió que `/api/leaderboard` y `/api/leaderboard/submit` ya no se pisaban sin base persistente (caen al ranking anterior, que además acepta claves mensuales `AAAA-MM` del cliente V2).
 - `HORDA_ITEM_ECONOMY=0` la apaga siempre. **No deshace lo migrado:** el libro conserva el inventario; con V2 apagada el cliente vuelve a su guardado (que ya trae la última proyección). Antes de apagarla con cuentas migradas, respaldar cuentas + guardados + operaciones. El preflight (`tools/release/preflight.js`), `server/launch.env.example` y `docs/commercial/DESPLIEGUE_FONDAL.md` describen cada caso.
-- Pagos: no se tocaron (`MP_ENABLED` sigue apagado). Tampoco Render ni credenciales.
+- Pagos: no se tocaron (`MP_ENABLED` sigue apagado). Tampoco servidores ni credenciales.
 
 ## 6. Límites conocidos
 

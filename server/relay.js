@@ -15,11 +15,11 @@
    (host autoritativo); este servidor es un "cartero" liviano.
 
    CUENTAS (server/accounts.js): el mismo servidor atiende /api/* (crear cuenta, entrar, guardado
-   en la nube). Con DATABASE_URL usa Postgres; sin eso, archivos en disco (se pierden al redeployar
-   en el plan gratuito: /health lo avisa). Ver docs/ACCOUNTS_DEPLOY.md.
+   en la nube). Con DATABASE_URL usa Postgres; sin eso, archivos en disco (se pierden al reiniciar
+   o actualizar el servidor si no es un disco persistente: /health lo avisa). Ver docs/ACCOUNTS_DEPLOY.md.
 
    Variables de entorno (todas opcionales):
-     PORT             puerto HTTP/WebSocket (Render/Railway/Fly lo ponen solos)
+     PORT             puerto HTTP/WebSocket (Fly.io y otros hostings lo ponen solos)
      ALLOWED_ORIGINS  lista separada por comas de orígenes permitidos (ej:
                       "https://rawcdn.githack.com,https://raw.githack.com"). Vacío = cualquiera.
                       Si hay lista, siempre se suman el juego publicado y sus previews (ALWAYS_ALLOWED).
@@ -61,7 +61,7 @@ const RECONNECT_GRACE_MS = 3 * 60 * 1000;   // un invitado caído conserva su lu
 const ROOM_IDLE_MS = 45 * 60 * 1000;        // salas sin actividad se borran
 const CODE_ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"; // sin 0/O/1/I para dictarlo sin errores
 // Orígenes que SIEMPRE se aceptan si se configuró una lista: el juego publicado (GitHub Pages) y sus
-// previews. Antes render.yaml solo permitía las previews de githack, y el juego publicado quedaba
+// previews. Antes la configuración del despliegue solo permitía las previews de githack, y el juego publicado quedaba
 // rechazado en silencio: "crear sala" no hacía nada (auditoría pre-alfa).
 // La Alpha principal (fondalstudios.com, ver js/net/net-config.js) también: con una lista vieja en
 // ALLOWED_ORIGINS, la página principal quedaba rechazada y "Crear sala" fallaba.
@@ -374,7 +374,7 @@ function roomsHttp(req, res){
   h["access-control-allow-origin"] = origin || "*";
   if(req.method === "OPTIONS"){ h["access-control-allow-methods"] = "GET, OPTIONS"; res.writeHead(204, h); res.end(); return; }
   if(req.method !== "GET"){ res.writeHead(405, h); res.end('{"error":"METHOD"}'); return; }
-  const ip = accounts.clientIp(req); // la IP real (detrás del proxy de Render/Fly todos parecían la misma)
+  const ip = accounts.clientIp(req); // la IP real (detrás del proxy del hosting todos parecían la misma)
   if(!roomsRateOk(ip)){ h["retry-after"] = "10"; res.writeHead(429, h); res.end('{"error":"TOO_MANY"}'); return; }
   let build = ""; try{ build = new URL(req.url, "http://x").searchParams.get("build") || ""; }catch(e){}
   res.writeHead(200, h); res.end(JSON.stringify({ protocol: PROTOCOL, rooms: publicRoomList(build) }));

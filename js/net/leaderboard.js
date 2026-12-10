@@ -171,7 +171,7 @@ function lbOpen(opts){
 const LB_NOT_ON_SERVER = "El ranking todavía no está disponible en el servidor.";
 async function lbLoad(){
   LB.loading = true; LB.err = ""; LB.loadT0 = performance.now(); _lbRender();
-  // plan gratis: el servidor dormido tarda ~1 minuto en contestar; mientras tanto se dice por qué
+  // el servidor dormido o reiniciándose puede tardar ~1 minuto en contestar; mientras tanto se dice por qué
   clearTimeout(LB.loadTick); LB.loadTick = setTimeout(() => { if(LB.loading) _lbRender(); }, 4100); // un solo redibujo (no le saca los botones de abajo del dedo)
   if(!_lbCan()){ LB.loading = false; LB.err = "El ranking necesita conexión con el servidor."; _lbRender(); return; }
   const q = "?week=" + encodeURIComponent(LB.week) + (LB.guardian ? "&guardian=" + encodeURIComponent(LB.guardian) : "");

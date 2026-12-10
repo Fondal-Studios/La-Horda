@@ -20,23 +20,22 @@
    Dónde se guarda (adaptador):
    - DATABASE_URL presente  -> Postgres (las tablas se crean solas al arrancar).
    - sin DATABASE_URL       -> archivos JSON en DATA_DIR (default server/data), escritos de forma
-                               atómica (archivo temporal + rename). OJO: en el plan gratuito de
-                               Render el disco se BORRA en cada redeploy, reinicio o cuando el
-                               servicio se duerme (15 min sin uso): las cuentas se pierden. Sirve
-                               para probar en la compu o con un Disco persistente de Render (pago)
-                               montado en DATA_DIR. /health lo avisa. Ver docs/ACCOUNTS_DEPLOY.md.
+                               atómica (archivo temporal + rename). OJO: si DATA_DIR no es un disco
+                               persistente, se BORRA al reiniciar o actualizar el servidor: las
+                               cuentas se pierden. Sirve para probar en la compu o con un volumen
+                               persistente (ej. un volumen de Fly.io) montado en DATA_DIR. /health lo avisa. Ver docs/ACCOUNTS_DEPLOY.md.
 
    Variables de entorno (todas opcionales):
-     DATABASE_URL        postgres://usuario:clave@host:5432/base (Render Postgres, Neon, Supabase...)
+     DATABASE_URL        postgres://usuario:clave@host:5432/base (Neon, Supabase, Postgres de Fly.io...)
      PGSSL               "0" para no usar SSL con la base, "1" para forzarlo (default: automático)
      DATA_DIR            carpeta de los archivos cuando no hay base de datos
-     DATA_PERSISTENT     "1" si DATA_DIR es un disco que sobrevive a reinicios (volumen de Fly.io, Disk pago
-                         de Render): /api/health dice persistent:true y el juego no avisa "sin base de datos"
+     DATA_PERSISTENT     "1" si DATA_DIR es un disco que sobrevive a reinicios (ej. volumen de
+                         Fly.io): /api/health dice persistent:true y el juego no avisa "sin base de datos"
      SESSION_DAYS        días que dura una sesión sin usarse (default 60)
      AUTH_MAX_FAILS      intentos fallidos por usuario antes de frenar (default 8 cada 15 min)
      AUTH_MAX_FAILS_IP   intentos fallidos por IP antes de frenar (default 30 cada 15 min)
      REGISTER_MAX_IP     cuentas nuevas por IP por hora (default 10)
-     TRUST_PROXY         "1" para leer la IP real de los encabezados del proxy (en Render y Fly.io es automático)
+     TRUST_PROXY         "1" para leer la IP real de los encabezados del proxy (en Fly.io es automático)
      API_MAX_IP          pedidos a /api por minuto por IP (default 300; en un evento con wifi compartido, más)
      BETA_INVITE_CODES   beta cerrada: códigos de invitación para crear cuentas ("A,B:20,sha256:<hex>:5"); vacío = registro libre
      BETA_REPORTS        "1" = botón "Reportar un problema" (se prende solo con BETA_INVITE_CODES; "0" lo apaga)
@@ -84,9 +83,9 @@ const STEAM_MAX_IP = parseInt(process.env.STEAM_MAX_IP || "60", 10);   // inicio
 // freno general contra inundaciones. OJO en un evento (Comic Con): todos los celulares del wifi del lugar
 // salen a Internet con la MISMA IP pública y comparten este cupo: API_MAX_IP lo sube (ver la guía del dueño).
 const API_WINDOW_MS = 60 * 1000, MAX_API_IP = Math.max(30, parseInt(process.env.API_MAX_IP || "300", 10) || 300);
-// Detrás del proxy de Render / Fly.io la conexión llega desde el proxy: sin leer sus encabezados, TODOS los
+// Detrás del proxy del hosting (Fly.io) la conexión llega desde el proxy: sin leer sus encabezados, TODOS los
 // jugadores parecían una sola IP y compartían los límites (antes, en Fly.io había que acordarse de TRUST_PROXY).
-const TRUST_PROXY = process.env.TRUST_PROXY === "1" || (process.env.TRUST_PROXY !== "0" && (!!process.env.RENDER || !!process.env.FLY_APP_NAME));
+const TRUST_PROXY = process.env.TRUST_PROXY === "1" || (process.env.TRUST_PROXY !== "0" && !!process.env.FLY_APP_NAME);
 // scrypt: N=16384 r=8 p=1 (16 MB de memoria, ~50-150 ms por intento: caro para fuerza bruta)
 const SCRYPT = { N: 16384, r: 8, p: 1, keylen: 64 };
 const USER_RE = /^[\p{L}\p{N}_.-]{3,16}$/u;
@@ -213,8 +212,8 @@ async function writeAtomic(file, str){
   try{ await fh.writeFile(str); await fh.sync(); } finally { await fh.close(); }
   await fsp.rename(tmp, file); // rename es atómico: nunca queda un archivo a medio escribir
 }
-// ¿La carpeta DATA_DIR sobrevive a reinicios? Solo el operador lo sabe (un volumen de Fly.io o un Disk
-// pago de Render sí; el disco del plan gratis de Render no). DATA_PERSISTENT=1 lo declara (0 lo niega).
+// ¿La carpeta DATA_DIR sobrevive a reinicios? Solo el operador lo sabe (un volumen de Fly.io sí; el disco
+// efímero de un contenedor no). DATA_PERSISTENT=1 lo declara (0 lo niega).
 // Sin la variable: en Fly.io (FLY_APP_NAME) con DATA_DIR puesto se asume volumen montado; si no, no.
 // Esto decide qué dice /api/health ("persistent") y si el juego avisa "servidor de prueba sin base".
 function filePersistent(){
@@ -412,8 +411,8 @@ function fileStore(dir){
    ============================================================ */
 function pgConfig(url){
   // el SSL lo decidimos acá (y no con ?sslmode= en la URL, que cada versión de "pg" interpreta
-  // distinto): las direcciones internas de Render (sin puntos, ej. dpg-xxxx-a) van sin SSL; las
-  // externas (Neon, Supabase, Render desde afuera) con SSL.
+  // distinto): las direcciones internas de la red privada del
+  // hosting (un nombre sin puntos, ej. db-xxxx) van sin SSL; las externas (Neon, Supabase...) con SSL.
   let u; try{ u = new URL(url); }catch(e){ throw new Error("DATABASE_URL no es una dirección válida"); }
   const mode = (u.searchParams.get("sslmode") || "").toLowerCase();
   u.searchParams.delete("sslmode");
@@ -703,7 +702,7 @@ function create(opts){
       status = "ready"; lastError = "";
       if(store.persistent) log("ACCOUNTS_READY", { store: store.kind });
       else log("ACCOUNTS_READY", { store: store.kind, dir: dataDir,
-        warning: "SIN BASE DE DATOS: las cuentas se guardan en el disco del servidor. En el plan gratuito de Render se BORRAN en cada redeploy, reinicio o cuando el servicio se duerme. Configurá DATABASE_URL (ver docs/ACCOUNTS_DEPLOY.md)." });
+        warning: "SIN BASE DE DATOS: las cuentas se guardan en el disco del servidor. Se BORRAN al reiniciar o actualizar el servidor. Configurá DATABASE_URL (ver docs/ACCOUNTS_DEPLOY.md)." });
     }catch(e){
       status = "error"; lastError = String(e.message || e);
       log("ACCOUNTS_ERROR", { store: store.kind, err: lastError });
@@ -721,7 +720,7 @@ function create(opts){
   function info(){
     const s = { store: store ? store.kind : "none", persistent: !!(store && store.persistent), status, beta: beta ? beta.info() : { invite: false, reports: false, errors: false } };
     if(status === "error") s.error = lastError;
-    if(store && !store.persistent) s.warning = "Sin base de datos: en el plan gratuito de Render las cuentas se pierden al redeployar, reiniciar o cuando el servidor se duerme. Ver docs/ACCOUNTS_DEPLOY.md";
+    if(store && !store.persistent) s.warning = "Sin base de datos: las cuentas se guardan en el disco del servidor y se pierden al reiniciar o actualizar el servidor. Configurá DATABASE_URL (ver docs/ACCOUNTS_DEPLOY.md).";
     return s;
   }
   function healthLine(){
@@ -729,7 +728,7 @@ function create(opts){
     if(i.status === "error") return `cuentas: ERROR (${i.store}): ${i.error}`;
     if(i.store === "postgres") return `cuentas: base de datos Postgres ${i.status === "ready" ? "OK" : "conectando…"}`;
     if(i.persistent) return `cuentas: ARCHIVO EN DISCO PERSISTENTE ${i.status === "ready" ? "OK" : "conectando…"}`;
-    return "cuentas: ARCHIVO EN DISCO (sin DATABASE_URL) · AVISO: en el plan gratuito de Render las cuentas se BORRAN en cada redeploy/reinicio o cuando el servidor se duerme · ver docs/ACCOUNTS_DEPLOY.md";
+    return "cuentas: ARCHIVO EN DISCO (sin DATABASE_URL) · AVISO: las cuentas se BORRAN al reiniciar o actualizar el servidor · ver docs/ACCOUNTS_DEPLOY.md";
   }
 
   function clientIp(req){

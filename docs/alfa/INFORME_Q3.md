@@ -6,7 +6,7 @@
   base de datos gratis, cargar **todas** las variables del servidor (incluidas 4 especiales para el wifi
   de la Comic Con), actualizar el servidor, mantenerlo despierto y qué hacer si algo falla ese día.
 - **Ojo:** el juego publicado hoy usa el servidor **Fondal** (`fondalstudios.com`, alojado en Fly.io), no
-  el de Render; Render quedó como "servidor anterior". La guía explica los dos.
+  el servidor anterior (ya retirado).
 - Lo más importante antes del evento: abrir `https://fondalstudios.com/la-horda/red/api/health` y ver
   `"persistent":true`, y cargar las variables del evento (paso B.3 de la guía).
 
@@ -43,8 +43,8 @@
 8. **Wifi compartido de la Comic Con** → el servidor frena "por dirección de Internet" y en un evento todos
    comparten una (con lo normal, después de 10 cuentas nuevas en una hora nadie más podía crear cuenta).
    Además, en Fly.io el servidor no veía la dirección real de nadie: **todos los jugadores del mundo**
-   compartían el mismo cupo, y la lista de "Salas abiertas" tampoco la veía en Render. **Ahora** lee la
-   dirección real en Fly.io y Render, y los cupos se suben con variables (guía, B.3).
+   compartían el mismo cupo, y la lista de "Salas abiertas" tampoco la veía en el servidor anterior. **Ahora** lee la
+   dirección real en Fly.io, y los cupos se suben con variables (guía, B.3).
 9. **La Alpha principal (fondalstudios.com) rechazada** → con una lista vieja de páginas permitidas,
    "Crear sala" fallaba desde la página principal. **Ahora** esa página se acepta siempre.
 10. **Servidor con disco que sobrevive (Fly.io)** → decía "sin base de datos" y el juego avisaba "servidor
@@ -60,7 +60,7 @@
 
 ## Pendiente (y por qué)
 
-- **No pude entrar a Render, Fly.io ni a los servidores reales** desde esta máquina: la guía está hecha
+- **No pude entrar a Fly.io ni a los servidores reales** desde esta máquina: la guía está hecha
   con el código. Que el servidor principal conteste en `…/la-horda/red/api/health` y cómo se llama la app
   en Fly.io quedan **NO VERIFICADOS EN RUNTIME**.
 - `tools/alfa/q1_first_session.js` (de Q1) falla 2 controles ("CAMPAMENTO.lleva_al_menú", "#hub-play-btn")
@@ -116,11 +116,11 @@ main · `565c5e0` guardado ilegible no se pisa, e2e sin "dúo" · `11bdeea` nada
   oferta), "Despertando el servidor…".
 - `server/accounts.js`: `DATA_PERSISTENT`/`filePersistent()`, `API_MAX_IP`, TRUST_PROXY automático en
   Fly.io, `fly-client-ip`, `clientIp` exportado. `server/relay.js`: `ROOMS_MAX_IP`, IP real en /api/rooms,
-  fondalstudios.com en ALWAYS_ALLOWED. `render.yaml`: ALLOWED_ORIGINS.
+  fondalstudios.com en ALWAYS_ALLOWED.
 - `js/storage/save.js`: `saveLoadStarted` (persistNow ignora lo que llegue antes de `loadSave()`: el
   `lbGrantWeekly` -> `persist()` disparado por el evento `account-change` durante la carga de scripts
   escribía `defaultSave()`), `saveLoadFailed` (copia `laHordaSave_v1_noCargo`, persistNow no escribe).
   `js/net/leaderboard.js`: `tryBg` espera a `saveLoadStarted`.
-- Pruebas: nuevas `tools/net-test/server_restart.js` (proxy que imita a Render: retiene conexiones mientras
+- Pruebas: nuevas `tools/net-test/server_restart.js` (proxy que imita al del hosting: retiene conexiones mientras
   despierta), `tools/net-test/old_server.js` (relays de 3bb85e4 y 3c5156a sacados con `git show`);
   actualizadas `accounts.js`, `leaderboard.js`, `e2e.js` y el resto de `tools/net-test/*` (entrenamiento).

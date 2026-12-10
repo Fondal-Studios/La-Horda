@@ -19,8 +19,7 @@ Estos precios son una hipótesis comercial para aprobar, no una estimación de i
 
 ## Hallazgos comprobados
 
-- `main` configura `wss://fondalstudios.com/la-horda/red`. No apunta al relay de Render.
-- El Render `la-horda-relay` usa la rama `claude/horda-latest-updates-gv4tlf`; cambiarlo no cambia el servidor que usan los jugadores.
+- `main` configura `wss://fondalstudios.com/la-horda/red`, el único servidor del juego (el servidor anterior ya se retiró).
 - `https://fondalstudios.com/la-horda/jugar/` respondió HTTP 200; sus cabeceras indican Fly. No hay acceso administrativo verificado a ese despliegue en esta sesión.
 - `/la-horda/red/api/health` devolvió `store:file`, `persistent:false`, `status:ready`. Es una declaración del software; no confirma por sí sola la presencia o ausencia física de un volumen. Hay que inspeccionar montaje y respaldo.
 - Relay sintético local: 50 conexiones / 13 salas / 60 segundos / 20 Hz / payload de 16 KiB. 88.504 entregas esperadas y recibidas, 0 desconexiones, 0 errores. Ver `capacity-local.json`. No equivale a FPS del móvil, carga de cuentas ni capacidad garantizada del host público.

@@ -1,15 +1,14 @@
 "use strict";
-// LA HORDA — prueba del relay PUBLICADO (Render), sin navegador: lo que hace un teléfono al tocar
+// LA HORDA — prueba del relay PUBLICADO (servidor de Fondal), sin navegador: lo que hace un teléfono al tocar
 // "Crear sala" y otro al "Unirse con código", con el Origin del juego publicado.
-//   1) despierta el servidor (/health) y mide cuánto tarda (plan gratuito dormido: hasta ~1 min)
+//   1) despierta el servidor (/health) y mide cuánto tarda (si estuvo dormido o reiniciándose: hasta ~1 min)
 //   2) A crea una sala · B se une con el código · A ve a B en la sala · B se va · A se va
 //   3) informativo: una página no autorizada recibe el aviso ORIGIN (y no queda colgada)
 // uso: node tools/net-test/live_relay.js   (env: RELAY, ORIGIN, BUILD)
-// Corre en GitHub Actions (.github/workflows/live-relay.yml): desde el entorno de desarrollo el proxy
-// no deja salir a onrender.com.
+// Corre en GitHub Actions (.github/workflows/live-check.yml); también a mano si la red deja salir al servidor.
 let WebSocket;
 try { WebSocket = require("ws"); } catch (e) { WebSocket = require(require("path").join(__dirname, "../../server/node_modules/ws")); }
-const RELAY = process.env.RELAY || "wss://la-horda-relay.onrender.com";
+const RELAY = process.env.RELAY || "wss://fondalstudios.com/la-horda/red";
 const ORIGIN = process.env.ORIGIN || "https://drmarianojimenez94-sudo.github.io";
 const HEALTH = RELAY.replace(/^ws/, "http").replace(/\/$/, "") + "/health";
 const BUILD = process.env.BUILD || "live-check";

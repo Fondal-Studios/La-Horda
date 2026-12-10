@@ -89,8 +89,7 @@ sudo git checkout main
 
 ## 4. La base de datos Postgres (lo más importante)
 
-> **Fecha límite:** la base **gratuita** de Render que usa hoy el servidor independiente **vence el 28/10/2026** y reutilizarla no reinicia el plazo
-> (`docs/commercial/INDEPENDENT_HOSTING.md`). Mientras no haya una base persistente, el servidor **se niega a cobrar**. Resolvelo antes.
+> **Importante:** mientras no haya una base persistente, el servidor **se niega a cobrar**. Resolvelo antes.
 
 Elegí **una**:
 
@@ -105,12 +104,12 @@ sudo -u postgres psql -c "CREATE ROLE lahorda LOGIN PASSWORD '$CLAVE';" -c "CREA
 La dirección que vas a usar (paso 5) es `postgresql://lahorda:LA_CLAVE@127.0.0.1:5432/lahorda`. La clave es hexadecimal a propósito (sin símbolos que rompan la
 dirección). Postgres escucha solo en el propio servidor por defecto: **no abras el 5432 al exterior**.
 
-### 4B. Postgres administrado (Neon, Render de pago, Supabase, etc.)
+### 4B. Postgres administrado (Neon, Supabase, etc.)
 
 Es más cómodo (hace copias solo, según el plan) pero cuesta o tiene límites: **verificá el plan vigente y su política de respaldo**. Copiá la dirección
 completa (`postgresql://…`, suele terminar en `?sslmode=require`). Región cercana a tu servidor.
 
-### 4C. Migrar los datos que ya existen (si hay cuentas en la base de Render que vence)
+### 4C. Migrar los datos que ya existen (si hay cuentas en una base vieja)
 
 Las tablas de La Horda empiezan con `horda_` y **se crean solas** al arrancar el programa (`CREATE TABLE IF NOT EXISTS`: solo agrega, **nunca borra**; no hay un
 comando de migración aparte). Para llevarte lo que ya hay:
@@ -351,15 +350,16 @@ Recomendado: un chequeo externo gratis (UptimeRobot, Better Stack…) que abra `
   dirección (`https://…` en vez de `wss://…`).
 - **`?server=wss://otro-host`** en la dirección del juego: para probar otro servidor sin reconstruir. El juego **no usa** un servidor que no conozca hasta que el jugador acepte un aviso en pantalla
   (protege contra enlaces que mandan usuario y clave a un servidor ajeno). `?api=` hace lo mismo para la API.
-- **`NET_TRUSTED_HOSTS`** vive en **`js/net/net-core.js` (línea 48)**: hoy `["fondalstudios.com", "la-horda-relay.onrender.com"]`. **No hay que editarlo**: `netHostOfficial()` también confía en el nombre de host del
+- **`NET_TRUSTED_HOSTS`** vive en **`js/net/net-core.js` (línea 48)**: hoy `["fondalstudios.com"]`. **No hay que editarlo**: `netHostOfficial()` también confía en el nombre de host del
   `serverUrl` del propio sitio, y `deploy/update.sh` lo reescribe con `GAME_RELAY_URL`. Resultado: con **A** (`fondalstudios.com`) ya está en la lista; con **B** (`red.fondalstudios.com`) lo confía
   el armado solo. Solo hace falta tocar esa lista si servís el repositorio **sin armarlo** (por ejemplo, con `python -m http.server`) contra un servidor de otro nombre: en ese caso
   se acepta el aviso en pantalla (vale para esa pestaña) o se agrega el host a esa lista **en un cambio aparte** (esta tarea no modifica `js/net/*`).
 - Un host oficial con **otro puerto** o `ws://` no cuenta como oficial: el servidor tiene que ir por 443.
-- **Si el sitio estático se sirve desde otro lugar que el relay** (el hosting estático del proveedor, GitHub Pages, Render, un CDN): armalo con `GAME_RELAY_URL=wss://<dirección pública del relay>` y
+- **Si el sitio estático se sirve desde otro lugar que el relay** (el hosting estático del proveedor, GitHub Pages, un CDN): armalo con `GAME_RELAY_URL=wss://<dirección pública del relay>` y
   `GAME_SITE_URL=https://<dirección del sitio>/`, subí el contenido de `/var/www/la-horda/current` (o de `dist/`) a ese lugar, y en el relay poné `ALLOWED_ORIGINS=https://<origen del sitio>`.
   El relay no sirve archivos del juego (solo `/health`, `/api/*` y el WebSocket). El service worker y los enlaces `legal/…` son relativos a la página, así que funcionan bajo cualquier ruta.
-- Este repositorio **no trae** `Dockerfile` ni `fly.toml`; sí `render.yaml` (para Render). El servicio propio se define con `deploy/la-horda.service` o `deploy/pm2.ecosystem.config.js`.
+- Este repositorio **no trae** `Dockerfile` ni `fly.toml`: la app de Fly.io que atiende hoy `fondalstudios.com/la-horda/red` se configura fuera de
+  este repositorio (la administra quien la instaló; los secretos se cargan con `fly secrets set NOMBRE=valor -a <tu-app>`). El servicio propio se define con `deploy/la-horda.service` o `deploy/pm2.ecosystem.config.js`.
 
 ## 16. Si algo sale mal
 

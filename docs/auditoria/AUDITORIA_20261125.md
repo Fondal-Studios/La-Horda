@@ -10,7 +10,7 @@ circuito de Anakin (API de proyectos → tabla `creaciones` → evaluación del 
 |---|---|---|---|
 | 1 | Alta | El inventario de arte en CI (`build-art-atlas.js --check`) hashea todo el arte; dos sesiones que suman PNG chocan siempre en `docs/art/ATLAS_ARTE.json/.md`. Regenerarlo al final, después de rebasar sobre la otra rama. | `.github/workflows/champion-entry-balance.yml:58`, `tools/art/build-art-atlas.js` |
 | 2 | Alta (lanzamiento) | Legal en borrador: `draft:true`, `supportEmail:""`; textos sin revisión. | `js/data/legal-config.js`, `legal/*.html` |
-| 3 | Media | El relay siempre acepta orígenes de githack (sirve cualquier repo) y Render no fija `ALLOWED_ORIGINS_STRICT=1`; plan free que se duerme. | `server/relay.js:68`, `render.yaml` |
+| 3 | Media | El relay siempre acepta orígenes de githack (sirve cualquier repo) y el servidor anterior (ya retirado) no fijaba `ALLOWED_ORIGINS_STRICT=1`. | `server/relay.js:68` |
 | 4 | Media | 40 workflows, muchos de un campeón o de ramas viejas; `package.json` sin `test`; ~267 pruebas repartidas en `tools/**` (orquesta `tools/quality/qa.js`). | `.github/workflows/` |
 | 5 | Media | `index.html` carga ~520 scripts globales en orden frágil. | `index.html` |
 | 6 | Media | `drawEnemyBody` prueba ~10 capas de arte en cascada; difícil saber qué se ve. | `js/rendering/entities.js:321-360` |

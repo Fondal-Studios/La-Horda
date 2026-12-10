@@ -59,7 +59,7 @@ Todo esto está en la rama `claude/listo-para-cobrar` y se probó en un entorno 
 - [ ] `https://fondalstudios.com/la-horda/jugar/` abre el juego y `…/red/health` dice "relay OK".
 - [ ] **Preflight sin rojos** (los amarillos de Mercado Pago son normales todavía).
 
-### Bloque 2 · Datos y copias de seguridad (**fecha límite 28/10/2026** si sigue la base gratuita de Render)
+### Bloque 2 · Datos y copias de seguridad
 - [ ] Base **Postgres persistente** elegida (4A en el servidor o 4B administrada) y `DATABASE_URL` cargada. `…/api/health` dice `"persistent":true,"store":"postgres"`.
 - [ ] Si hay cuentas en la base vieja: migradas con `backup.sh` + `restore.sh` y los números coinciden.
 - [ ] Backup manual hecho (`sudo bash tools/release/backup.sh`) y backup **automático** programado (cron).

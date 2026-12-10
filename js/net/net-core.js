@@ -42,10 +42,10 @@ function netNormalizeServer(value){
    Un enlace armado con ?server=wss://otro-host o un horda_server en localStorage mandaba el usuario y la clave
    de la cuenta (login por la API) a un servidor ajeno. Ahora, un host que NO es oficial/permitido NO se usa
    hasta que el jugador acepte un aviso en pantalla; mientras tanto el juego usa el servidor oficial. El uso
-   normal (sin parámetros, servidor oficial, el servidor anterior de Render, localhost para desarrollo) queda
+   normal (sin parámetros, servidor oficial, localhost para desarrollo) queda
    idéntico y sin avisos. La aceptación vale solo para esta pestaña (sessionStorage) y recarga la página, así
    la cuenta y el relay quedan atados al mismo servidor desde el arranque. */
-const NET_TRUSTED_HOSTS = ["fondalstudios.com", "la-horda-relay.onrender.com"];
+const NET_TRUSTED_HOSTS = ["fondalstudios.com"];
 const NET_DEV_HOSTS = ["localhost", "127.0.0.1", "[::1]"];
 const NET_OK_KEY = "horda_server_ok";
 function netHostOfficial(url){
@@ -130,7 +130,6 @@ function netEnvironment(url){
   if(netLanPage()) return {kind:"lan",label:"RED LOCAL · SIN INTERNET"};
   const value=netNormalizeServer(url||netServerUrl());
   if(value==="wss://fondalstudios.com/la-horda/red") return {kind:"primary",label:"FONDAL · ALPHA PRINCIPAL"};
-  if(value==="wss://la-horda-relay.onrender.com") return {kind:"legacy",label:"RENDER · SERVIDOR ANTERIOR"};
   return {kind:"test",label:"PRUEBAS · SERVIDOR MANUAL"};
 }
 function netEnvironmentHTML(){
@@ -139,8 +138,8 @@ function netEnvironmentHTML(){
   return `<div class="net-environment"><b>${env.label}</b><span>${escape(netServerUrl())}</span>${env.kind!=="primary"?'<a class="btn secondary small" href="https://fondalstudios.com/la-horda/jugar/">IR A LA ALPHA PRINCIPAL</a>':''}</div>`;
 }
 function netAvailable(){ return !!netServerUrl(); }
-// Despierta al servidor apenas se entra a la pre-sala (en el plan gratuito se duerme tras 15 min
-// sin uso y tarda ~1 minuto en arrancar): así, para cuando tocás "Crear sala", ya está listo.
+// Despierta al servidor apenas se entra a la pre-sala (si estuvo dormido o reiniciándose puede
+// tardar ~1 minuto en responder): así, para cuando tocás "Crear sala", ya está listo.
 let _netWarmAt = -1e9; // antes 0: performance.now() arranca en 0, así que el "despertar al abrir el juego" nunca corría en el primer minuto
 // Se despierta también apenas abre el juego: mientras el jugador elige guardián y arena (~1 min),
 // el servidor ya está arrancando.
@@ -167,7 +166,7 @@ function netCapsProbe(force){
   if(_netCapsP) return _netCapsP;
   if(!force && netCaps.api !== null && performance.now() - netCaps.at < 300000) return Promise.resolve(netCaps);
   const ctl = typeof AbortController!=="undefined" ? new AbortController() : null;
-  const t = setTimeout(()=>{ if(ctl) ctl.abort(); }, 90000); // plan gratis: despertar tarda ~1 minuto
+  const t = setTimeout(()=>{ if(ctl) ctl.abort(); }, 90000); // si el servidor estaba dormido, despertar puede tardar ~1 minuto
   _netCapsP = fetch(base + "/health", {cache:"no-store", signal: ctl ? ctl.signal : undefined})
     .then(r => r.ok ? r.text() : null)
     .then(txt => { if(txt != null && netCaps.url === base){ netCaps.api = /cuentas:/.test(txt); netCaps.at = performance.now(); } return netCaps; })
@@ -205,7 +204,7 @@ function netSend(obj){
   if(!net.ws || net.ws.readyState!==1) return false;
   try{ net.ws.send(JSON.stringify(obj)); return true; }catch(e){ return false; }
 }
-// Conexión con reintentos. En el plan gratuito (Render) el servidor se duerme sin uso: mientras
+// Conexión con reintentos. El servidor puede dormirse o reiniciarse: mientras
 // arranca, rechaza o corta las conexiones. Antes eso era un "Falló la conexión" al primer intento;
 // ahora se reintenta solo durante hasta ~100 s (despertándolo de nuevo en cada intento) y onTick
 // avisa cuántos segundos lleva, para mostrar "Despertando el servidor… 23 s".
@@ -420,7 +419,7 @@ netOn("socketClosed", ()=>{
   }
 });
 const NET_RECONNECT_TRIES = 8;
-// La sala ya no está en el servidor (se reinició —Render plan gratis: se duerme o se redeploya y pierde la
+// La sala ya no está en el servidor (se reinició —el servidor se durmió o se actualizó y perdió la
 // memoria— o el anfitrión la cerró mientras estabas desconectado): no tiene sentido seguir reintentando.
 const NET_ROOM_GONE = ["NOT_FOUND","STARTED","ROOM_FULL","BUILD","VERSION","HOST_RECONNECT"];
 function _netGiveUp(reason){

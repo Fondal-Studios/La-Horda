@@ -17,7 +17,7 @@ exclude the server directory from frontend static publication. UI visibility gra
 Existing `/api/admin/profile` and `/api/admin/level` remain compatible.
 
 `DATABASE_URL` selects PostgreSQL. Otherwise `DATA_DIR` must reside on persistent storage
-for production. Ephemeral Render disks remain unsuitable. PostgreSQL adds only
+for production. Ephemeral container disks remain unsuitable; on Fly.io use a mounted volume. PostgreSQL adds only
 `horda_operations` (JSONB state row) and `horda_operation_snapshots` (immutable backup by
 UUID). No existing table is dropped or emptied. File mode writes atomic `operations.json`
 and separate atomic `operation-snapshot-<uuid>.json` backups. Backups have no public route.
@@ -191,7 +191,7 @@ the reserved configured operator if missing, or rotates that account's password 
 retaining its ID and save. Old sessions are revoked. Restart the relay afterward to bind
 the operator ID. Public registration cannot claim this name. An `ADMIN_USERS` override
 must be absent or explicitly include NanoGM; an empty value intentionally disables OWNER.
-Do not run against a separate Render test database to recover a Fondal account.
+Do not run against a separate test database to recover a Fondal account.
 
 Validation: `node server/test-owner-recovery.js` and
 `CHROMIUM_PATH=/path/to/chromium node tools/alpha/cloud-recovery.js` cover account retention,

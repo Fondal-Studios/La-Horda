@@ -5,7 +5,7 @@ Estados: **IMPL** implementado · **AUTO** probado automáticamente · **HW** pr
 | Fase | Tema | Estado | Evidencia | Siguiente paso |
 |---|---|---|---|---|
 | 0 | Inventario de PR y ramas | AUTO | `INVENTARIO_PR_20261115.md` | Dueño: correr `borrar_ramas_integradas.sh` y activar «Automatically delete head branches» (el proxy bloquea ambas cosas) |
-| 0 | Vulnerabilidades | IMPL (triaje) | `VULNERABILIDADES_20261115.md` | Fase 6: lockfile de `desktop/`, Electron 45, `pg` 8.23.1, `npm ci` en render.yaml; Dependabot sigue con 403 |
+| 0 | Vulnerabilidades | IMPL (triaje) | `VULNERABILIDADES_20261115.md` | Fase 6: lockfile de `desktop/`, Electron 45, `pg` 8.23.1; Dependabot sigue con 403 |
 | 1 | Jugabilidad: botón de comenzar, cierre a mitad de partida, LAN | AUTO | `FASE1_JUGABILIDAD.md`, `test-start-button-viewports.js`, `t_reload_midrun.js` | Pruebas con humanos |
 | 1b | Partidas que no terminan (jefe dormido matable, Caballero afuera de la cámara) | IMPL + AUTO | `FASE1B_PARTIDAS_SIN_TERMINAR.md`, `t_boss_dormant.js` | Una sola corrida por caso; repetir con más semillas |
 | 2 | Medición de dificultad (480 partidas de bots) | AUTO | `FASE2_BALANCE.md` | — |
