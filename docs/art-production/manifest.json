@@ -249,11 +249,11 @@
     "approvedEnemies": 0
   },
   "latestExecution": {
-    "id": "nano-gm-audit-2026-12-10",
-    "date": "2026-12-10",
+    "id": "nano-gm-audit-2026-12-11",
+    "date": "2026-12-11",
     "entity": "nano_gm_alt1",
-    "status": "source_recovered_candidate_rejected_no_binary_art_integrated",
-    "report": "docs/art-audit/combat-inventory/automation-2026-12-10.md",
+    "status": "audit_only_generated_candidate_rejected_no_assets_integrated",
+    "report": "docs/art-audit/combat-inventory/automation-2026-12-11.md",
     "newAssetFiles": 0,
     "replacedAssetFiles": 0,
     "newUniqueFrames": 0,
@@ -261,8 +261,6 @@
     "generatedAccepted": 0,
     "generatedRejected": 1,
     "generatedPendingValidation": 0,
-    "recoveredConversationSource": "atlas_de_sprites_del_guardián_alado.png",
-    "recoveredSourceStatus": "rejected_as_production_atlas: wings embedded, irregular grid, partial alpha",
     "before": {
       "skinMissingAuthoredLeftClips": 7,
       "skinSingleCellClips": 6,
@@ -277,29 +275,27 @@
     },
     "candidateTechnicalGate": {
       "dimensions": "1254x1254 RGBA",
-      "partialAlphaPixels": 562410,
+      "partialAlphaPixels": 565956,
       "alphaGate": "FAIL",
-      "uniform4x4Grid": "FAIL",
-      "runtimePivotContinuity": "NOT_RUN"
-    },
-    "verifiedInventory": {
-      "trackedMediaFiles": 3254,
-      "heroes": 43,
-      "skins": 113,
-      "enemyTypes": 104,
-      "heroAppearancesProbed": 141,
-      "enemyTypesProbed": 104,
-      "atlasPacksChecked": 154
+      "uniformGrid": "FAIL",
+      "pivotContinuity": "NOT_RUN",
+      "runtime": "NOT_RUN"
     },
     "inventoryComplete": false,
-    "globalMissingAssets": null,
-    "globalMissingFrames": null,
-    "blockers": [
-      "canonical codex image was not available as an attached visual reference to ImageGen in this execution",
-      "candidate failed alpha and grid gates; no art binary integrated",
-      "engine/device/multiplayer/public deployment gates not run"
+    "findings": [
+      "ART_BIBLE requires alpha 0/255; generated candidate contains 565956 partial-alpha pixels",
+      "codex-v2 declares embeddedWings=true while founder brief requires body-only atlas and independent asymmetric wing VFX",
+      "Nano ascension renderer contains intentional procedural wings, conduits and judgement transformation; these are not missing PNGs",
+      "alt1 local meta.json path returned 404; loader registration must be resolved before changing metadata"
     ],
-    "note": "GitHub Git-object APIs support base64 binary blobs; binary upload is not an inherent connector blocker. No candidate passed the Visual Gate."
+    "tests": [
+      "ART_BIBLE, ART_BRIEFS, inventory README/summary/registries, production manifest, Nano atlas metadata and ascension renderer cross-read",
+      "generated candidate dimensions and alpha histogram inspected"
+    ],
+    "blockers": [
+      "candidate failed initial alpha and grid gates; no binary asset or loader changes made",
+      "runtime directional-wing verification and live battle test not run"
+    ]
   },
   "lastUpdated": "2026-12-10"
 }
