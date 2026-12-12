@@ -297,5 +297,56 @@
       "runtime directional-wing verification and live battle test not run"
     ]
   },
-  "lastUpdated": "2026-12-10"
+  "lastUpdated": "2026-12-10",
+  "lastRun": {
+    "id": "nano-gm-audit-2026-12-12",
+    "date": "2026-12-12",
+    "entity": "nano_gm_alt1",
+    "status": "audit_only_generated_candidate_rejected_no_asset_integrated",
+    "newAssetFiles": 0,
+    "replacedAssetFiles": 0,
+    "newUniqueFrames": 0,
+    "generatedSources": 1,
+    "generatedAccepted": 0,
+    "generatedRejected": 1,
+    "generatedPendingValidation": 0,
+    "before": {
+      "skinMissingAuthoredLeftClips": 7,
+      "skinSingleCellClips": 6,
+      "globalMissingAssets": null,
+      "globalMissingFrames": null
+    },
+    "after": {
+      "skinMissingAuthoredLeftClips": 7,
+      "skinSingleCellClips": 6,
+      "globalMissingAssets": null,
+      "globalMissingFrames": null
+    },
+    "candidate": {
+      "file": "regal_chibi_warrior_sprite_sheet.png",
+      "dimensions": "1254x1254",
+      "partialAlphaPixels": 565956,
+      "transparentPixels": 1006234,
+      "opaquePixels": 326,
+      "alphaGate": "FAIL",
+      "gridGate": "FAIL",
+      "status": "REJECT"
+    },
+    "findings": [
+      "ART_BIBLE §2 explicitly permits four directions with left mirrored; ART_BRIEFS common requirements also specify left=mirror. Do not count mirrored-left as missing for the base convention.",
+      "Nano GM codex-v2 metadata declares embeddedWings=true; ascension renderer suppresses procedural wings when the selected pack is ready and embeddedWings is true.",
+      "ART_BRIEFS says wings are outside the body atlas; this is a genuine design/metadata contract conflict requiring a controlled atlas/loader migration, not a metadata-only toggle.",
+      "The brief's right-violet/left-gold anatomical color requirement is not explicitly verified in the current renderer excerpt; current code labels light wing as left and dark wing as right, with profile colors varying by skin."
+    ],
+    "tests": [
+      "fetched ART_BIBLE.md, ART_BRIEFS.md, manifest.json, deliveries.jsonl, Nano GM codex-v2 metadata and ascension renderer from main",
+      "candidate PNG inspected with Pillow: dimensions and alpha histogram",
+      "no engine build, combat render, direction/pivot or public deployment test executed"
+    ],
+    "blockers": [
+      "candidate fails binary-alpha requirement and has no verified 4x4 cell geometry",
+      "canonical 43 codex sheets were not fetched as visual references in this run",
+      "no runtime/browser/device combat test available in this execution"
+    ]
+  }
 }
