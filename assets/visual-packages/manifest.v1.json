@@ -7851,18 +7851,21 @@
     "path": "assets/sprites/champions/oriel/atlas.png",
     "format": "png",
     "width": 448,
-    "height": 1008,
-    "sha256": "e157d53799d88963940716cfe9e03b29a94fdcb28cfe5923149ff5d5f9d06898"
+    "height": 1232,
+    "sha256": "8840515cba48a36c9a82a3a1bfd1f012a74426adc9a0782086e8fdb257d13d9a"
    },
    "grid": {
     "frameWidth": 112,
     "frameHeight": 112,
     "cols": 4,
-    "rows": 9
+    "rows": 11
    },
    "states": {
     "idle_down": [
-     0
+     0,
+     36,
+     0,
+     37
     ],
     "walk_down": [
      0,
@@ -7898,7 +7901,10 @@
      35
     ],
     "idle_side": [
-     4
+     4,
+     38,
+     4,
+     39
     ],
     "walk_side": [
      4,
@@ -7934,7 +7940,10 @@
      35
     ],
     "idle_up": [
-     8
+     8,
+     40,
+     8,
+     41
     ],
     "walk_up": [
      8,
@@ -8003,18 +8012,21 @@
     "path": "assets/sprites/champions/oriel/skins/oriel_alt1/atlas.png",
     "format": "png",
     "width": 448,
-    "height": 1008,
-    "sha256": "2ebe4e74aae5a54f9ca3d6233a8717921196d42dab756f77ec73ce5b2c551982"
+    "height": 1232,
+    "sha256": "dfc3486c88dce60f161feeb51662396eece66f43772283e5fe535cae6030c46b"
    },
    "grid": {
     "frameWidth": 112,
     "frameHeight": 112,
     "cols": 4,
-    "rows": 9
+    "rows": 11
    },
    "states": {
     "idle_down": [
-     0
+     0,
+     36,
+     0,
+     37
     ],
     "walk_down": [
      0,
@@ -8050,7 +8062,10 @@
      35
     ],
     "idle_side": [
-     4
+     4,
+     38,
+     4,
+     39
     ],
     "walk_side": [
      4,
@@ -8086,7 +8101,10 @@
      35
     ],
     "idle_up": [
-     8
+     8,
+     40,
+     8,
+     41
     ],
     "walk_up": [
      8,
@@ -8155,18 +8173,21 @@
     "path": "assets/sprites/champions/oriel/skins/oriel_alt2/atlas.png",
     "format": "png",
     "width": 448,
-    "height": 1008,
-    "sha256": "723d5f1c59c8488523f72a582e00f1d1b3e998ecbf06887fac07f504ef94d23a"
+    "height": 1232,
+    "sha256": "0146e95e2a11a6da28c6b7f834598bb8cb2f8c37db22527bdc2a54b4aa263c4d"
    },
    "grid": {
     "frameWidth": 112,
     "frameHeight": 112,
     "cols": 4,
-    "rows": 9
+    "rows": 11
    },
    "states": {
     "idle_down": [
-     0
+     0,
+     36,
+     0,
+     37
     ],
     "walk_down": [
      0,
@@ -8202,7 +8223,10 @@
      35
     ],
     "idle_side": [
-     4
+     4,
+     38,
+     4,
+     39
     ],
     "walk_side": [
      4,
@@ -8238,7 +8262,10 @@
      35
     ],
     "idle_up": [
-     8
+     8,
+     40,
+     8,
+     41
     ],
     "walk_up": [
      8,

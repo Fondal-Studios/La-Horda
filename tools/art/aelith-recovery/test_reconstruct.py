@@ -25,7 +25,7 @@ class RecoveryTest(unittest.TestCase):
     mod.ROOT,mod.OUT=root,out
     with contextlib.redirect_stdout(io.StringIO()):mod.main()
     self.assertEqual(mod.sha((root/m['candidate']['path']).read_bytes()),mod.EXPECTED)
-    reg.write_text(reg.read_text()+'\n// unexpected registry drift\n')
+    reg.write_text(reg.read_text().replace(m['originalLiteral'],m['originalLiteral'].replace('\"cast_up\":[24,25,26,27]','\"cast_up\":[25,25,26,27]')))
     with self.assertRaisesRegex(mod.GateError,'refuse refreshed pins'):mod.main()
    finally:mod.ROOT,mod.OUT=original_root,original_out
 if __name__=='__main__':unittest.main()

@@ -3,7 +3,7 @@
   python3 tools/art/painter/test_forge.py            # rápidas: validación, gate negativo, ficha de punta a punta
   python3 tools/art/painter/test_forge.py --regress  # además repinta las 22 fichas instaladas y exige píxeles idénticos
 """
-import json, sys, tempfile, subprocess
+import json, sys, tempfile, subprocess, hashlib
 from pathlib import Path
 import numpy as np
 from PIL import Image
@@ -76,6 +76,14 @@ if '--regress' in sys.argv:
             continue
         with tempfile.TemporaryDirectory() as d:
             subprocess.run([sys.executable, str(HERE / 'painter.py'), 'paint', str(p), '--out', d], check=True, capture_output=True)
-            ok((np.array(Image.open(Path(d) / 'atlas.png').convert('RGBA')) == np.array(Image.open(dst).convert('RGBA'))).all(), f'{p.stem}: idéntica a la instalada')
+            generated = np.array(Image.open(Path(d) / 'atlas.png').convert('RGBA'))
+            installed = np.array(Image.open(dst).convert('RGBA'))
+            ext = spec.get('installedExtension')
+            if ext:
+                ok(generated.shape[0] == ext['baseRows'] * forge.CELL and installed.shape[0] == ext['rows'] * forge.CELL and generated.shape[1:] == installed.shape[1:], f'{p.stem}: dimensiones de extensión declaradas')
+                ok(np.array_equal(generated, installed[:generated.shape[0]]), f'{p.stem}: base reproducible idéntica antes de la extensión')
+                ok(hashlib.sha256(dst.read_bytes()).hexdigest() == ext['sha256'], f'{p.stem}: extensión instalada coincide con hash aprobado')
+            else:
+                ok(generated.shape == installed.shape and np.array_equal(generated, installed), f'{p.stem}: idéntica a la instalada')
 
 print(f'PASS forja de elementos: {checks} comprobaciones')
