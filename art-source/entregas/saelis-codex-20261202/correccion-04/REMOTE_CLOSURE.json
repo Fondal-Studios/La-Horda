@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "component": "saelis.cuerpo.death.codex",
+  "status": "EN_CORRECCION",
+  "integration": "NO_INTEGRAR",
+  "publication": "NOT_APPLICABLE",
+  "pr": 312,
+  "branch": "art/saelis-codex-death-20261202",
+  "parentHead": "0430d378490f6f60c80d8ddb9ea05503ef6407bd",
+  "sourceSha256": "d51163f2ca089f079c53675a265ba5ac40a81ba76cb47f20adb898cfcecf1b81",
+  "sourceGate": "FAIL",
+  "sourceStorage": {
+    "encoding": "base64-split",
+    "parts": [
+      "sources/death-strip-attempt05.png.b64.part00",
+      "sources/death-strip-attempt05.png.b64.part01",
+      "sources/death-strip-attempt05.png.b64.part02",
+      "sources/death-strip-attempt05.png.b64.part03",
+      "sources/death-strip-attempt05.png.b64.part04"
+    ],
+    "originalBytes": 1077706
+  },
+  "installedFrames": 0,
+  "runtimeChanges": 0,
+  "newTests": [
+    "exact split-source reconstruction",
+    "visual source review",
+    "unaltered RGBA metrics"
+  ],
+  "historicalTestsNotRepeated": [
+    "gameplay",
+    "skins",
+    "desktop/mobile",
+    "relay",
+    "full Art Gate",
+    "CI"
+  ],
+  "blocker": "Attempt05 preserves Codex identity and chronology but retains 256 alpha levels and 491100 partial-alpha pixels.",
+  "next": "Authored per-cell cleanup for binary alpha and normalized 112x112 cells; only then consider atlas installation and gameplay gates."
+}

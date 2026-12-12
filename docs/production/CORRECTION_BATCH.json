@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-10-29",
+  "updated": "2026-12-02T07:00:00Z",
   "policy": "Alternate production batches and complete closures; current-main integration is not visual approval.",
   "scope": "Active deliveries reviewed in this session; not a claim to have enumerated every historical failure",
   "pendingVerificationNotFailures": [
@@ -2868,11 +2868,88 @@
       "diagnosis": "Initial body identity differs from Codex. Corrected source and real consumer; old atlas retained.",
       "action": "Exact-head CI then normal expected-SHA merge and separate canonical publication verification.",
       "checkpoint": "art-source/entregas/guardianes-codex-20261029/produccion-01/CHECKPOINT.md"
+    },
+    {
+      "component": "saelis.cuerpo.death.codex",
+      "block": null,
+      "blockReason": "Current 4-frame death loses the winged body silhouette; exact Codex template exists. Kora was skipped because main has no Codex template.",
+      "frame": "death 4 phases, candidate sources only",
+      "source": "art-source/entregas/saelis-codex-20261202/correccion-05/sources/death-strip-attempt07-alpha-edit.png.b64.part00…part05",
+      "sha256": "2d181ee51207b246096eb3d716ba94909e21fbf07a74cea722598c34224e9b69",
+      "state": "EN_CORRECCION",
+      "diagnosis": {
+        "attempt01": "Identity and pose order readable; rejected for multicolor contamination and 255 alpha levels.",
+        "attempt02": "Cleaner four-pose fall with halo, wings and staff; rejected for 256 alpha levels, only 66 opaque pixels and no validated 112x112 extraction.",
+        "runtime": "No atlas, WebP, renderer, skin, mechanics or balance changed.",
+        "attempt03": "Grouped source edit preserved Codex identity and four-pose chronology but failed: 256 alpha levels, 374768 partial-alpha pixels, 154 opaque pixels, red/disconnected contamination.",
+        "attempt04": "Four cleanly separated chronological poses preserve Codex identity, halo, wings and staff; rejected for 256 alpha levels, 692244 partial-alpha pixels, only 242 opaque pixels and no normalized 112x112 extraction.",
+        "attempt04Transfer": "Remote PNG was truncated (786445/1250280 bytes) and removed; no source or integration claim retained.",
+        "attempt05": "Four chronological poses preserve Codex identity; rejected for 256 alpha levels, 491100 partial-alpha pixels, 93 opaque pixels and no normalized extraction.",
+        "attempt06": "Best identity/chronology source so far; rejected for 256 alpha levels, 542506 partial-alpha pixels, 585 opaque pixels and no native 112x112 cells.",
+        "attempt07": "Transparency-only edit removed the left-edge fragment and preserved poses; rejected for 256 alpha levels, 540458 partial-alpha pixels, 399 opaque pixels and no native 112x112 cells."
+      },
+      "action": "Keep PR312 FIX/NO_INTEGRAR. Perform authored binary-alpha per-cell cleanup or produce a genuinely native source; normalize four 112x112 cells before any runtime installation or gameplay gates.",
+      "checkpoint": "art-source/entregas/saelis-codex-20261202/correccion-05/CHECKPOINT.md",
+      "sources": [
+        {
+          "path": "art-source/entregas/saelis-codex-20261202/produccion-01/sources/death-strip-attempt01.png",
+          "sha256": "8bcbc30a75eb2262c54298c5fdb02a13dd66d766a7f0250ecfe4423509f25956"
+        },
+        {
+          "path": "art-source/entregas/saelis-codex-20261202/produccion-01/sources/death-strip-attempt02.png",
+          "sha256": "1c42d775392e8bfd13ca66e27e366075abc28048d7a3e76071feb96b2942b26f"
+        },
+        {
+          "path": "art-source/entregas/saelis-codex-20261202/correccion-02/sources/death-strip-attempt03.png",
+          "sha256": "437af62d6fce5f772c11a9a5da99d4128175be5591bf62e99e75612215decaa9"
+        },
+        {
+          "path": "art-source/entregas/saelis-codex-20261202/correccion-03/sources/death-strip-attempt04.png",
+          "sha256": "b925108b07ef648ed6de4aa1d6763007142afff149587da3f50e091ce3361693"
+        },
+        {
+          "encoding": "base64-split",
+          "parts": [
+            "art-source/entregas/saelis-codex-20261202/correccion-04/sources/death-strip-attempt05.png.b64.part00",
+            "art-source/entregas/saelis-codex-20261202/correccion-04/sources/death-strip-attempt05.png.b64.part01",
+            "art-source/entregas/saelis-codex-20261202/correccion-04/sources/death-strip-attempt05.png.b64.part02",
+            "art-source/entregas/saelis-codex-20261202/correccion-04/sources/death-strip-attempt05.png.b64.part03",
+            "art-source/entregas/saelis-codex-20261202/correccion-04/sources/death-strip-attempt05.png.b64.part04"
+          ],
+          "reconstructedSha256": "d51163f2ca089f079c53675a265ba5ac40a81ba76cb47f20adb898cfcecf1b81",
+          "originalBytes": 1077706
+        },
+        {
+          "encoding": "base64-split",
+          "parts": [
+            "art-source/entregas/saelis-codex-20261202/correccion-05/sources/death-strip-attempt06.png.b64.part00",
+            "art-source/entregas/saelis-codex-20261202/correccion-05/sources/death-strip-attempt06.png.b64.part01",
+            "art-source/entregas/saelis-codex-20261202/correccion-05/sources/death-strip-attempt06.png.b64.part02",
+            "art-source/entregas/saelis-codex-20261202/correccion-05/sources/death-strip-attempt06.png.b64.part03",
+            "art-source/entregas/saelis-codex-20261202/correccion-05/sources/death-strip-attempt06.png.b64.part04",
+            "art-source/entregas/saelis-codex-20261202/correccion-05/sources/death-strip-attempt06.png.b64.part05"
+          ],
+          "reconstructedSha256": "f69f65f137de8b40b0796b086c96bfddb9a7f255c212ade5d4ee23463e19599e",
+          "originalBytes": 1145414
+        },
+        {
+          "encoding": "base64-split",
+          "parts": [
+            "art-source/entregas/saelis-codex-20261202/correccion-05/sources/death-strip-attempt07-alpha-edit.png.b64.part00",
+            "art-source/entregas/saelis-codex-20261202/correccion-05/sources/death-strip-attempt07-alpha-edit.png.b64.part01",
+            "art-source/entregas/saelis-codex-20261202/correccion-05/sources/death-strip-attempt07-alpha-edit.png.b64.part02",
+            "art-source/entregas/saelis-codex-20261202/correccion-05/sources/death-strip-attempt07-alpha-edit.png.b64.part03",
+            "art-source/entregas/saelis-codex-20261202/correccion-05/sources/death-strip-attempt07-alpha-edit.png.b64.part04"
+          ],
+          "reconstructedSha256": "2d181ee51207b246096eb3d716ba94909e21fbf07a74cea722598c34224e9b69",
+          "originalBytes": 1119193
+        }
+      ]
     }
   ],
   "latestProduction": {
-    "component": "veyra.cuerpo.codex",
-    "checkpoint": "art-source/entregas/veyra-codex-20261028/produccion-01/CHECKPOINT.md",
+    "component": "saelis.cuerpo.death.codex",
+    "checkpoint": "art-source/entregas/saelis-codex-20261202/correccion-05/CHECKPOINT.md",
     "state": "EN_CORRECCION"
   },
   "latestClosure": "art-source/entregas/guardianes-codex-20261029/produccion-01/CHECKPOINT.md"

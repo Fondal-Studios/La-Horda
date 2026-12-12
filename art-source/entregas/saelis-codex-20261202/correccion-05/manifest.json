@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "component": "saelis.cuerpo.death.codex",
+  "state": "EN_CORRECCION",
+  "integration": "NO_INTEGRAR",
+  "reference": "assets/ui/codex/champions/saelis.png",
+  "runtimeAtlasBlob": "d024050cbf1b5633ba3a580a47d65cab15e4bad5",
+  "sources": [
+    {
+      "sha256": "f69f65f137de8b40b0796b086c96bfddb9a7f255c212ade5d4ee23463e19599e",
+      "bytes": 1145414,
+      "width": 2172,
+      "height": 724,
+      "alphaLevels": 256,
+      "transparentPixels": 1029437,
+      "opaquePixels": 585,
+      "partialAlphaPixels": 542506,
+      "nonTransparentBounds": [
+        0,
+        4,
+        2159,
+        724
+      ],
+      "encoding": "base64-split",
+      "parts": [
+        "sources/death-strip-attempt06.png.b64.part00",
+        "sources/death-strip-attempt06.png.b64.part01",
+        "sources/death-strip-attempt06.png.b64.part02",
+        "sources/death-strip-attempt06.png.b64.part03",
+        "sources/death-strip-attempt06.png.b64.part04",
+        "sources/death-strip-attempt06.png.b64.part05"
+      ],
+      "originalPath": "sources/death-strip-attempt06.png"
+    },
+    {
+      "sha256": "2d181ee51207b246096eb3d716ba94909e21fbf07a74cea722598c34224e9b69",
+      "bytes": 1119193,
+      "width": 2172,
+      "height": 724,
+      "alphaLevels": 256,
+      "transparentPixels": 1031671,
+      "opaquePixels": 399,
+      "partialAlphaPixels": 540458,
+      "nonTransparentBounds": [
+        19,
+        37,
+        2172,
+        692
+      ],
+      "encoding": "base64-split",
+      "parts": [
+        "sources/death-strip-attempt07-alpha-edit.png.b64.part00",
+        "sources/death-strip-attempt07-alpha-edit.png.b64.part01",
+        "sources/death-strip-attempt07-alpha-edit.png.b64.part02",
+        "sources/death-strip-attempt07-alpha-edit.png.b64.part03",
+        "sources/death-strip-attempt07-alpha-edit.png.b64.part04"
+      ],
+      "originalPath": "sources/death-strip-attempt07-alpha-edit.png"
+    }
+  ],
+  "files": [
+    {
+      "path": "AUDIT.md",
+      "sha256": "2adc70080bf0f4be83fb9dea52767e85fe3e6d309bff42d05629450ae1e0ca2b",
+      "bytes": 819
+    },
+    {
+      "path": "CHECKPOINT.md",
+      "sha256": "91dceddc40cc230e95b11f3b2baf0455074fa1ef6f404bc68655bac65726fb8b",
+      "bytes": 1281
+    },
+    {
+      "path": "REMOTE_CLOSURE.json",
+      "sha256": "7cc1f459f6df2ae5707ca3e764381780dd762d926ef3eab934ff8427e04db825",
+      "bytes": 2918
+    },
+    {
+      "path": "REVIEW.md",
+      "sha256": "b42c3032c0e453cc05518ba0386b750e95da5c3ba67a53638f1a6fc471dffccf",
+      "bytes": 1047
+    },
+    {
+      "path": "SOURCE_GATE.json",
+      "sha256": "cbf06610197f294766c3e2ed3138467de937232a56d259f45e0b48ceb85012bb",
+      "bytes": 2208
+    },
+    {
+      "path": "TEST_ATTEMPTS.md",
+      "sha256": "eedbd230f8b65b292ae56d4d64826277254cff5f5137df44454f17d32f9648b5",
+      "bytes": 935
+    },
+    {
+      "path": "recipe.md",
+      "sha256": "8996a0cf1fa1621e3e45af91e53d3ddcb924a7db5f15e9a4acac02d2c7afe8fd",
+      "bytes": 845
+    },
+    {
+      "path": "review/comparison.png",
+      "sha256": "227d4690eaf81d6f6afcccd003b7c74b5d390d25a50d128eb214e0564a1dfeb4",
+      "bytes": 321432
+    },
+    {
+      "path": "sources/death-strip-attempt06.png.b64.part00",
+      "sha256": "e8c895a86d1386c33d4dfcf08f4ea2bc5cdbd61a2383080a02e81021bc4a0f3c",
+      "bytes": 300000
+    },
+    {
+      "path": "sources/death-strip-attempt06.png.b64.part01",
+      "sha256": "2de8bcdecc4589305f865ae94b07e37ec3aaecee58e8476a1c845cbb7930a622",
+      "bytes": 300000
+    },
+    {
+      "path": "sources/death-strip-attempt06.png.b64.part02",
+      "sha256": "434068f79dbb5bf3d412b6def5e0dbfb0f6a0d752528e8275ca43182aa857b27",
+      "bytes": 300000
+    },
+    {
+      "path": "sources/death-strip-attempt06.png.b64.part03",
+      "sha256": "300afd04d9fc1a8eb11090a309b1f815253ac124e6d968d1fae78e81e3a07b6a",
+      "bytes": 300000
+    },
+    {
+      "path": "sources/death-strip-attempt06.png.b64.part04",
+      "sha256": "b07459b75a94a6112682561b81cccc9c49cf01443523b96dfe718971c030e67d",
+      "bytes": 300000
+    },
+    {
+      "path": "sources/death-strip-attempt06.png.b64.part05",
+      "sha256": "c095ffaf50b8748798700a4eacb6afb75085207028c883824ba2378462fef0e9",
+      "bytes": 27220
+    },
+    {
+      "path": "sources/death-strip-attempt07-alpha-edit.png.b64.part00",
+      "sha256": "098a7f46d58d7e68d8b3e0582cc1bf6c574678a36d934565eb7b5adecd3bb44f",
+      "bytes": 300000
+    },
+    {
+      "path": "sources/death-strip-attempt07-alpha-edit.png.b64.part01",
+      "sha256": "bcdc3bf4e1c2d83f9cc2236bb72aecb46a36bccc81daabb3ddbbe46613597a1e",
+      "bytes": 300000
+    },
+    {
+      "path": "sources/death-strip-attempt07-alpha-edit.png.b64.part02",
+      "sha256": "e97c90daa121b427162f19bc2cf7aac345ef7236508334379682116263b99e0c",
+      "bytes": 300000
+    },
+    {
+      "path": "sources/death-strip-attempt07-alpha-edit.png.b64.part03",
+      "sha256": "65784a6dfc725405e7e4d6a83ef86eaf9a270195d514107a1aae905b5ed5f64a",
+      "bytes": 300000
+    },
+    {
+      "path": "sources/death-strip-attempt07-alpha-edit.png.b64.part04",
+      "sha256": "5f8cdf9c1bf8ce29ae7e92b6433d3fac3def7ad193947255d37e599d1eadf1b6",
+      "bytes": 292260
+    }
+  ]
+}
