@@ -1,0 +1,179 @@
+{
+  "component": "Aurelia / Vitral del Mediodia / native source candidate 05",
+  "status": [
+    "NATIVE_SOURCE_CANDIDATE",
+    "FIX_NOT_APPROVED",
+    "NO_INTEGRAR"
+  ],
+  "base_main": "3d46c39c20af62a2071e59f3eb265a1bd288718a",
+  "starting_head": "00f0231e4d9fbeac84b64da77e4020e84c4df3d4",
+  "codex_reference": {
+    "path": "assets/ui/codex/champions/aurelia.png",
+    "sha256": "fa0a30c45862c4ed37225731e87d13324a99f597b30dbb7186ce9f452a97ebc4"
+  },
+  "candidate": {
+    "path": "out/atlas.png",
+    "sha256": "3624a92dc9e6ff18fe4841caab84f77a77b6b9adcc06cb11275ee3160b3b9263",
+    "dimensions": [
+      448,
+      1008
+    ],
+    "frames": 36,
+    "cell": [
+      112,
+      112
+    ],
+    "alpha_partial_pixels": 0
+  },
+  "runtime": {
+    "atlases_installed": 0,
+    "consumer_changes": 0,
+    "gameplay_captures": 0
+  },
+  "files": [
+    {
+      "path": "CHECKPOINT.md",
+      "bytes": 1226,
+      "sha256": "2b8bb6a3dc478042b2deaf1843f7d93534d4daaa4d5919f93dec9186983f6747"
+    },
+    {
+      "path": "NATIVE_SCAN.json",
+      "bytes": 8384,
+      "sha256": "4a2b0e0fd586f6cac0ad231ce8c8033123880991b6513772ca1e2b8fa7049f8b"
+    },
+    {
+      "path": "PROMPT_OR_RECIPE.md",
+      "bytes": 996,
+      "sha256": "51a048dfcf0404ca8d6763af35262095d4144f664bc2b9228ba714b4acc20b7f"
+    },
+    {
+      "path": "REVIEW.md",
+      "bytes": 1110,
+      "sha256": "e99407b6f94ac6f7cca1aeaeff09434546aeaeee4418f0ed27fd792371b7f8ee"
+    },
+    {
+      "path": "TEST_ATTEMPTS.md",
+      "bytes": 1048,
+      "sha256": "ef849ef784d14aaa28c248a6684c2a141efc3a2175ef869981474e5cf77a9aa2"
+    },
+    {
+      "path": "animation-review.gif",
+      "bytes": 230496,
+      "sha256": "70796027de93fdbc7132c5d7c59975714490de98f8437b3959638f3e670f82b0",
+      "dimensions": [
+        672,
+        672
+      ],
+      "alpha_partial_pixels": 0,
+      "alpha_binary": true
+    },
+    {
+      "path": "attempts/01-short-brown/atlas.png",
+      "bytes": 293723,
+      "sha256": "1aa02ea59e1118aa75faa69d1f15c4f399191a437c4cfc50fdaed9803c1d76fa",
+      "dimensions": [
+        448,
+        1008
+      ],
+      "alpha_partial_pixels": 0,
+      "alpha_binary": true
+    },
+    {
+      "path": "attempts/01-short-brown/preview.png",
+      "bytes": 8028,
+      "sha256": "c91b0536dad9e9fbf0dc3cd775130039f8fa4ecee25c915dba79c6e3ff636574",
+      "dimensions": [
+        112,
+        112
+      ],
+      "alpha_partial_pixels": 0,
+      "alpha_binary": true
+    },
+    {
+      "path": "attempts/01-short-brown/report.json",
+      "bytes": 325,
+      "sha256": "7350f1fe039d3d172ef1342dc89fca7c8bfeca29808bec911fd857de29695244"
+    },
+    {
+      "path": "attempts/01-short-brown/sheet.png",
+      "bytes": 85428,
+      "sha256": "bacd908420aedcda5f345aa9aa1eada4165efec55f38004c483fc7ca3b5e8c2e",
+      "dimensions": [
+        2688,
+        336
+      ],
+      "alpha_partial_pixels": 0,
+      "alpha_binary": true
+    },
+    {
+      "path": "build_native_candidate.py",
+      "bytes": 5313,
+      "sha256": "80ecfd13a585a4e0e615d17c91ed91b121872a97428d6dc390cda4f67c125208"
+    },
+    {
+      "path": "contact-sheet.png",
+      "bytes": 369276,
+      "sha256": "6b746b6ef3e5aebcc6f36d2f3037b243c27a48c2016b3a6cb4bbe6d3743a2ba9",
+      "dimensions": [
+        896,
+        2232
+      ],
+      "alpha_partial_pixels": 0,
+      "alpha_binary": true
+    },
+    {
+      "path": "identity-comparison.jpg",
+      "bytes": 170327,
+      "sha256": "eccafc88120b6800136801078339323805075e2192dd7410312e2eccf2d29507",
+      "dimensions": [
+        1792,
+        518
+      ],
+      "alpha_partial_pixels": 0,
+      "alpha_binary": true
+    },
+    {
+      "path": "out/atlas.png",
+      "bytes": 308658,
+      "sha256": "3624a92dc9e6ff18fe4841caab84f77a77b6b9adcc06cb11275ee3160b3b9263",
+      "dimensions": [
+        448,
+        1008
+      ],
+      "alpha_partial_pixels": 0,
+      "alpha_binary": true
+    },
+    {
+      "path": "out/preview.png",
+      "bytes": 8479,
+      "sha256": "bf9447907302e226514b57689d0d07a8adbcbee0126f7f387e2a2d485d9f3043",
+      "dimensions": [
+        112,
+        112
+      ],
+      "alpha_partial_pixels": 0,
+      "alpha_binary": true
+    },
+    {
+      "path": "out/report.json",
+      "bytes": 325,
+      "sha256": "1a2c189a6159ac3c69792a108f0a1247a5e5ced7f30589f4f6dbc83c8505d1a4"
+    },
+    {
+      "path": "out/sheet.png",
+      "bytes": 89507,
+      "sha256": "e08c0f207db352febdebc5f5b7a0ee41a22249f76b468c24ca84b145ae0c4525",
+      "dimensions": [
+        2688,
+        336
+      ],
+      "alpha_partial_pixels": 0,
+      "alpha_binary": true
+    },
+    {
+      "path": "spec.json",
+      "bytes": 955,
+      "sha256": "a4065927bd7b40d5a572a7274c091a1956a1f5793b7c8b73743d11ad9b9546d9"
+    }
+  ]
+}

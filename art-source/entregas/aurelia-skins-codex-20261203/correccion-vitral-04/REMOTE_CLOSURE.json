@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "status": "REMOTE_SOURCE_CHECKPOINT_PENDING_CI",
+  "component": "A-SKIN-aurelia-alt1-vitral-cast-ultimate-source-correction-04",
+  "branch": "art/aurelia-skins-codex-20261203",
+  "base_main": "3d46c39c20af62a2071e59f3eb265a1bd288718a",
+  "production_commit": "6dd676f0652de13336d0a6a6d6d078bb0b8d85a8",
+  "source_sheet_sha256": "ddf3dc3253941a1b7e212ae1ea2b6e233da2a7d11eb7f925514a8a8e02019012",
+  "source_cells": 8,
+  "containment_gate": {
+    "required_min_margin_pct": 12,
+    "pass_count": 8,
+    "minimum_measured_pct": 13.32,
+    "touches_edge": 0
+  },
+  "runtime": {
+    "atlases_installed": 0,
+    "consumer_changes": 0,
+    "gameplay_captures": 0
+  },
+  "integration": "NO_INTEGRAR",
+  "next": "Author native 112x112 binary-alpha cells; forge and validate a runtime atlas before consumer or gameplay work."
+}
